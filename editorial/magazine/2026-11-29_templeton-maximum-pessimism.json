@@ -1,0 +1,146 @@
+{
+ "kind": "feature",
+ "series": "매거진",
+ "group": "투자 심리",
+ "date": "2026-11-29",
+ "slug": "templeton-maximum-pessimism",
+ "radar_origin": "Fortune: Lauren C. Templeton’s 3 rules for ‘maximum pessimism’ investing",
+ "featured_photo": {
+  "url": "https://images.unsplash.com/photo-1493130952181-47e36589f64d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDQzMzk2fDB8MXxzZWFyY2h8MXx8c3Rvcm0lMjBjbG91ZHMlMjBzdW5yaXNlJTIwaG9yaXpvbnxlbnwwfDB8fHwxNzk1ODg1ODUwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "unsplash_id": "q7z-AUlHPaw",
+  "credit": "Unsplash / Łukasz Łada"
+ },
+ "sources": [
+  {
+   "name": "모닝스타",
+   "title": "John Templeton: How to be a bargain hunter",
+   "url": "https://www.morningstar.com.au/insights/personal-finance/203792/john-templeton-how-to-be-a-bargain-hunter"
+  },
+  {
+   "name": "모닝스타 인디아",
+   "title": "4 investing rules from John Templeton",
+   "url": "https://www.morningstar.in/posts/49663/4-investing-rules-john-templeton.aspx"
+  }
+ ],
+ "tags": [
+  "존템플턴",
+  "최대비관",
+  "역발상투자"
+ ],
+ "ko": {
+  "title": "전쟁이 터진 날 주식을 산 템플턴, 바닥을 알았을까",
+  "title_candidates": [
+   "전쟁이 터진 날 주식을 산 템플턴, 바닥을 알았을까",
+   "템플턴은 왜 모두가 팔 때 샀을까",
+   "템플턴의 공포장 투자법: 먼저 정해 둘 것 세 가지"
+  ],
+  "narrative": [
+   {
+    "heading": "",
+    "body": "전쟁이 시작됐다는 소식을 듣고 주식을 산 사람이 있습니다. 그것도 빌린 돈으로, 파산한 회사까지 섞어서요.\n투자자 존 템플턴의 이야기입니다. 모두가 팔려고 할 때 그는 사는 쪽에 섰습니다.\n그렇다면 템플턴은 바닥이 어디인지 알고 있었을까요?"
+   },
+   {
+    "heading": "전쟁 소식에 돈을 빌려 샀습니다",
+    "body": "모닝스타에 따르면 1939년 9월, 템플턴은 맨해튼 사무실에서 히틀러가 폴란드를 침공했다는 소식을 들었습니다. 그는 월스트리트에 들어온 지 한두 해밖에 안 된 때라 부자가 아니었고, 돈을 빌려 주식을 샀습니다.\n값이 주당 1달러 이하인 회사 104곳의 주식을 100주씩 샀습니다. 파산 상태인 회사도 34곳이나 섞여 있었습니다.\n몇 년 뒤 빚을 갚고도 이익이 남았고, 쓸모없어진 것은 100곳 가운데 넷뿐이었다고 모닝스타는 전합니다. 모닝스타 인디아는 2차 세계대전이 끝나 갈 무렵 그가 이 주식들을 약 4만 달러에 팔았다고 적습니다.\n왜 그랬는지 묻는 인터뷰에서 그는 이렇게 답했습니다.\n“전쟁 중에는 남아돌아서 돈이 되지 않던 모든 것이 귀해지고 돈이 됩니다.”"
+   },
+   {
+    "heading": "그의 원칙은 한 문장이었습니다",
+    "body": "모닝스타는 템플턴의 이 말을 글머리에 올렸습니다.\n“비관이 가장 클 때 투자하라. 그때가 가장 낙관해야 할 때다.”\n그는 다른 말도 남겼습니다. 사람들이 필사적으로 팔려 할 때는 사 주고, 열광하며 사려 할 때는 팔아 주라는 것입니다.\n남들이 겁을 먹은 순간을 기회로 보라는 뜻이지만, 그 순간이 언제인지는 알려 주지 않습니다."
+   },
+   {
+    "heading": "바닥이 아니라 ‘값’을 봤습니다",
+    "body": "포드의 이야기가 이 점을 보여 줍니다.\n템플턴은 1978년 포드가 파산할 것처럼 보일 때 주식을 모으기 시작했습니다. 당시 주가는 분할 조정 기준으로 약 2달러였습니다.\n그런데 주가는 그 뒤에도 하락해 1981년에는 약 1달러가 됐습니다. 그는 주가가 떨어지는 동안에도 계속 샀습니다.\n1987년에 포드 주가는 15달러가 됐습니다.\n모닝스타 인디아는 템플턴이 아무리 조심해도 미래를 예측하거나 통제할 수는 없다고 말했다고 전합니다. 바닥을 짚은 것이 아니라 싼 값을 보고 나눠 산 셈입니다."
+   },
+   {
+    "heading": "같은 원칙이 반대로 작동한 때도 있었습니다",
+    "body": "비관이 클 때 사는 것이 전부가 아니었습니다. 열광이 클 때는 팔았습니다.\n모닝스타에 따르면 2000년에 모두가 기술주로 몰릴 때 그는 팔았습니다. 2001년 인터뷰에서는 기술주가 이익의 100배까지 오른 것을 처음 봤다고 말했습니다.\n일본에서도 같았습니다. 1960년대에 그는 미국 주식이 이익의 19.5배에 거래될 때 일본 주식을 이익의 4배 수준에서 찾았습니다.\n그러나 1989년 일본 주식시장이 거품의 정점에 있을 때 그는 일본 비중을 크게 줄여 둔 상태였습니다."
+   },
+   {
+    "heading": "비관이 ‘최대’인지는 어떻게 알까",
+    "body": "최대 비관의 순간을 정확히 알아보는 사람은 없습니다. 그래서 그의 방식은 맞히는 일이 아니라 준비하는 일에 가까웠습니다.\n모닝스타가 소개한 책은 판단이 사건에 흔들리지 않을 때 미리 사겠다는 결정을 내려 두라고 조언합니다. 모닝스타 인디아는 템플턴의 조언을 값과 질을 함께 보고 산업·위험·나라별로 나눠 담으라는 것으로 정리합니다.\n지금 시장의 비관은 최대일까요, 아직 중간일까요? 그 답을 알 수 없다면, 템플턴처럼 공포가 오기 전에 조건부터 정해 두었는지가 먼저 물을 일입니다."
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "claim": "1939년 9월, 템플턴은 맨해튼 사무실에서 히틀러가 폴란드를 침공했다는 소식을 들었습니다",
+   "url": "https://www.morningstar.com.au/insights/personal-finance/203792/john-templeton-how-to-be-a-bargain-hunter",
+   "original": "In September 1939, he was sitting in his office at Rockefeller Plaza in Manhattan when the news broke out that Hitler had invaded Poland"
+  },
+  {
+   "claim": "회사 104곳의 주식을 100주씩 샀습니다",
+   "url": "https://www.morningstar.com.au/insights/personal-finance/203792/john-templeton-how-to-be-a-bargain-hunter",
+   "original": "he borrowed money to buy 100 shares each in 104 companies selling at $1 per share or less"
+  },
+  {
+   "claim": "파산 상태인 회사도 34곳",
+   "url": "https://www.morningstar.com.au/insights/personal-finance/203792/john-templeton-how-to-be-a-bargain-hunter",
+   "original": "including 34 companies that were in bankruptcy"
+  },
+  {
+   "claim": "약 4만 달러에 팔았다고",
+   "url": "https://www.morningstar.in/posts/49663/4-investing-rules-john-templeton.aspx",
+   "original": "Near the end of WW2, he sold the stocks for around $40,000."
+  },
+  {
+   "claim": "미래를 예측하거나 통제할 수는 없다고",
+   "url": "https://www.morningstar.in/posts/49663/4-investing-rules-john-templeton.aspx",
+   "original": "Templeton also noted that no matter how careful you are, you can neither predict nor control the future."
+  },
+  {
+   "claim": "100곳 가운데 넷뿐이었다고",
+   "url": "https://www.morningstar.com.au/insights/personal-finance/203792/john-templeton-how-to-be-a-bargain-hunter",
+   "original": "Only four (out of 100) turned out to be worthless"
+  },
+  {
+   "claim": "전쟁 중에는 남아돌아서 돈이 되지 않던 모든 것이 귀해지고 돈이 됩니다",
+   "url": "https://www.morningstar.com.au/insights/personal-finance/203792/john-templeton-how-to-be-a-bargain-hunter",
+   "original": "During war, everything that was in surplus, and therefore unprofitable, becomes scarce and profitable."
+  },
+  {
+   "claim": "비관이 가장 클 때 투자하라. 그때가 가장 낙관해야 할 때다",
+   "url": "https://www.morningstar.com.au/insights/personal-finance/203792/john-templeton-how-to-be-a-bargain-hunter",
+   "original": "Invest at the point of maximum pessimism. That is the time to be most optimistic."
+  },
+  {
+   "claim": "1978년 포드가 파산할 것처럼 보일 때 주식을 모으기 시작했습니다",
+   "url": "https://www.morningstar.com.au/insights/personal-finance/203792/john-templeton-how-to-be-a-bargain-hunter",
+   "original": "In 1978, he started accumulating a stake in Ford when it looked like it was headed for bankruptcy"
+  },
+  {
+   "claim": "약 2달러였습니다",
+   "url": "https://www.morningstar.com.au/insights/personal-finance/203792/john-templeton-how-to-be-a-bargain-hunter",
+   "original": "its shares were at around $2 (split-adjusted)"
+  },
+  {
+   "claim": "1981년에는 약 1달러가 됐습니다",
+   "url": "https://www.morningstar.com.au/insights/personal-finance/203792/john-templeton-how-to-be-a-bargain-hunter",
+   "original": "He kept buying the shares even as they slid to around $1 by 1981"
+  },
+  {
+   "claim": "1987년에 포드 주가는 15달러가 됐습니다",
+   "url": "https://www.morningstar.com.au/insights/personal-finance/203792/john-templeton-how-to-be-a-bargain-hunter",
+   "original": "By 1987, Ford had zoomed to $15."
+  },
+  {
+   "claim": "2000년에 모두가 기술주로 몰릴 때 그는 팔았습니다",
+   "url": "https://www.morningstar.com.au/insights/personal-finance/203792/john-templeton-how-to-be-a-bargain-hunter",
+   "original": "When everyone else piled into technology stocks in 2000, he was a seller."
+  },
+  {
+   "claim": "기술주가 이익의 100배까지 오른 것을 처음 봤다고",
+   "url": "https://www.morningstar.com.au/insights/personal-finance/203792/john-templeton-how-to-be-a-bargain-hunter",
+   "original": "This is the only time in my 88 years when I saw technology stocks go to 100 times earnings"
+  },
+  {
+   "claim": "이익의 19.5배에 거래될 때 일본 주식을 이익의 4배 수준에서",
+   "url": "https://www.morningstar.com.au/insights/personal-finance/203792/john-templeton-how-to-be-a-bargain-hunter",
+   "original": "he found stocks trading at a P/E ratio of only 4 times his estimate of earnings while stocks in the US were trading at around 19.5 times"
+  },
+  {
+   "claim": "1989년 일본 주식시장이 거품의 정점에 있을 때",
+   "url": "https://www.morningstar.com.au/insights/personal-finance/203792/john-templeton-how-to-be-a-bargain-hunter",
+   "original": "at the peak of Japan's stock market bubble in 1989, when valuations were very high, he was significantly underweight the country"
+  }
+ ]
+}
