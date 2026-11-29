@@ -1,0 +1,190 @@
+{
+ "kind": "feature",
+ "series": "매거진",
+ "group": "돈의 상식",
+ "date": "2026-11-30",
+ "slug": "dinosaur-fossil-investment",
+ "radar_origin": "Fortune: Are we in the midst of a dinosaur bone investment boom? Don’t bet on it",
+ "featured_photo": {
+  "url": "https://images.unsplash.com/photo-1729372463377-ac1adee5090c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDQzMzk2fDB8MXxzZWFyY2h8MXx8dC1yZXglMjBza2VsZXRvbnxlbnwwfDB8fHwxNzk1OTcyMzIwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "unsplash_id": "loDom-q2mwA",
+  "credit": "Unsplash / Tofan Teodor"
+ },
+ "sources": [
+  {
+   "name": "포춘",
+   "title": "Dinosaur bones market roars as T-Rex named ‘Gus’ sells for record $50.1 million (2026-07-15)",
+   "url": "https://fortune.com/2026/07/15/t-rex-gus-50-million-fossil-market-shift/"
+  },
+  {
+   "name": "포춘",
+   "title": "Billionaire investor Ken Griffin pays $45 million for dinosaur fossil, shattering auction records (2024-07-17)",
+   "url": "https://fortune.com/2024/07/17/dinosaur-fossil-shatters-auction-records/"
+  },
+  {
+   "name": "CFA 인스티튜트",
+   "title": "Do Dinosaur Fossils Make Good Investments?",
+   "url": "https://www.cfainstitute.org/en/professional-insights-stories/do-dinosaur-fossils-make-good-investments"
+  }
+ ],
+ "tags": [
+  "공룡화석투자",
+  "티라노사우루스",
+  "대체투자"
+ ],
+ "ko": {
+  "title": "경매장에서 공룡 뼈를 사는 사람들, 무엇을 사는 걸까",
+  "title_candidates": [
+   "5천만 달러짜리 T. 렉스 화석, 투자 대상이 될 수 있을까",
+   "공룡 뼈 값은 왜 6년 만에 기록을 갈아치웠나",
+   "경매장에서 공룡 뼈를 사는 사람들, 무엇을 사는 걸까"
+  ],
+  "narrative": [
+   {
+    "heading": "",
+    "body": "6,700만 년 전에 살았던 공룡의 뼈가 올해 7월 5,010만 달러에 팔렸습니다.\n집도 그림도 아니고 뼈입니다. 그 값은 6년 전 기록이던 약 3,200만 달러를 훌쩍 넘었습니다.\n공룡 화석은 주식이나 부동산처럼 투자 대상이 될 수 있을까요?"
+   },
+   {
+    "heading": "예상가의 두 배를 넘긴 10분",
+    "body": "경제지 포춘에 따르면 이 티라노사우루스 렉스 화석의 별명은 거스(Gus)입니다.\n2021년 사우스다코타의 한 목장에서 발견됐고, 뼈가 남아 있는 정도는 약 61%입니다.\n경매 전 예상가는 2,000만~3,000만 달러였습니다.\n구매자는 전화로 참여한 익명의 입찰자였고, 10분 동안 입찰자 여섯 명을 제쳤습니다."
+   },
+   {
+    "heading": "경매사는 이 값을 어떻게 읽었을까",
+    "body": "소더비의 캐산드라 해튼(Cassandra Hatton) 부회장은 낙찰이 끝난 뒤 이렇게 말했습니다.\n“훌륭한 표본이 제대로 관리되면 시장이 반응합니다.”\n발굴하고 기록하고 복원하는 데 5년 가까이 걸린 표본이라는 점을 짚은 말입니다.\n값에는 뼈의 희소성뿐 아니라 그 뒤에 든 시간과 손길도 들어 있다는 뜻입니다."
+   },
+   {
+    "heading": "기록은 두 해 만에 또 바뀌었습니다",
+    "body": "2024년에는 스테고사우루스 화석 에이펙스(Apex)가 4,460만 달러에 낙찰됐습니다.\n경매 전 예상가는 400만~600만 달러였습니다.\n이 값이 깬 기록은 2020년 티라노사우루스 스탠(Stan)의 3,180만 달러였습니다.\nCFA 인스티튜트는 스탠이 팔린 때가 양적완화로 S&P 500이 코로나 이전 고점을 넘은 시기였다고 짚었습니다."
+   },
+   {
+    "heading": "화석 값은 돈의 흐름도 탑니다",
+    "body": "반대로 2008년 금융위기가 시작될 무렵에는 트리케라톱스 화석이 최저 낙찰가 50만 유로를 채우지 못하고 유찰됐습니다.\n화석 자체는 그대로인데 사려는 사람의 지갑 사정이 값을 갈랐다는 이야기입니다.\n1997년 수(Sue)의 경매도 비슷했습니다.\n그 전까지 60만 달러를 넘긴 화석이 없었는데 수는 수수료를 포함해 840만 달러에 낙찰됐고, 영화 쥬라기 공원 속편이 나온 지 몇 달 뒤였습니다."
+   },
+   {
+    "heading": "투자로 보면 약점이 먼저 보입니다",
+    "body": "CFA 인스티튜트는 화석이 전통적 재무 지표가 아니라 희소성과 출처, 사려는 사람의 수요로 값이 정해지는 수집품 시장에 속한다고 설명합니다.\n사고팔기가 쉽지 않고 보관비가 클 수 있어 수익률 편차도 큽니다.\n최근 열기가 식었다는 보도가 있지만 표준화된 가격 자료가 없어 사실인지 확인하기 어렵다고도 덧붙입니다.\n과학자들의 불만도 있습니다. 척추고생물학회(Society of Vertebrate Paleontology)는 거스 같은 화석이 박물관에 전시돼야 한다고 밝혔습니다.\n“보존되고, 기록되고, 미래 세대가 접근할 수 있어야 합니다.”"
+   },
+   {
+    "heading": "결국 무엇을 사는 걸까",
+    "body": "CFA 인스티튜트는 화석을 열정 자산으로 보고, 평가 방법과 보관, 팔 때의 출구를 먼저 따져 보라고 합니다.\n주식처럼 배당이 나오지도, 부동산처럼 월세가 들어오지도 않는 자산입니다.\n5,010만 달러를 낸 사람은 투자를 한 것일까요, 아니면 세상에 하나뿐인 것을 가지는 값을 낸 것일까요?"
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "claim": "6,700만 년 전에 살았던",
+   "url": "https://fortune.com/2026/07/15/t-rex-gus-50-million-fossil-market-shift/",
+   "original": "the 67-million-year-old fossil, nicknamed “Gus,”"
+  },
+  {
+   "claim": "5,010만 달러에 팔렸습니다",
+   "url": "https://fortune.com/2026/07/15/t-rex-gus-50-million-fossil-market-shift/",
+   "original": "A Tyrannosaurus rex fossil billed as one of the world’s largest and most complete specimens was sold for a record $50.1 million Tuesday"
+  },
+  {
+   "claim": "올해 7월",
+   "url": "https://fortune.com/2026/07/15/t-rex-gus-50-million-fossil-market-shift/",
+   "original": "This undated photo provided by Sotheby's on Tuesday, July 14, 2026"
+  },
+  {
+   "claim": "약 3,200만 달러",
+   "url": "https://fortune.com/2026/07/15/t-rex-gus-50-million-fossil-market-shift/",
+   "original": "The previous record holder had been a Tyrannosaurus rex skeleton nicknamed “Stan” that sold for nearly $32 million in 2020"
+  },
+  {
+   "claim": "2021년 사우스다코타의 한 목장에서 발견됐고",
+   "url": "https://fortune.com/2026/07/15/t-rex-gus-50-million-fossil-market-shift/",
+   "original": "The fossil was discovered in 2021 on a ranch in South Dakota"
+  },
+  {
+   "claim": "약 61%",
+   "url": "https://fortune.com/2026/07/15/t-rex-gus-50-million-fossil-market-shift/",
+   "original": "He’s about 61% complete"
+  },
+  {
+   "claim": "2,000만~3,000만 달러",
+   "url": "https://fortune.com/2026/07/15/t-rex-gus-50-million-fossil-market-shift/",
+   "original": "The piece had been estimated to fetch anywhere from $20 to $30 million ahead of the sale"
+  },
+  {
+   "claim": "입찰자 여섯 명을 제쳤습니다",
+   "url": "https://fortune.com/2026/07/15/t-rex-gus-50-million-fossil-market-shift/",
+   "original": "outbid six other prospective buyers during Tuesday’s 10-minute bidding battle"
+  },
+  {
+   "claim": "10분 동안",
+   "url": "https://fortune.com/2026/07/15/t-rex-gus-50-million-fossil-market-shift/",
+   "original": "outbid six other prospective buyers during Tuesday’s 10-minute bidding battle"
+  },
+  {
+   "claim": "“훌륭한 표본이 제대로 관리되면 시장이 반응합니다.”",
+   "url": "https://fortune.com/2026/07/15/t-rex-gus-50-million-fossil-market-shift/",
+   "original": "The market responds when great specimens are taken care of in the right way"
+  },
+  {
+   "claim": "5년 가까이",
+   "url": "https://fortune.com/2026/07/15/t-rex-gus-50-million-fossil-market-shift/",
+   "original": "the roughly five year excavation, restoration and mounting process"
+  },
+  {
+   "claim": "2024년에는 스테고사우루스 화석 에이펙스(Apex)가 4,460만 달러에 낙찰됐습니다",
+   "url": "https://fortune.com/2024/07/17/dinosaur-fossil-shatters-auction-records/",
+   "original": "The nearly complete fossilized remains of a stegosaurus fetched $44.6 million at auction Wednesday"
+  },
+  {
+   "claim": "400만~600만 달러",
+   "url": "https://fortune.com/2024/07/17/dinosaur-fossil-shatters-auction-records/",
+   "original": "The price blew past a pre-sale estimate of $4 million to $6 million"
+  },
+  {
+   "claim": "2020년 티라노사우루스 스탠(Stan)의 3,180만 달러",
+   "url": "https://www.cfainstitute.org/en/professional-insights-stories/do-dinosaur-fossils-make-good-investments",
+   "original": "an Abu Dhabi museum shelled out USD31.8 million at a Christie's auction for a 35-foot-long T-Rex called Stan"
+  },
+  {
+   "claim": "양적완화로 S&P 500이 코로나 이전 고점을 넘은 시기",
+   "url": "https://www.cfainstitute.org/en/professional-insights-stories/do-dinosaur-fossils-make-good-investments",
+   "original": "when quantitative easing had brought the S&P 500 past its pre-pandemic high"
+  },
+  {
+   "claim": "2008년 금융위기가 시작될 무렵에는 트리케라톱스 화석이 최저 낙찰가 50만 유로를 채우지 못하고",
+   "url": "https://www.cfainstitute.org/en/professional-insights-stories/do-dinosaur-fossils-make-good-investments",
+   "original": "at the onset of the global financial crisis in 2008, a 25-foot-long Triceratops skeleton failed to meet its EUR500,000 reserve price at auction"
+  },
+  {
+   "claim": "1997년 수(Sue)의 경매",
+   "url": "https://www.cfainstitute.org/en/professional-insights-stories/do-dinosaur-fossils-make-good-investments",
+   "original": "But when she went under the hammer in October 1997, Sue shattered all expectations"
+  },
+  {
+   "claim": "60만 달러를 넘긴 화석이 없었는데",
+   "url": "https://www.cfainstitute.org/en/professional-insights-stories/do-dinosaur-fossils-make-good-investments",
+   "original": "Prior to Sue, a 40-foot-long Tyrannosaurus rex skeleton, no fossil had ever sold for more than USD600,000"
+  },
+  {
+   "claim": "수수료를 포함해 840만 달러",
+   "url": "https://www.cfainstitute.org/en/professional-insights-stories/do-dinosaur-fossils-make-good-investments",
+   "original": "fetching USD8.4 million , including the buyer's premium"
+  },
+  {
+   "claim": "전통적 재무 지표가 아니라",
+   "url": "https://www.cfainstitute.org/en/professional-insights-stories/do-dinosaur-fossils-make-good-investments",
+   "original": "value depends on rarity, provenance, and buyer demand rather than traditional financial metrics"
+  },
+  {
+   "claim": "사려는 사람의 수요",
+   "url": "https://www.cfainstitute.org/en/professional-insights-stories/do-dinosaur-fossils-make-good-investments",
+   "original": "value depends on rarity, provenance, and buyer demand rather than traditional financial metrics"
+  },
+  {
+   "claim": "“보존되고, 기록되고, 미래 세대가 접근할 수 있어야 합니다.”",
+   "url": "https://fortune.com/2026/07/15/t-rex-gus-50-million-fossil-market-shift/",
+   "original": "preserved, documented, and accessible for future generations"
+  },
+  {
+   "claim": "5,010만 달러를 낸",
+   "url": "https://fortune.com/2026/07/15/t-rex-gus-50-million-fossil-market-shift/",
+   "original": "was sold for a record $50.1 million Tuesday"
+  }
+ ]
+}

@@ -1,0 +1,136 @@
+{
+ "kind": "feature",
+ "series": "매거진",
+ "group": "투자 심리",
+ "date": "2026-11-30",
+ "slug": "santa-rally-period",
+ "radar_origin": "목록 순서",
+ "featured_photo": {
+  "url": "https://images.unsplash.com/photo-1765933431810-8152aa9f8264?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDQzMzk2fDB8MXxzZWFyY2h8M3x8Y2hyaXN0bWFzJTIwd2FsbCUyMHN0cmVldHxlbnwwfDB8fHwxNzk1OTcyMzE3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "unsplash_id": "N2junX3t_Co",
+  "credit": "Unsplash / Davit Margaryan"
+ },
+ "sources": [
+  {
+   "name": "모틀리풀",
+   "title": "History Says the Market Is About to Enter Its Best… (2024-12-08)",
+   "url": "https://www.fool.com/investing/2024/12/08/history-says-the-market-is-about-to-enter-its-best"
+  },
+  {
+   "name": "머니",
+   "title": "Why the Odds of a 'Santa Claus Rally' in the Stock Market Are High This Year",
+   "url": "https://money.com/2024-santa-claus-rally-stocks/"
+  }
+ ],
+ "tags": [
+  "산타랠리기간",
+  "연말증시",
+  "투자심리"
+ ],
+ "ko": {
+  "search_phrase": "산타랠리 기간",
+  "title": "산타랠리 기간의 성적표, 80%라는 숫자의 빈칸",
+  "title_candidates": [
+   "산타랠리 기간, 일곱 거래일이 한 해를 알려 줄까",
+   "산타랠리 기간의 성적표, 80%라는 숫자의 빈칸",
+   "산타랠리 기간에 오르지 않으면 내년은 정말 나빴을까"
+  ],
+  "narrative": [
+   {
+    "heading": "",
+    "body": "산타랠리 기간이 되면 주식이 오른다는 이야기는 해마다 연말이면 돌아옵니다.\n그런데 이 기간은 일곱 거래일에 불과한데, 그 짧은 성적으로 다음 한 해를 점치는 사람이 많습니다.\n일곱 거래일의 성적으로 한 해를 점쳐도 될까요, 아니면 달력이 만든 우연일까요?"
+   },
+   {
+    "heading": "산타랠리 기간은 어디부터 어디까지일까",
+    "body": "산타랠리는 예일 허쉬가 1972년 증시 통계 연감인 스톡 트레이더스 알마낵(Stock Trader’s Almanac)에서 처음 이름을 붙인 현상입니다.\n머니는 보통 그해 마지막 다섯 거래일과 새해 첫 이틀을 합친 일곱 거래일을 가리킨다고 설명합니다.\n날짜는 휴장일과 요일에 따라 해마다 조금씩 달라집니다."
+   },
+   {
+    "heading": "일곱 거래일의 성적표",
+    "body": "모틀리풀은 카슨 리서치 자료를 들어, 1950년부터 2022년까지 이 기간에 S&P 500이 오른 해가 약 80%였다고 소개합니다.\n평균 상승률은 1.32%였습니다.\n머니가 인용한 다우존스 마켓 데이터에서는 1950년 이후 오른 해가 78%, 평균 상승률이 1.3%였습니다.\n머니는 이 구간이 다른 어느 연속 7거래일보다 성적이 좋았다고 설명합니다."
+   },
+   {
+    "heading": "왜 이 기간에 오르는 걸까",
+    "body": "설명은 여러 개이고 어느 것도 증명된 원인은 아닙니다.\n연말에는 기관투자자가 자산 배분을 다시 맞추고 월가 전문가 상당수가 휴가를 떠나 거래량이 줄어듭니다.\n그 빈자리를 낙관적인 경향이 있는 개인투자자가 채우면 작은 매수에도 값이 크게 움직인다는 풀이입니다.\n모틀리풀은 연말 상여금이 투자로 들어오고, 손실을 확정해 세금을 줄이는 매도가 12월 31일에 끝나는 점도 꼽습니다."
+   },
+   {
+    "heading": "전문가도 한 해 점치기는 말립니다",
+    "body": "머니가 인용한 CFRA 리서치의 샘 스토벌(Sam Stovall) 수석 투자전략가의 말입니다.\n“산타랠리를 보는 많은 사람들에게 그것은 이미 있던 낙관론을 확인해 주는 신호입니다.”\n그는 이 규칙을 근거로 투자하는 데는 선을 긋습니다.\n“산타랠리가 일곱 거래일이라는 건 꽤 작은 조각입니다. 아주 작은 표본으로 결론을 내리는 여론조사원과 같습니다.”"
+   },
+   {
+    "heading": "오르지 않은 해에는 무슨 일이 있었나",
+    "body": "모틀리풀이 카슨 리서치를 인용한 바로는, 최근 30년 동안 산타랠리가 없고 연말 마지막 주가 마이너스였던 해는 여섯 번뿐이었습니다.\n그중 다섯 번은 이듬해 1월이 하락했고, 네 번은 이듬해 한 해가 마이너스였습니다.\n반대로 2021년 말에는 산타랠리가 있었지만 2022년에 시장은 19.4% 하락했습니다.\n주식은 평소에도 70~75%의 해에 오르니, 산타랠리 뒤의 상승이 규칙 덕분인지 평소의 확률 덕분인지는 가리기 어렵습니다."
+   },
+   {
+    "heading": "한국 투자자에게는 무엇이 남을까",
+    "body": "이 통계는 미국 지수의 기록입니다.\n코스피에 같은 규칙이 있다는 근거는 이 글이 본 자료에는 없습니다.\n그렇다면 연말 마지막 주의 숫자 하나가 내년 한 해의 계획을 바꿀 만큼 무거운 근거일까요?"
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "claim": "1972년",
+   "url": "https://www.fool.com/investing/2024/12/08/history-says-the-market-is-about-to-enter-its-best",
+   "original": "Yale Hirsch first coined the term in the Stock Trader's Almanac back in 1972"
+  },
+  {
+   "claim": "일곱 거래일을 가리킨다고",
+   "url": "https://money.com/2024-santa-claus-rally-stocks/",
+   "original": "Most often, the period in question includes the final five trading days of a calendar year plus the first two days after New Year’s Day"
+  },
+  {
+   "claim": "1950년부터 2022년까지 이 기간에 S&P 500이 오른 해가 약 80%",
+   "url": "https://www.fool.com/investing/2024/12/08/history-says-the-market-is-about-to-enter-its-best",
+   "original": "from 1950 through 2022, the Santa Claus period sees a rise in the S&P 500"
+  },
+  {
+   "claim": "평균 상승률은 1.32%였습니다",
+   "url": "https://www.fool.com/investing/2024/12/08/history-says-the-market-is-about-to-enter-its-best",
+   "original": "with an average gain of 1.32%"
+  },
+  {
+   "claim": "1950년 이후 오른 해가 78%, 평균 상승률이 1.3%",
+   "url": "https://money.com/2024-santa-claus-rally-stocks/",
+   "original": "Since 1950, the broad-based S&P 500 has had gains 78% of the time, with an average increase of 1.3% over the seven-day period, according to Dow Jones Market Data"
+  },
+  {
+   "claim": "다른 어느 연속 7거래일보다",
+   "url": "https://money.com/2024-santa-claus-rally-stocks/",
+   "original": "Historically, this stretch has outperformed other consecutive seven-day increments of trading days"
+  },
+  {
+   "claim": "12월 31일에 끝나는",
+   "url": "https://www.fool.com/investing/2024/12/08/history-says-the-market-is-about-to-enter-its-best",
+   "original": "Investors have completed the year's tax loss harvesting , which has a cutoff date of Dec. 31"
+  },
+  {
+   "claim": "“산타랠리를 보는 많은 사람들에게 그것은 이미 있던 낙관론을 확인해 주는 신호입니다.”",
+   "url": "https://money.com/2024-santa-claus-rally-stocks/",
+   "original": "A lot of people, when they look at the Santa Claus rally, it’s a confirmation of existing optimism"
+  },
+  {
+   "claim": "“산타랠리가 일곱 거래일이라는 건 꽤 작은 조각입니다. 아주 작은 표본으로 결론을 내리는 여론조사원과 같습니다.”",
+   "url": "https://money.com/2024-santa-claus-rally-stocks/",
+   "original": "that's a pretty small slice, so it's like a pollster making assumptions based on a very small sample size"
+  },
+  {
+   "claim": "최근 30년 동안 산타랠리가 없고 연말 마지막 주가 마이너스였던 해는 여섯 번뿐",
+   "url": "https://www.fool.com/investing/2024/12/08/history-says-the-market-is-about-to-enter-its-best",
+   "original": "of the mere six times over the past 30 years that there wasn't a Santa Claus rally and the final week of the year had negative returns"
+  },
+  {
+   "claim": "다섯 번은 이듬해 1월이 하락했고, 네 번은 이듬해 한 해가 마이너스",
+   "url": "https://www.fool.com/investing/2024/12/08/history-says-the-market-is-about-to-enter-its-best",
+   "original": "January was subsequently lower five times. Moreover, the following full year had negative returns four out of those six times"
+  },
+  {
+   "claim": "2021년 말에는 산타랠리가 있었지만 2022년에 시장은 19.4% 하락했습니다",
+   "url": "https://www.fool.com/investing/2024/12/08/history-says-the-market-is-about-to-enter-its-best",
+   "original": "at the end of 2021, there was a Santa Claus rally, but the market went on to see a brutal 19.4% market decline in 2022"
+  },
+  {
+   "claim": "70~75%의 해에 오르니",
+   "url": "https://www.fool.com/investing/2024/12/08/history-says-the-market-is-about-to-enter-its-best",
+   "original": "the stock market has positive returns roughly 70%-75% of the time"
+  }
+ ]
+}
