@@ -1,0 +1,127 @@
+{
+ "kind": "feature",
+ "series": "매거진",
+ "group": "과학",
+ "date": "2026-12-01",
+ "slug": "dog-words-1022-toys",
+ "radar_origin": "The Conversation: Can animals really understand language?",
+ "featured_photo": {
+  "url": "https://images.unsplash.com/photo-1589924749359-9697080c3577?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDQzMzk2fDB8MXxzZWFyY2h8Mnx8ZG9nJTIwdG95c3xlbnwwfDB8fHwxNzk2MDU4ODc5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "unsplash_id": "ZnHEa8mHOxw",
+  "credit": "Unsplash / Mathew Coulton"
+ },
+ "sources": [
+  {
+   "name": "더컨버세이션",
+   "title": "Some dogs can pick up hundreds of words – do they learn like children? (2026-01-20)",
+   "url": "https://theconversation.com/some-dogs-can-pick-up-hundreds-of-words-do-they-learn-like-children-273620"
+  },
+  {
+   "name": "위키백과",
+   "title": "Chaser (dog)",
+   "url": "https://en.wikipedia.org/wiki/Chaser_(dog)"
+  }
+ ],
+ "tags": [
+  "개의언어",
+  "동물인지",
+  "체이서"
+ ],
+ "ko": {
+  "title": "이름을 천 개 외운 개, 말을 안다고 할 수 있을까",
+  "title_candidates": [
+   "이름을 천 개 외운 개, 말을 안다고 할 수 있을까",
+   "장난감 이름을 외우는 개에게 모자란 한 가지",
+   "체이서는 1,022개 이름을 알았지만, 개는 말을 아는 걸까"
+  ],
+  "narrative": [
+   {
+    "heading": "",
+    "body": "개 한 마리가 장난감 1,022개의 이름을 알아맞혔습니다.\n그런데 이 개가 ‘말을 이해한다’고 말하는 연구자는 거의 없습니다.\n이름을 아는 것과 말을 아는 것은 어디서 갈릴까요?"
+   },
+   {
+    "heading": "눈치를 챈 게 아닐까, 첫 번째 의심",
+    "body": "학술 해설 매체 더컨버세이션에서 연구자 율리아네 카민스키는 2004년 보더콜리 리코의 사례를 소개합니다.\n리코는 실험 조건에서 200개가 넘는 장난감의 이름을 안다고 확인된 첫 개였습니다.\n연구자들은 주인의 몸짓을 읽은 것일 수 있다고 의심해, 사람이 보이지 않는 방에서도 시험했습니다.\n리코는 그 방에서도 명령을 듣고 맞는 장난감을 가져왔습니다."
+   },
+   {
+    "heading": "1,022개까지 늘어난 체이서의 어휘",
+    "body": "위키백과는 체이서가 장난감 1,022개를 이름으로 찾아 가져올 수 있었다고 적습니다.\n체이서를 가르친 심리학자 존 필리의 기록으로는 어휘가 5개월에 50개, 7.5개월에 200개, 1.5살에 700개, 3살에 1,000개 이상으로 늘었습니다.\n체이서는 이미 이름을 아는 물건들을 빼고 남은 물건에서 새 이름의 주인을 짐작하는 소거 추론으로 새 낱말도 익혔습니다.\n아이들도 비슷한 방법을 씁니다. 카민스키의 설명으로는 ‘파랑’은 알지만 ‘올리브색’은 모르는 아이가 파란 물건과 올리브색 물건을 보고 ‘올리브색’을 가져오라는 말을 들으면 남은 쪽을 고릅니다."
+   },
+   {
+    "heading": "이름을 잘 외우는 개는 무엇이 다를까",
+    "body": "카민스키는 이렇게 이름을 잘 외우는 개를 ‘이름 학습 개(label-learner dogs)’라고 부릅니다.\n연구진은 이런 개들에게 호기심, 문제 해결, 기억력, 학습 능력, 사람의 손짓·시선 읽기를 재는 과제 여덟 가지를 풀게 했습니다. 견종이 보통인 개들을 짝지어 같은 과제를 풀게 해 견줬습니다.\n이름 학습 개에게서는 세 가지 특징이 꾸준히 나타났습니다.\n새로운 물건에 푹 빠져 있었고, 특정 물건에 선택적으로 강한 관심을 보였고, 물건 앞에서 충동을 더 잘 눌렀습니다.\n이런 성향이 타고나는지 훈련으로 길러지는지는 아직 밝혀지지 않았습니다."
+   },
+   {
+    "heading": "그래도 아이와 같다고 하지 않는 이유",
+    "body": "카민스키는 단어 학습이라는 점에서 개를 아이와 같다고 보지 않습니다.\n“이는 아이가 낱말을 배우는 것과 비교할 수 없습니다.”\n대략 두 살쯤 되는 영어권 아이는 하루에 새 낱말을 열 개쯤 익히고, 열일곱 살에는 어휘가 평균 6만 개에 이릅니다.\n더 큰 차이는 눈앞에 없는 것을 가리키는 말입니다. 아이는 열여덟 달만 돼도 어른이 방 안에 없는 곰 인형을 찾는 말을 하면 그게 무엇을 가리키는지 알아듣습니다.\n반면 이름을 잘 배우는 개들도 이런 방식으로는 이름과 물건을 잇는 데 어려움을 겪는 것으로 보인다고 카민스키는 설명합니다.\n개는 이름과 물건을 잇는 데서는 놀랍습니다. 하지만 지금 눈앞에 없는 것에 대해 이야기할 수 있을 때, 우리는 그것을 말이라고 부를까요?"
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "claim": "장난감 1,022개의",
+   "url": "https://en.wikipedia.org/wiki/Chaser_(dog)",
+   "original": "Chaser could identify and retrieve 1,022 toys by name"
+  },
+  {
+   "claim": "장난감 1,022개를",
+   "url": "https://en.wikipedia.org/wiki/Chaser_(dog)",
+   "original": "Chaser could identify and retrieve 1,022 toys by name"
+  },
+  {
+   "claim": "5개월에 50개, 7.5개월에 200개, 1.5살에 700개, 3살에 1,000개 이상",
+   "url": "https://en.wikipedia.org/wiki/Chaser_(dog)",
+   "original": "50 words at 5 months, 200 words at 7.5 months, 700 words at 1.5 years, and 1,000+ at 3 years"
+  },
+  {
+   "claim": "소거 추론",
+   "url": "https://en.wikipedia.org/wiki/Chaser_(dog)",
+   "original": "inferring the name of a new object by excluding objects whose names she already knew"
+  },
+  {
+   "claim": "2004년 보더콜리 리코",
+   "url": "https://theconversation.com/some-dogs-can-pick-up-hundreds-of-words-do-they-learn-like-children-273620",
+   "original": "In 2004, researchers, including myself, wanted to make sure Rico wasn’t simply reacting to subtle, unconscious signals from people."
+  },
+  {
+   "claim": "200개가 넘는 장난감",
+   "url": "https://theconversation.com/some-dogs-can-pick-up-hundreds-of-words-do-they-learn-like-children-273620",
+   "original": "Rico, an eight-year-old border collie was the first dog who demonstrated under experimental conditions that he knew the names of over 200 different toys."
+  },
+  {
+   "claim": "맞는 장난감을 가져왔습니다",
+   "url": "https://theconversation.com/some-dogs-can-pick-up-hundreds-of-words-do-they-learn-like-children-273620",
+   "original": "So Rico was tested in a room where he couldn’t see anyone. He still fetched the correct toys upon hearing the command"
+  },
+  {
+   "claim": "과제 여덟 가지",
+   "url": "https://theconversation.com/some-dogs-can-pick-up-hundreds-of-words-do-they-learn-like-children-273620",
+   "original": "Each dog completed eight tasks designed to measure curiosity, problem solving, memory, learning ability and their ability to follow human communicative cues like pointing or gazing."
+  },
+  {
+   "claim": "세 가지 특징",
+   "url": "https://theconversation.com/some-dogs-can-pick-up-hundreds-of-words-do-they-learn-like-children-273620",
+   "original": "The label-learner dogs consistently showed three key traits."
+  },
+  {
+   "claim": "“이는 아이가 낱말을 배우는 것과 비교할 수 없습니다.”",
+   "url": "https://theconversation.com/some-dogs-can-pick-up-hundreds-of-words-do-they-learn-like-children-273620",
+   "original": "This is not comparable to word learning in children."
+  },
+  {
+   "claim": "하루에 새 낱말을 열 개쯤 익히고, 열일곱 살에는 어휘가 평균 6만 개",
+   "url": "https://theconversation.com/some-dogs-can-pick-up-hundreds-of-words-do-they-learn-like-children-273620",
+   "original": "By around age two, typical English-speaking children learn approximately ten new words each day, reaching an average vocabulary of about 60,000 words by the age of 17."
+  },
+  {
+   "claim": "열여덟 달만 돼도",
+   "url": "https://theconversation.com/some-dogs-can-pick-up-hundreds-of-words-do-they-learn-like-children-273620",
+   "original": "Even at 18 months, children don’t just match a word to whatever they see at the moment."
+  },
+  {
+   "claim": "이름과 물건을 잇는 데 어려움을 겪는 것으로 보인다",
+   "url": "https://theconversation.com/some-dogs-can-pick-up-hundreds-of-words-do-they-learn-like-children-273620",
+   "original": "Even the highly skilled label-learner dogs seem to struggle to understand object-name links this way."
+  }
+ ]
+}
