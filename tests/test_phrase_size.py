@@ -110,6 +110,48 @@ class PhraseSizeTest(unittest.TestCase):
         self.assertIn("연금저축한도", out); self.assertNotIn("전혀다른말", out); self.assertNotIn("공제작은말", out)
         self.assertIn("→ 고를 말: 연금저축한도", out)
 
+    def test_related_says_when_the_tool_has_no_relations_for_a_news_word(self):
+        """검색광고 도구는 광고가 붙지 않는 말(뉴스로 뜬 말)에 넣은 말 하나만 준다 — 조용히 그 말만 재지 않고 --variants로 보낸다."""
+        rc, out, _ = self._run(["--related", "증안펀드"], totals={"증안펀드": 20_000}, tool=[("증안펀드", 47200, 124100)])
+        self.assertEqual(rc, 0)
+        self.assertIn("연관어를 주지 않습니다", out)
+        self.assertIn('--variants "증안펀드"', out)
+        rc, out, _ = self._run(["--related", "연금저축 공제"], totals={"연금저축한도": 8_000},
+                               tool=[("연금저축", 6000, 20000), ("연금저축한도", 300, 900)])
+        self.assertNotIn("연관어를 주지 않습니다", out)
+
+    def test_variants_finds_other_spellings_actually_used(self):
+        """같은 뜻 다른 표기: 줄임말·다른 이름(증안기금·증시안정기금), 토씨는 떼고, 한 번만 나온 꼴은 버리고, 넣은 말 자체는 빼다."""
+        texts = ["증안펀드 가동되나? 증안기금 규모와 투입 시기", "증안기금이 다시 나온다", "증안펀드는 증시안정기금 투입과 같다",
+                 "증시안정기금 투입 소식", "증안펀드란 무엇일까", "증안펀드가 주목받는다", "증권사 실적", "증권사 전망", "증안폰드 오타"]
+        got = [r["phrase"] for r in ps.variant_candidates("증안펀드", texts)]
+        self.assertEqual(got[:2], ["증안기금", "증시안정기금"])
+        self.assertNotIn("증안펀드", got); self.assertNotIn("증권사", got); self.assertNotIn("증안폰드", got)
+        self.assertFalse(any(g.startswith("증안펀드") for g in got))
+        two = ps.variant_candidates("적대적 인수합병", ["적대적 M&A 사례", "적대적 M&A는 왜", "적대적 인수합병 방어", "적대적 관계 정리", "적대적 관계"])
+        self.assertEqual(two[0]["phrase"], "적대적 M&A")
+        self.assertNotIn("적대적 관계", [r["phrase"] for r in two])
+        sub = ps.variant_candidates("손정의 SK하이닉스", ["손정의, 하이닉스 인수 검토", "손정의 하이닉스 통째로", "손정의 SK하이닉스 인수"])
+        self.assertEqual(sub[0]["phrase"], "손정의 하이닉스")
+
+    def test_variants_mode_measures_seed_and_spellings_together(self):
+        items = [{"title": t, "description": ""} for t in ("증안기금 규모", "증안기금이 다시", "증안펀드 가동")]
+        rc, out, _ = self._run(["--variants", "증안펀드"], totals={"증안펀드": 20_000, "증안기금": 4_400},
+                               pages={("증안펀드", 1): items}, tool=[("증안펀드", 47200, 124100), ("증안기금", 4310, 12100)])
+        self.assertEqual(rc, 0)
+        self.assertIn("같은 뜻인지 보기 문장으로 확인하고", out)
+        self.assertIn("보기: 증안기금 규모", out)
+        self.assertIn("→ 고를 말: 증안기금 (월 검색 16,410회 · 경쟁 글 4,400편 · 좁음)", out)
+        rc, out, _ = self._run(["--variants", "외로운 말"], totals={"외로운 말": 100}, tool=[("외로운말", 100, 100)])
+        self.assertIn("두 번 이상 나오지 않았습니다", out)
+
+    def test_aimed_phrase_reads_both_places(self):
+        """노린 말은 `ko.search_phrase`가 정한 자리지만 원고 맨 위에 적혀도 순위를 잰다(빈칸으로 읽혀 기록이 빠졌다)."""
+        self.assertEqual(ps.aimed_phrase({"ko": {"search_phrase": " 배당 역송금 "}}), "배당 역송금")
+        self.assertEqual(ps.aimed_phrase({"search_phrase": "자사주 취득 한도", "ko": {}}), "자사주 취득 한도")
+        self.assertEqual(ps.aimed_phrase({"search_phrase": "밖", "ko": {"search_phrase": "안"}}), "안")
+        self.assertEqual(ps.aimed_phrase({"ko": {"search_phrase": ""}}), "")
+
     def test_related_needs_ad_keys(self):
         err = io.StringIO()
         with mock.patch.dict(os.environ, {"NAVER_CLIENT_ID": "id", "NAVER_CLIENT_SECRET": "sec"}, clear=True), mock.patch.object(ps, "KEY_FILE", ps.Path("/nonexistent/x.env")), redirect_stderr(err):

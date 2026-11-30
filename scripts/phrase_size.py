@@ -1,7 +1,8 @@
 """검색되는 말 후보의 크기를 잰다 — 한 달에 몇 번 검색되는지(수요)와 그 말로 쓴 블로그 글이 몇 편인지(경쟁).
 
     python -m scripts.phrase_size "후보1" "후보2" "후보3"      # 고를 말부터 차례로
-    python -m scripts.phrase_size --related "씨앗 낱말"         # 그 낱말의 연관 검색어를 검색 수 순으로 재어 준다
+    python -m scripts.phrase_size --related "씨앗 낱말"         # 그 낱말의 연관 검색어를 검색 수 순으로 재어 준다(광고가 붙는 말만 — 뉴스로 뜬 말은 하나만 온다)
+    python -m scripts.phrase_size --variants "말"               # 그 말의 같은 뜻 다른 표기(블로그 글·기사에 실제로 쓰인 꼴)를 찾아 함께 잰다
     python -m scripts.phrase_size --json "후보1" "후보2"
     python -m scripts.phrase_size --news "말"                   # 그 말의 최신 기사 제목·매체(국내 매체가 실제로 쓰는 표기와 출처 찾기)
     python -m scripts.phrase_size --official "말"               # 그 말을 다룬 공식 기관 문서(국세청·금융감독원·거래소 …)
@@ -128,11 +129,96 @@ def volumes(phrases: list[str], ad_keys: tuple[str, str, str]) -> dict[str, int]
     return out
 
 
-def related(seed: str, ad_keys: tuple[str, str, str]) -> list[dict]:
-    """씨앗 낱말의 연관 검색어(씨앗의 낱말을 하나라도 품은 것만), 검색 수 많은 순."""
+def related(seed: str, ad_keys: tuple[str, str, str], raw: list[dict] | None = None) -> list[dict]:
+    """씨앗 낱말의 연관 검색어(씨앗의 낱말을 하나라도 품은 것만), 검색 수 많은 순. raw는 이미 받은 도구 응답(없으면 받는다).
+    도구의 연관어는 광고주가 산 말끼리의 관계라 **뉴스로 뜬 말·고유명사는 넣은 말 하나만 돌아온다**(2026-11-30 원 응답 실측) —
+    같은 뜻의 다른 표기는 이 도구가 아니라 `variant_candidates`(`--variants`)가 찾는다."""
     tokens = [t.upper() for t in seed.split() if len(t) >= 2] or [_norm(seed)]
-    rows = [r for r in keyword_tool([seed], ad_keys) if any(t in r["keyword"].upper() for t in tokens)]
+    rows = [r for r in (keyword_tool([seed], ad_keys) if raw is None else raw) if any(t in r["keyword"].upper() for t in tokens)]
     return sorted(rows, key=lambda r: -r["searches"])
+
+
+TOKEN = re.compile(r"[0-9A-Za-z가-힣&]+")
+# 낱말 뒤에 붙는 토씨·어미(긴 것부터 대본다). 떼어 낸 꼴이 다른 곳에 홀로 나올 때만 떼므로 '공매도'·'SK하이닉스인수'는 그대로다.
+JOSA = tuple(sorted({"으로", "에서", "까지", "부터", "처럼", "보다", "에게", "이란", "이라는", "라는", "이라", "라", "이나", "나", "이며", "이고",
+                     "입니다", "이에요", "예요", "이다", "다", "란", "이", "가", "은", "는", "을", "를", "에", "의", "도", "로", "와", "과", "만"},
+                    key=lambda j: -len(j)))
+VARIANT_TOP = 6         # --variants가 재는 다른 표기 수(표기마다 경쟁·기사 호출이 붙는다)
+VARIANT_MIN = 2         # 글·기사 두 곳 이상에 나온 표기만 — 한 번 나온 것은 오타일 수 있다
+
+
+def _strip_josa(tok: str, known: set[str]) -> str:
+    """'증안기금이' → '증안기금' — 떼어 낸 꼴이 다른 곳에 홀로 나올 때만 뗀다('공매도'의 '도'는 안 뗀다)."""
+    for j in JOSA:
+        if tok.endswith(j) and tok[:-len(j)] in known:
+            return tok[:-len(j)]
+    return tok
+
+
+def _subseq(short: str, long: str) -> bool:
+    it = iter(long)
+    return all(ch in it for ch in short)
+
+
+def _alike(a: str, b: str) -> bool:
+    """같은 것을 가리킬 법한 두 낱말: 하나가 다른 하나를 품거나(SK하이닉스·하이닉스), 첫 두 글자가 같거나(증안펀드·증안기금),
+    줄임말 꼴(증안 ⊂ 증시안정기금). 뜻이 같은지는 모른다 — 고르는 쪽이 보기 문장으로 확인한다."""
+    a, b = a.upper(), b.upper()
+    if a == b or min(len(a), len(b)) < 2:
+        return False
+    if a in b or b in a:
+        return True
+    short, long = sorted((a, b), key=len)
+    return short[0] == long[0] and (short[:2] == long[:2] or _subseq(short[:2], long))
+
+
+def variant_candidates(seed: str, texts: list[str], top: int = VARIANT_TOP) -> list[dict]:
+    """글·기사 문장들에서 seed와 같은 자리에 실제로 쓰인 다른 표기. [{phrase, count, example}] — 많이 나온 순.
+    낱말 하나를 비슷한 낱말로 바꾼 꼴(SK하이닉스 → 하이닉스, 증안펀드 → 증안기금)과, 여러 낱말 말이면 같은 길이의 이어진 낱말 가운데
+    seed 낱말을 하나 이상 그 자리에 둔 꼴(적대적 인수합병 → 적대적 M&A — 바뀐 낱말이 비슷한 말이거나 영문일 때만). 지어내지 않는다."""
+    seed_toks = seed.split()
+    n = len(seed_toks)
+    seqs = [TOKEN.findall(t) for t in texts]
+    known = {t for s in seqs for t in s}
+    seqs = [[_strip_josa(t, known) for t in s] for s in seqs]
+    seed_up = [s.upper() for s in seed_toks]
+    counts: dict[str, int] = {}
+    example: dict[str, str] = {}
+    for text, toks in zip(texts, seqs):
+        found: set[str] = set()
+        for i in range(len(toks) - n + 1):
+            gram = toks[i:i + n]
+            if [g.upper() for g in gram] == seed_up:
+                continue
+            same = [g.upper() == s for g, s in zip(gram, seed_up)]
+            if n > 1 and not any(same):
+                continue
+            if all(sm or _alike(g, s) or (n > 1 and re.search(r"[A-Za-z]", g)) for g, s, sm in zip(gram, seed_toks, same)):
+                found.add(" ".join(gram))
+        for f in found:
+            counts[f] = counts.get(f, 0) + 1
+            example.setdefault(f, text)
+    rows = [{"phrase": p, "count": c, "example": example[p]} for p, c in counts.items()
+            if c >= VARIANT_MIN and _norm(p) != _norm(seed)]
+    rows.sort(key=lambda r: -r["count"])
+    out, seen = [], set()
+    for r in rows:   # 띄어쓰기·대소문자만 다른 꼴은 한 번만(키워드 도구가 같은 말로 잰다)
+        if _norm(r["phrase"]) not in seen:
+            seen.add(_norm(r["phrase"]))
+            out.append(r)
+    return out[:top]
+
+
+def variant_texts(seed: str, keys: tuple[str, str], news_keys: tuple[str, str] | None) -> list[str]:
+    """다른 표기를 찾을 문장: 그 말의 블로그 글 90편(제목+요약, 관련도순 세 쪽)과 최신 기사 제목 100건(뉴스 열쇠가 있으면)."""
+    texts = []
+    for start in (1, 1 + PAGE, 1 + 2 * PAGE):
+        page = search(seed, start=start, display=PAGE, keys=keys)
+        texts += [_plain(it.get("title", "")) + " " + _plain(it.get("description", "")) for it in page.get("items") or []]
+        time.sleep(0.15)
+    if news_keys:
+        texts += [a["title"] for a in news(seed, news_keys)[0]]
+    return texts
 
 
 def _hub(url: str, keys: tuple[str, str], params: dict | None = None, body: dict | None = None) -> dict:
@@ -145,6 +231,15 @@ def _hub(url: str, keys: tuple[str, str], params: dict | None = None, body: dict
         data, headers["Content-Type"] = json.dumps(body).encode(), "application/json"
     with urllib.request.urlopen(urllib.request.Request(url, data=data, headers=headers), timeout=30) as r:
         return json.loads(r.read())
+
+
+def aimed_phrase(doc: dict) -> str:
+    """원고가 노린 말. 정해진 자리는 `ko.search_phrase`이지만 루틴이 원고 맨 위(`search_phrase`)에 적은 일이 있어 그 자리도 읽는다 —
+    순위 기록(`naver_rank`)이 이 함수 하나로 읽는다. 둘 다 비었으면 ''."""
+    for v in ((doc.get("ko") or {}).get("search_phrase"), doc.get("search_phrase")):
+        if str(v or "").strip():
+            return str(v).strip()
+    return ""
 
 
 def _plain(text: str) -> str:
@@ -450,16 +545,34 @@ def main(argv: list[str]) -> int:
     ad_keys, news_keys = load_ad_keys(), load_news_keys()
     failed: list[tuple[str, str]] = []
     vol: dict[str, int] = {}
+    if "--variants" in argv and not want_related:
+        seed = " ".join(phrases)
+        try:
+            cands = variant_candidates(seed, variant_texts(seed, keys, news_keys))
+        except NET_ERRORS as e:
+            print(f"⚠ 받지 못했습니다: 다른 표기 찾기 ({type(e).__name__}: {e})", file=sys.stderr)
+            return 3
+        if cands:
+            print(f"'{seed}'의 다른 표기 — 블로그 글·기사에 실제로 쓰인 꼴입니다. **같은 뜻인지 보기 문장으로 확인하고** 다른 뜻이면 고르지 마십시오:")
+            for c in cands:
+                print(f"  {c['count']:>3}곳  {c['phrase']}  — 보기: {c['example'][:90]}")
+        else:
+            print(f"'{seed}'의 다른 표기가 블로그 글·기사에 두 번 이상 나오지 않았습니다 — 넣은 말만 잽니다.")
+        phrases = [seed] + [c["phrase"] for c in cands]
     if want_related:
         if not ad_keys:
             print("⚠ --related는 검색광고 열쇠(SEARCHAD_*)가 있어야 합니다", file=sys.stderr)
             return 2
         seed = " ".join(phrases)
         try:
-            rel = [r for r in related(seed, ad_keys) if r["searches"] >= MIN_SEARCHES]
+            raw = keyword_tool([seed], ad_keys)
+            rel = [r for r in related(seed, ad_keys, raw) if r["searches"] >= MIN_SEARCHES]
         except (urllib.error.URLError, ValueError, TimeoutError) as e:
             print(f"⚠ 받지 못했습니다: 연관 검색어 ({type(e).__name__}: {e})", file=sys.stderr)
             return 3
+        if all(_norm(r["keyword"]) == _norm(seed) for r in raw):
+            print(f"(검색광고 도구가 '{seed}'에는 연관어를 주지 않습니다 — 광고가 붙는 말끼리의 관계라 뉴스로 뜬 말·고유명사는 넣은 말 하나만 옵니다. "
+                  f"같은 뜻의 다른 표기는 `--variants \"{seed}\"`로 찾으십시오.)")
         if len(rel) > RELATED_TOP:
             print(f"(연관 검색어 {len(rel)}개 중 검색 수 상위 {RELATED_TOP}개만 잽니다)")
         vol = {r["keyword"]: r["searches"] for r in rel[:RELATED_TOP]}
