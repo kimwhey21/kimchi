@@ -1264,6 +1264,7 @@ See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace 
 /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/yfinance/scrapers/quote.py:576: Pandas4Warning: The inplace keyword in DataFrame.set_index is deprecated and will be removed in a future version (PDEP-8).
 See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
   df.set_index('GradeDate', inplace=True)
+[안내] 월가 리포트 야후 대체 경로: 의견 이력 마지막 날짜 2026-11-12 — 원천이 멈춘 것으로 셉니다
 /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/yfinance/base.py:716: Pandas4Warning: The inplace keyword in DataFrame.rename is deprecated and will be removed in a future version (PDEP-8).
 See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
   df.rename(columns={'Surprise (%)': 'Surprise(%)'}, inplace=True)
@@ -1322,24 +1323,26 @@ See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace 
   엔비디아              9.2     +58.8%     -37.0%       -37.3%    59
   머크               15.9     +13.6%     -12.0%        -9.4%    26
   메타               17.8     +33.0%     -24.8%       -18.8%    58
-  알파벳              19.3     +33.6%     -25.1%       -27.8%    54
+  알파벳              19.2     +33.6%     -25.1%       -27.8%    54
   마이크로소프트          20.1     +30.6%     -23.4%       -12.9%    54
   아마존              23.7     +26.1%     -20.7%        -9.9%    60
-  디어               28.8      +6.4%      -6.0%        -8.6%    23
+  디어               24.8      +6.4%      -6.0%        -8.6%    23
   인텔               33.1     +50.7%     -33.6%       -58.4%    43
   애플               33.5      -1.9%      +1.9%        -1.9%    38
   월마트              40.3      +5.2%      -4.9%        -3.8%    41
-  코인베이스            41.0     +80.7%     -44.7%       -63.5%    36
-  테슬라             191.6      +2.0%      -2.0%       -17.1%    41
+  코인베이스            40.8     +80.7%     -44.7%       -63.5%    36
+  테슬라             191.2      +2.0%      -2.0%       -17.1%    41
   (내년 적자 예상: 모더나)
   (추정치 없음: 필라델피아 반도체 ETF, WTI 원유)
 
-[의견 변경] US · 최근 7일 · 상향 0 하향 0 (의견 유지 0건은 뺐습니다)
-  빈 결과도 결과입니다 — 그 주에 의견 변경이 없었다는 뜻입니다. 날짜는 야후가 기록한 날로, 보도일과 하루 다를 수 있습니다(감사 F-188: 웰스파고 코인베이스 건 엔진 10/2, 보도 10/1) — '같은 날'이라고 쓰기 전에 출처에서 날짜를 확인하십시오.
+  ⚠ 16건을 받지 못했습니다. 아래 결과는 **일부입니다** — `0건`을 '그런 일이 없었다'로 읽지 마십시오.
+[의견 변경] US · 최근 7일 · 상향 0 하향 0 (의견 유지 0건은 뺐습니다) · 야후 이력 마지막 2026-11-12
+  야후 의견 이력이 2026-11-12에 멈춰 있습니다 — 그 뒤 변경은 받지 못했습니다(0건은 '변경이 없었다'가 아닙니다). 의견 변경을 쓰려면 뉴스에서 직접 찾고 출처를 적으십시오.
 
-  ⚠ 1건을 받지 못했습니다. 아래 결과는 **일부입니다** — `0건`을 '그런 일이 없었다'로 읽지 마십시오.
+  ⚠ 201건을 받지 못했습니다. 아래 결과는 **일부입니다** — `0건`을 '그런 일이 없었다'로 읽지 마십시오.
 [월가 리포트] US · 오늘 · 0건 (상향 0 하향 0 신규 0 목표가 상향 0 하향 0) · 출처 yahoo-fallback
   ⚠ MarketBeat 페이지 1장을 받지 못했습니다 — 야후 대체 경로로 돌렸습니다.
+  ⚠ 야후 대체 경로에서 200종목을 받지 못했습니다 — 0건은 '오늘 변경 없음'이 아니라 '자료 없음'입니다. 월가 의견은 뉴스에서 찾고 출처를 적으십시오.
   핵심 내용은 여기 없습니다 — 루틴이 상위 몇 건만 출처를 열어 한 줄로 붙입니다. 야후 대체 경로면 목표주가가 없습니다.
 
 [실적 일정] US · 앞으로 21일
