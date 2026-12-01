@@ -1,0 +1,127 @@
+{
+ "kind": "feature",
+ "series": "매거진",
+ "group": "기업과 기술",
+ "date": "2026-12-02",
+ "slug": "ai-datacenter-farmland-one-in-five",
+ "radar_origin": "The Conversation: How AI data centers feed on farmland and the nation’s agricultural crisis",
+ "featured_photo": {
+  "url": "https://images.unsplash.com/photo-1631830729777-b89d676ef54f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDQzMzk2fDB8MXxzZWFyY2h8MXx8ZmFybWxhbmQlMjBwb3dlciUyMGxpbmVzfGVufDB8MHx8fDE3OTYxNDUwOTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "unsplash_id": "3X1GkJEeCZw",
+  "credit": "Unsplash / Artem Kniaz"
+ },
+ "sources": [
+  {
+   "name": "더 컨버세이션",
+   "title": "How AI data centers feed on farmland and the nation’s agricultural crisis (2026-12-01)",
+   "url": "https://www.yahoo.com/news/us/articles/ai-data-centers-feed-farmland-140418891.html"
+  },
+  {
+   "name": "WKYT",
+   "title": "Woodford County bans data centers countywide (2026-09-11)",
+   "url": "https://www.wkyt.com/2026/09/11/woodford-county-bans-data-centers-countywide/"
+  },
+  {
+   "name": "WEKU",
+   "title": "A Kentucky county becomes first in state to permanently ban data center construction (2026-09-11)",
+   "url": "https://www.weku.org/the-commonwealth/2026-09-11/a-kentucky-county-becomes-first-in-state-to-permanently-ban-data-center-construction"
+  }
+ ],
+ "tags": [
+  "AI데이터센터",
+  "농지",
+  "우드포드카운티"
+ ],
+ "ko": {
+  "title": "데이터센터 땅값 15만 달러, 농부는 어디서 일할까",
+  "title_candidates": [
+   "데이터센터 땅값 15만 달러, 농부는 어디서 일할까",
+   "켄터키의 한 카운티가 데이터센터를 영구히 막은 이유",
+   "데이터센터 다섯 곳 중 한 곳은 왜 농지에 섰을까"
+  ],
+  "narrative": [
+   {
+    "heading": "",
+    "body": "AI는 구름 속에서 돌아가는 것처럼 말하지만, 데이터센터는 땅 위에 서 있습니다.\n그 땅이 어디였는지 위성사진으로 추적했더니, 운영 중인 데이터센터 다섯 곳 가운데 한 곳 가까이가 2008년에 농사를 짓거나 가축을 키우던 땅이었습니다.\n짓는 쪽에게 농지는 평평하고 넓어서 값진 땅이고, 농사짓는 쪽에게는 하나뿐인 일터입니다.\n그렇다면 AI 데이터센터가 늘어날수록 농부는 어떤 값을 치르게 될까요?"
+   },
+   {
+    "heading": "위성사진이 보여 준 땅의 이력",
+    "body": "미국 아메리칸대 연구진은 학술 매체 더 컨버세이션에 연구 결과를 소개했습니다.\n아직 정식 발표 전인 이 연구에서 2026년 말 운영 중인 데이터센터의 약 5분의 1은 2008년에 농장이나 목장이던 땅 위에 있었습니다.\n짓고 있거나 계획 중인 데이터센터는 3분의 1 이상이 농지를 대체하고, 합치면 수만 에이커입니다.\n데이터센터 한 곳의 평균 부지는 2022년 이후 두 배로 늘어 224에이커, 약 0.9제곱킬로미터가 됐습니다."
+   },
+   {
+    "heading": "땅값이 오르면 농사는 어떻게 될까",
+    "body": "연구진은 땅값이 이미 전례 없는 수준으로 뛰었다고 썼습니다.\n오하이오에서는 데이터센터 입찰이 들어오자 에이커당 8,000달러이던 값이 15만 달러까지 올랐습니다.\n땅을 빌려 농사짓는 사람은 더 힘듭니다. 미국 농지의 40%에 가까운 땅을 빌려 쓰는 농민들이 사상 최고 수준에 가까운 임대료를 내고 있다고 합니다.\n땅 주인이 값을 높게 받고 팔 수 있다는 점은 이 이야기의 다른 쪽 얼굴이기도 합니다."
+   },
+   {
+    "heading": "켄터키의 한 카운티는 아예 막았습니다",
+    "body": "켄터키주 우드포드 카운티는 9월 데이터센터 건설을 영구히 금지하는 조례를 만장일치로 통과시켰습니다.\nWEKU가 전한 켄터키주 카운티협회 설명으로는, 협회가 아는 한 주에서 처음 있는 영구 금지입니다.\n지역 방송 WKYT에 카운티 판사 제임스 케이는 이렇게 말했습니다.\n“우드포드 카운티 경제의 미래는 산업이나 데이터센터가 아니라고 믿습니다. 미래는 농업입니다.”\n케이는 주민들이 특히 우량 농지에 데이터센터가 들어오는 것을 원하지 않는다는 뜻을 분명히 했다고 전했습니다."
+   },
+   {
+    "heading": "금지만으로 답이 될까",
+    "body": "WEKU 보도에서 케이는 아직 구체적으로 제안한 개발업자는 없지만 개발업자들이 ‘모든 곳을 보고 있다’고 말했습니다.\n주 안의 다른 지역은 영구 금지 대신 임시 중단으로 규제 방안을 따져 보고 있습니다.\n금지는 농지를 지키지만, 그 수요는 다른 땅으로 옮겨 갈 수 있습니다.\n더 컨버세이션 연구진도 반대 여론이 좌우·도농을 가리지 않고 퍼지고 있다고 짚었습니다.\n한국의 데이터센터는 어떤 땅 위에 지어지고 있을까요, 우리는 그 이력을 얼마나 알고 있을까요?"
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "claim": "2008년에 농사를 짓거나 가축을 키우던 땅",
+   "url": "https://www.yahoo.com/news/us/articles/ai-data-centers-feed-farmland-140418891.html",
+   "original": "nearly 1 in 5 data centers operating in late 2026 sit on land that was farmed or ranched in 2008."
+  },
+  {
+   "claim": "다섯 곳 가운데 한 곳 가까이",
+   "url": "https://www.yahoo.com/news/us/articles/ai-data-centers-feed-farmland-140418891.html",
+   "original": "nearly 1 in 5 data centers operating in late 2026 sit on land that was farmed or ranched in 2008."
+  },
+  {
+   "claim": "약 5분의 1은 2008년에 농장이나 목장이던 땅",
+   "url": "https://www.yahoo.com/news/us/articles/ai-data-centers-feed-farmland-140418891.html",
+   "original": "nearly 1 in 5 data centers operating in late 2026 sit on land that was farmed or ranched in 2008."
+  },
+  {
+   "claim": "3분의 1 이상이 농지를 대체하고",
+   "url": "https://www.yahoo.com/news/us/articles/ai-data-centers-feed-farmland-140418891.html",
+   "original": "More than one-third of data centers now planned or under construction displace farmland, adding up to tens of thousands of acres"
+  },
+  {
+   "claim": "2022년 이후 두 배로 늘어 224에이커",
+   "url": "https://www.yahoo.com/news/us/articles/ai-data-centers-feed-farmland-140418891.html",
+   "original": "Since 2022, the average size of a data center campus has doubled to 224 acres (91 hectares), about a third of a square mile."
+  },
+  {
+   "claim": "에이커당 8,000달러이던 값이 15만 달러까지",
+   "url": "https://www.yahoo.com/news/us/articles/ai-data-centers-feed-farmland-140418891.html",
+   "original": "in Ohio, up from US$8,000 per acre to $150,000 an acre"
+  },
+  {
+   "claim": "40%에 가까운 땅",
+   "url": "https://www.yahoo.com/news/us/articles/ai-data-centers-feed-farmland-140418891.html",
+   "original": "Those farmers who lease nearly 40% of the nation's farmland pay near-record-high rental rates"
+  },
+  {
+   "claim": "9월 데이터센터 건설을 영구히 금지하는 조례를 만장일치로",
+   "url": "https://www.weku.org/the-commonwealth/2026-09-11/a-kentucky-county-becomes-first-in-state-to-permanently-ban-data-center-construction",
+   "original": "After the ordinance unanimously passed, Woodford County Judge-Executive James Kay"
+  },
+  {
+   "claim": "주에서 처음 있는 영구 금지",
+   "url": "https://www.weku.org/the-commonwealth/2026-09-11/a-kentucky-county-becomes-first-in-state-to-permanently-ban-data-center-construction",
+   "original": "Woodford County is the first Kentucky county the organization is aware of to pass such a permanent ban on data center construction."
+  },
+  {
+   "claim": "“우드포드 카운티 경제의 미래는 산업이나 데이터센터가 아니라고 믿습니다. 미래는 농업입니다.”",
+   "url": "https://www.wkyt.com/2026/09/11/woodford-county-bans-data-centers-countywide/",
+   "original": "“We believe that the future of Woodford County’s economy is not industry and data centers. The future is farming,” Kay said."
+  },
+  {
+   "claim": "주민들이 특히 우량 농지에 데이터센터가 들어오는 것을 원하지 않는다",
+   "url": "https://www.wkyt.com/2026/09/11/woodford-county-bans-data-centers-countywide/",
+   "original": "the people of Woodford County were speaking loud and clear that they didn’t want to see a data center come in - particularly on prime farmland"
+  },
+  {
+   "claim": "‘모든 곳을 보고 있다’",
+   "url": "https://www.weku.org/the-commonwealth/2026-09-11/a-kentucky-county-becomes-first-in-state-to-permanently-ban-data-center-construction",
+   "original": "developers have not pitched any specific data center proposal within the county but that such developers are “looking at everywhere.”"
+  }
+ ]
+}
