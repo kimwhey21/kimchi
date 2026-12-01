@@ -85,3 +85,27 @@ class StreetFallbackTest(unittest.TestCase):
         self.assertEqual(result["source"], "yahoo-fallback")
         self.assertEqual([r["ticker"] for r in result["rows"]], ["AAA"])
         self.assertEqual(result["fetch_failed"], 2)     # 빈 MarketBeat 1 + 못 받은 종목 1
+        self.assertEqual((result["pages_failed"], result["fallback_failed"]), (1, 1))
+
+    def test_fallback_where_every_ticker_is_empty_says_no_data(self) -> None:
+        """모든 종목이 빈 의견 이력이면 '오늘 변경 없음'이 아니라 '자료 없음'(2026-12-01)."""
+        import io
+        import sys
+        from contextlib import redirect_stdout
+        import pandas as pd
+        from unittest import mock
+        from src import story_engines as se
+        blank = mock.MagicMock(); blank.upgrades_downgrades = pd.DataFrame()
+        fake_yf = mock.MagicMock(); fake_yf.Ticker.return_value = blank
+        empty_page = mock.MagicMock(status_code=200, text="<html></html>")
+        universe = mock.MagicMock(text="Symbol,Name\nAAA,a\nBBB,b\n")
+        with mock.patch.dict(sys.modules, {"yfinance": fake_yf}), \
+             mock.patch.object(se.requests, "get", side_effect=[empty_page, universe]), \
+             mock.patch.object(se, "_STREET_FALLBACK_FILE", mock.MagicMock(exists=lambda: False)):
+            result = se.street()
+        self.assertEqual((result["pages_failed"], result["fallback_failed"]), (1, 2))
+        out = io.StringIO()
+        with redirect_stdout(out):
+            se._print(result)
+        self.assertIn("'자료 없음'", out.getvalue())
+        self.assertIn("MarketBeat 페이지 1장", out.getvalue())

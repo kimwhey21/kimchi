@@ -83,6 +83,25 @@ class RatingsTest(unittest.TestCase):
         self.assertEqual([c["action"] for c in result["changes"]], ["down", "init"])
         self.assertEqual(result["downgrade_count"], 1)
 
+    def test_every_ticker_empty_is_a_failure_not_no_change(self) -> None:
+        """2026-12-01: 깃허브 실행에서 야후가 모든 종목에 빈 의견 이력을 줬는데 엔진은 열흘 넘게 '의견 변경이 없었다'고 찍었다.
+        한 종목만 비면(ETF) 진짜 0건, 모두 비면 못 받은 것."""
+        import pandas as pd
+        empty = mock.Mock(); empty.upgrades_downgrades = pd.DataFrame()
+        full = mock.Mock(); full.upgrades_downgrades = pd.DataFrame(
+            [{"Firm": "A", "FromGrade": "Buy", "ToGrade": "Buy", "Action": "main"}], index=pd.to_datetime(["2020-01-02"]))
+        watch = [{"ticker": "AAA", "name": "가"}, {"ticker": "ETF", "name": "나"}]
+        with mock.patch.object(story_engines, "core_watchlist", return_value=watch), \
+             mock.patch.object(story_engines, "_resolve_yahoo", lambda e, m: (e["ticker"], empty)):
+            gone = story_engines.ratings("us")
+        self.assertEqual(gone["fetch_failed"], 2)
+        self.assertIn("자료를 못 받았다", gone["note"])
+        with mock.patch.object(story_engines, "core_watchlist", return_value=watch), \
+             mock.patch.object(story_engines, "_resolve_yahoo", lambda e, m: (e["ticker"], full if e["ticker"] == "AAA" else empty)):
+            quiet = story_engines.ratings("us")
+        self.assertEqual(quiet["fetch_failed"], 0)
+        self.assertIn("빈 결과도 결과입니다", quiet["note"])
+
 
 class InsidersTest(unittest.TestCase):
     ATOM = ("<feed xmlns='http://www.w3.org/2005/Atom'><entry>"

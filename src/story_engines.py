@@ -197,7 +197,7 @@ def ratings(market: str, days: int = 7) -> dict:
     의견이 아니라 **바뀌었다는 사실**이므로, 변경 이력만 봅니다.
     """
     cutoff = dt.datetime.now() - dt.timedelta(days=days)
-    changes, failed = [], 0
+    changes, failed, asked, empty = [], 0, 0, 0
     for entry in core_watchlist(market):
         symbol, ticker = _resolve_yahoo(entry, market)
         if ticker is None:
@@ -208,8 +208,10 @@ def ratings(market: str, days: int = 7) -> dict:
         except Exception:
             failed += 1
             continue
+        asked += 1
         if frame is None or len(frame) == 0:
-            continue                            # 진짜 0건. 실패가 아닙니다.
+            empty += 1                          # 이 종목만이면 진짜 0건(ETF·원자재) — 전부면 아래에서 실패로 센다
+            continue
         try:
             recent = frame[frame.index >= cutoff.strftime("%Y-%m-%d")]
         except Exception:
@@ -224,6 +226,12 @@ def ratings(market: str, days: int = 7) -> dict:
                 "to_grade": row.get("ToGrade"),
                 "action": row.get("Action"),
             })
+    # 의견 이력은 몇 년치가 쌓여 있어 대형주는 늘 수백 줄이다 — **모든 종목이 빈 표**면 '변경 없음'이 아니라 '못 받음'이다
+    # (2026-12-01: 깃허브 실행에서 11/20부터 야후가 모든 종목에 빈 표를 줬고, 엔진은 열흘 넘게 "의견 변경이 없었다"고 찍었다.
+    # 같은 판본이 다른 곳에서는 종목마다 수백 줄을 받았다). 한국은 원래 자료가 거의 없어 따로 알린다(아래 note).
+    all_empty = market != "kr" and asked > 0 and empty == asked
+    if all_empty:
+        failed += empty
     changes.sort(key=lambda c: c["date"], reverse=True)
     # 야후는 '유지(reiterate)'까지 같은 표에 담습니다. 한 주에 스무 건이 나오는데
     # 대부분이 `Buy → Buy`라 이야기가 되지 않습니다. 실제로 등급이 바뀐 것과
@@ -237,7 +245,9 @@ def ratings(market: str, days: int = 7) -> dict:
         "changes": moved,
         "reiterations": len(changes) - len(moved),
         "upgrade_count": len(upgrades), "downgrade_count": len(downgrades),
-        "note": ("빈 결과도 결과입니다 — 그 주에 의견 변경이 없었다는 뜻입니다. 날짜는 야후가 기록한 날로, 보도일과 하루 다를 수 있습니다"
+        "note": ("야후가 모든 종목의 의견 이력을 빈 표로 보냈습니다 — 0건은 '변경이 없었다'가 아니라 '자료를 못 받았다'입니다. "
+                 "의견 변경을 쓰려면 뉴스에서 직접 찾고 출처를 적으십시오." if all_empty else
+                 "빈 결과도 결과입니다 — 그 주에 의견 변경이 없었다는 뜻입니다. 날짜는 야후가 기록한 날로, 보도일과 하루 다를 수 있습니다"
                  "(감사 F-188: 웰스파고 코인베이스 건 엔진 10/2, 보도 10/1) — '같은 날'이라고 쓰기 전에 출처에서 날짜를 확인하십시오."
                  if market != "kr" else
                  "야후는 한국 증권사 의견을 거의 주지 않습니다 — 0건은 '변경이 없었다'가 아니라 '자료가 없다'입니다(감사 F-106). "
@@ -320,13 +330,16 @@ def _street_fallback(days: int) -> tuple[list[dict], int]:
             tickers = _STREET_FALLBACK_FILE.read_text(encoding="utf-8").split()
     cutoff = dt.datetime.now() - dt.timedelta(days=days)
     out: list[dict] = []
+    asked = empty = 0
     for symbol in tickers[:200]:
         try:
             frame = yf.Ticker(symbol).upgrades_downgrades
         except Exception:  # noqa: BLE001 — 센다(조용한 실패 금지)
             failed += 1
             continue
+        asked += 1
         if frame is None or len(frame) == 0:
+            empty += 1
             continue
         index = frame.index.tz_localize(None) if getattr(frame.index, "tz", None) is not None else frame.index
         for when, row in frame[index >= cutoff].iterrows():
@@ -337,6 +350,8 @@ def _street_fallback(days: int) -> tuple[list[dict], int]:
                         "rank": 0 if action != "init" else 1, "from_grade": row.get("FromGrade") or None,
                         "to_grade": row.get("ToGrade"), "target_from": None, "target_to": None,
                         "price": None, "date": str(when)[:10]})
+    if asked and empty == asked:   # S&P 500 종목이 모두 빈 의견 이력 — '오늘 변경 없음'이 아니라 못 받은 것(ratings와 같은 까닭)
+        failed += empty
     return out, failed
 
 
@@ -358,6 +373,7 @@ def street(days: int = 1) -> dict:
                 failed += 1      # 200인데 표가 비었다 — 화면 구조가 바뀐 것일 수 있다("0건"과 구분해 알린다)
             break
         rows += got
+    pages_failed, fallback_failed = failed, 0
     if not rows:
         source = "yahoo-fallback"
         rows, fallback_failed = _street_fallback(days)
@@ -374,6 +390,7 @@ def street(days: int = 1) -> dict:
     counts = {k: sum(1 for r in unique if r["action"] == k) for k in ("up", "down", "init", "pt_up", "pt_down", "pt_set", "reiterate")}
     return {"engine": "street", "market": "us", "days": days, "asof": dt.date.today().isoformat(),
             "source": source, "rows": picked, "total": len(unique), "counts": counts, "fetch_failed": failed,
+            "pages_failed": pages_failed, "fallback_failed": fallback_failed,
             "note": "핵심 내용은 여기 없습니다 — 루틴이 상위 몇 건만 출처를 열어 한 줄로 붙입니다. "
                     "야후 대체 경로면 목표주가가 없습니다."}
 
@@ -1130,8 +1147,13 @@ def _print(result: dict) -> None:
             grade = f"{row['from_grade']} → {row['to_grade']}" if row.get("from_grade") else (row.get("to_grade") or "")
             target = f"{row['target_from']} → {row['target_to']}" if row.get("target_from") else (row.get("target_to") or "")
             print(f"  {row['ticker']:<6} {label[row['action']]:<8} {str(row['firm'])[:24]:<25} {grade:<24} {target}")
-        if result["fetch_failed"]:
-            print(f"  ⚠ 페이지 {result['fetch_failed']}장을 받지 못했습니다 — 위 목록은 일부일 수 있습니다.")
+        if result.get("pages_failed"):
+            print(f"  ⚠ MarketBeat 페이지 {result['pages_failed']}장을 받지 못했습니다"
+                  + (" — 야후 대체 경로로 돌렸습니다." if result["source"] == "yahoo-fallback" else " — 위 목록은 일부일 수 있습니다."))
+        if result.get("fallback_failed"):
+            print(f"  ⚠ 야후 대체 경로에서 {result['fallback_failed']}종목을 받지 못했습니다"
+                  + (" — 0건은 '오늘 변경 없음'이 아니라 '자료 없음'입니다. 월가 의견은 뉴스에서 찾고 출처를 적으십시오."
+                     if not result["rows"] else "."))
         print("  " + result["note"])
     elif engine == "earnings":
         print(f"[실적 일정] {result['market'].upper()} · 앞으로 {result['days']}일")
