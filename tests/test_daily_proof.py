@@ -345,6 +345,8 @@ class CalendarTablesTest(unittest.TestCase):
         late = c("2027-12-02")
         self.assertTrue(any("2028년 휴장일이 stock_db" in x for x in late))
         self.assertTrue(any("뉴욕증시 2028년" in x for x in late))
+        self.assertTrue(any("2028년 조기 마감일" in x for x in late))
+        self.assertFalse(any("조기 마감일" in x for x in c("2026-12-01")))     # 2027-11-26이 들어 있다
         self.assertTrue(any("2027년 수능일이" in x for x in c("2027-07-01")))
 
 

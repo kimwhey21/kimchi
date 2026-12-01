@@ -396,9 +396,34 @@ class UsAuditFixesTest(unittest.TestCase):
     def test_official_series_missing_the_previous_session_is_not_used(self) -> None:
         entry = {"name": "다우존스", "price": 51511.59, "change_pct": -0.68, "trading_date": "2026-09-23"}
         series = {"2026-09-21": 52048.83, "2026-09-23": 51511.59}            # 9/22 줄이 빠졌다
-        problem = fetch_us._check_change("^DJI", entry, series, "2026-09-23")
+        with mock.patch.object(fetch_us, "_committed_close", return_value=None):
+            problem = fetch_us._check_change("^DJI", entry, series, "2026-09-23")
         self.assertIn("전 거래일은 2026-09-22", problem)
         self.assertEqual(entry["change_pct"], -0.68)                        # 이틀치로 덮어쓰지 않는다
+
+    def test_missing_previous_session_is_checked_against_our_verified_file(self) -> None:
+        """2026-12-01: 나스닥 공식 이력이 조기 마감일(11/27) 줄을 늦게 올렸다 — 우리가 두 원천으로 확인해 커밋한 11/27 값으로 등락률을 맞춘다.
+        맞으면 통과(공식 값으로 덮어쓰지 않는다), 다르면 멈춘다."""
+        entry = {"name": "엔비디아", "price": 152.55, "change_pct": 1.37, "trading_date": "2026-11-30"}
+        series = {"2026-11-25": 149.3, "2026-11-30": 152.55}                 # 11/27 줄이 아직 없다
+        with mock.patch.object(fetch_us, "_committed_close", return_value=150.49), mock.patch("builtins.print"):
+            self.assertIsNone(fetch_us._check_change("NVDA", entry, series, "2026-11-30"))
+        self.assertEqual(entry["change_pct"], 1.37)
+        entry["change_pct"] = 2.18                                           # 11/25 대비 이틀치
+        with mock.patch.object(fetch_us, "_committed_close", return_value=150.49):
+            self.assertIn("다릅니다", fetch_us._check_change("NVDA", entry, series, "2026-11-30"))
+
+    def test_early_close_day_takes_the_one_pm_close(self) -> None:
+        """2026-11-27(추수감사절 다음 날) 13:00 ET 마감 — 16:00 뒤 체결만 종가로 치면 그날을 통째로 잃는다. 보통 날 13:00은 여전히 장중 값."""
+        def quote(when):
+            r = mock.Mock(); r.json.return_value = {"FormattedQuoteResult": {"FormattedQuote": [{"last": "150.49", "last_time": when, "change_pct": "0.80%"}]}}
+            return r
+        with mock.patch.object(fetch_us.requests, "get", return_value=quote("2026-11-27T13:00:00.000-0500")):
+            self.assertEqual(fetch_us.cnbc_close("NVDA", "2026-11-27"), 150.49)
+        with mock.patch.object(fetch_us.requests, "get", return_value=quote("2026-11-30T13:00:00.000-0500")):
+            self.assertIsNone(fetch_us.cnbc_close("NVDA", "2026-11-30"))
+        self.assertEqual(fetch_us.us_close_time("2026-12-24"), fetch_us.dt.time(13, 0))
+        self.assertEqual(fetch_us.us_close_time("2026-12-23"), fetch_us.dt.time(16, 0))
 
     def test_previous_session_skips_weekends_and_holidays(self) -> None:
         self.assertEqual(fetch_us.previous_us_session("2026-09-08"), "2026-09-04")   # 노동절 월요일 건너뜀

@@ -573,9 +573,19 @@ def _naver_basic(code: str, day: str) -> dict | None:
     except (requests.RequestException, ValueError) as exc:
         print(f"[안내] 네이버 기본 시세 {code}: {exc}")
         return None
+    halted = (body.get("tradeStopType") or {}).get("name") == "HALTED"
     if str(body.get("localTradedAt") or "")[:10] != day:
-        return None
-    return {"close": _num(body.get("closePrice")), "halted": (body.get("tradeStopType") or {}).get("name") == "HALTED"}
+        # 기본 시세는 늘 '오늘' 값이다 — 다음 날 아침 재시도나 거래정지 종목(체결이 없어 날짜만 넘어간다)은 그날 값을 못 준다.
+        # 그날 줄은 같은 네이버의 일별 시세에서 읽는다(2026-12-01: 거래정지 중 기준가가 2,410→970으로 바뀐 한국유니온제약을
+        # 다음은 2,410·거래소는 970으로 내서 가리지 못했고, 한 종목 때문에 종목 데이터베이스 전체가 이틀 멈췄다).
+        try:
+            rows = requests.get(f"{NAVER}/stock/{code}/price", params={"page": 1, "pageSize": 10}, headers=UA, timeout=20).json()
+        except (requests.RequestException, ValueError) as exc:
+            print(f"[안내] 네이버 일별 시세 {code}: {exc}")
+            return None
+        row = next((r for r in rows or [] if isinstance(r, dict) and str(r.get("localTradedAt") or "")[:10] == day), None)
+        return {"close": _num(row.get("closePrice")), "halted": halted} if row else None
+    return {"close": _num(body.get("closePrice")), "halted": halted}
 
 
 def apply_prices(listing: list[dict], daily: dict[str, list[dict]], needed: set[str], fallback_day: str, official,

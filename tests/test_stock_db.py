@@ -581,6 +581,27 @@ class KrxPricesTest(unittest.TestCase):
         self.assertEqual(row["close"], 1841000.0)
         self.assertTrue(any("다음=네이버" in n for n in notes))
 
+    def test_naver_reads_the_day_from_its_daily_list_when_basic_has_moved_on(self):
+        """2026-12-01: 거래정지 종목(체결이 없어 기본 시세 날짜만 오늘로 넘어간다)·다음 날 아침 재시도 — 기본 시세에 그날 값이 없으면
+        같은 네이버 일별 시세의 그날 줄로 가린다. 그날 줄도 없으면 None(가리지 않는다)."""
+        def get(url, params=None, headers=None, timeout=None):
+            if url.endswith("/basic"):
+                return _Resp({"localTradedAt": "2026-12-01T11:38:20+09:00", "closePrice": "970", "tradeStopType": {"name": "HALTED"}})
+            if url.endswith("/price"):
+                return _Resp([{"localTradedAt": "2026-12-01", "closePrice": "970"}, {"localTradedAt": "2026-11-30", "closePrice": "970"},
+                              {"localTradedAt": "2026-11-27", "closePrice": "2,410"}])
+            raise AssertionError(url)
+        with mock.patch.object(sdb, "settled", return_value=True), mock.patch.object(sdb.requests, "get", side_effect=get):
+            self.assertEqual(sdb._naver_basic("080720", "2026-11-30"), {"close": 970.0, "halted": True})
+            self.assertEqual(sdb._naver_basic("080720", "2026-11-27"), {"close": 2410.0, "halted": True})
+            self.assertIsNone(sdb._naver_basic("080720", "2026-11-20"))
+        row = {**self.ROW, "code": "080720"}
+        rows = [{"d": "2026-11-27", "c": 2410.0, "base": 2410.0}, {"d": "2026-11-30", "c": 2410.0, "base": 2410.0}]
+        problems, notes = sdb.apply_krx([row], {"080720": rows}, {"2026-11-30": {"080720": [970, 970]}},
+                                        third=lambda c, d: None, naver_basic=lambda c, d: {"close": 970.0, "halted": True})
+        self.assertEqual(problems, [])
+        self.assertEqual(row["close"], 970.0)
+
     def test_base_only_dispute_uses_the_exchange_base(self):
         """사진 기준가가 전일 종가 그대로(sv 없이 pcv)이고 다음 기준가가 다르면 다음(거래소 기준가)이 맞다 — 10/2 액면병합 종목들."""
         row = {**self.ROW, "code": "084680"}

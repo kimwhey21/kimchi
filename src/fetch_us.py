@@ -82,6 +82,12 @@ class NewListing(ValueError):
     """상장 첫날이라 일봉이 하나뿐인 종목 — 전일 종가가 없어 등락률을 낼 수 없다."""
 
 
+def us_close_time(day: str) -> dt.time:
+    """그날 뉴욕증시 정규장 마감 시각(ET) — 보통 16:00, 조기 마감일(`daily_proof.US_EARLY_CLOSE`)은 13:00."""
+    from src.daily_proof import US_EARLY_CLOSE
+    return dt.time(13, 0) if day in US_EARLY_CLOSE else dt.time(16, 0)
+
+
 def _fill_closed_session(hist, quote_metadata: dict, ticker: str):
     """마지막 일봉 종가가 비었는데(NaN) 그날 정규장이 끝난 뒤의 regularMarketPrice가 있으면 그 값으로 채웁니다.
 
@@ -102,7 +108,7 @@ def _fill_closed_session(hist, quote_metadata: dict, ticker: str):
     except (TypeError, ValueError):
         return hist
     last_day = hist.index[-1].date()
-    if stamp.date() != last_day or (stamp.hour, stamp.minute) < (16, 0) or not math.isfinite(price):
+    if stamp.date() != last_day or stamp.time() < us_close_time(last_day.isoformat()) or not math.isfinite(price):
         return hist
     print(f"[안내] {ticker}: 야후 일봉의 {last_day} 종가가 비어 정규장 마감 가격 {price}로 채웁니다(공식 원천과 뒤에서 대조)")
     hist = hist.copy()
@@ -419,7 +425,7 @@ def _cnbc_number(text) -> float | None:
 
 
 def cnbc_close(ticker: str, day: str) -> float | None:
-    """CNBC의 그날 종가. 마지막 체결 시각이 그날 정규장 마감(16:00 ET) 이후일 때만 — 장중 값은 쓰지 않는다. 못 받으면 None.
+    """CNBC의 그날 종가. 마지막 체결 시각이 그날 정규장 마감(16:00 ET, 조기 마감일은 13:00 — `us_close_time`) 이후일 때만 — 장중 값은 쓰지 않는다. 못 받으면 None.
     CNBC가 준 그날 등락률(%)은 `_CNBC_CHANGE[ticker]`에 둔다 — 공식 원천이 없는 예외 항목(TWO_SOURCE_ONLY)의 등락률을 맞출 때 쓴다."""
     _CNBC_CHANGE.pop(ticker, None)
     symbol = _CNBC_INDEX.get(ticker) or ticker.replace("-", ".")
@@ -432,7 +438,7 @@ def cnbc_close(ticker: str, day: str) -> float | None:
     except (requests.RequestException, ValueError, KeyError, IndexError, TypeError) as exc:
         print(f"[안내] CNBC {symbol}: {exc}")
         return None
-    if when.date().isoformat() != day or when.time() < dt.time(16, 0):   # 시각은 CNBC가 준 뉴욕 현지 시각 그대로
+    if when.date().isoformat() != day or when.time() < us_close_time(day):   # 시각은 CNBC가 준 뉴욕 현지 시각 그대로(조기 마감일은 13:00)
         return None
     change = _cnbc_number(quote.get("change_pct"))
     if change is not None:
@@ -584,7 +590,17 @@ def _check_change(ticker: str, entry: dict, series: dict[str, float], day: str) 
     prev_day = max(prior_days)
     expected = previous_us_session(day)
     if prev_day != expected:
-        # 공식 이력에 전 거래일 줄이 빠지면 이틀치 등락률을 '공식'이라며 덮어썼다(2026-10-06, 감사 F-061) — 고치지 않고 멈춘다
+        # 공식 이력에 전 거래일 줄이 빠지면 이틀치 등락률을 '공식'이라며 덮어썼다(2026-10-06, 감사 F-061) — 공식 값으로 고치지 않는다.
+        # 다만 그 전 거래일을 우리가 두 원천으로 확인해 커밋한 파일이 있으면 그 값으로 야후 등락률을 맞춰 본다(2026-12-01: 나스닥 공식
+        # 이력이 조기 마감일 11/27 줄을 사흘 뒤에야 올려 11/30 미국장을 잃었다). 맞으면 통과, 다르거나 파일이 없으면 멈춘다.
+        ours = _committed_close(ticker, expected)
+        if ours:
+            via_ours = round((series[day] / ours - 1) * 100, 2)
+            if abs(via_ours - float(entry["change_pct"])) <= 0.015:
+                print(f"[안내] {ticker}: 공식 이력에 전 거래일({expected}) 줄이 없어 우리 {expected} 파일 값 {ours}로 등락률 {via_ours}%를 확인했습니다")
+                return None
+            return (f"{entry.get('name', ticker)}({ticker}): 공식 이력에 전 거래일({expected}) 줄이 없고, 우리 {expected} 파일 값 {ours} 기준 "
+                    f"등락률 {via_ours}%가 야후 {entry['change_pct']}%와 다릅니다")
         return (f"{entry.get('name', ticker)}({ticker}): 공식 이력의 전일이 {prev_day}인데 전 거래일은 {expected}입니다 — "
                 "등락률을 확인하지 못했습니다")
     if _SOURCE.get(ticker) in LOOSE_SOURCES:

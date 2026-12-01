@@ -52,6 +52,9 @@ US_HOLIDAYS = {
 }
 # 장은 열렸지만 사장님이 미국장 글을 건너뛰기로 정한 날 — 증명서·발행 확인이 그날 시세·원고를 기다리지 않는다.
 # 휴장일 표(US_HOLIDAYS)에 넣으면 다음 날 전 거래일 계산이 틀어지므로 따로 둔다.
+# 뉴욕증시가 13:00 ET에 일찍 닫는 날(추수감사절 다음 날·성탄 전날). 이날은 16:00 ET 뒤 체결만 종가로 치던 검사가 종가를 못 받는다
+# (2026-11-27: 공식 원천에 그날 줄이 아직 없었고 CNBC 13:00 종가가 '장중 값'으로 버려져 그날 미국장을 통째로 잃었다). 해마다 증명서가 12월에 알린다.
+US_EARLY_CLOSE = {"2026-11-27", "2026-12-24", "2027-11-26"}
 US_SKIPPED = {"2026-11-19"}   # 2026-11-20 결정: 야후 SNDK 이력이 8분의 1로 틀어져 공식 값과 안 맞음 — 그날 글 없이 넘어간다
 
 load_dotenv()
@@ -96,6 +99,8 @@ def calendar_issues(today: dt.date) -> list[str]:
             out.append(f"달력: 한국거래소 {nxt}년 휴장일(계산값)을 거래소 공고와 대조하고 KRX_HOLIDAYS_CONFIRMED에 더하십시오")
         if not any(d.startswith(nxt) for d in US_HOLIDAYS):
             out.append(f"달력: 뉴욕증시 {nxt}년 휴장일이 daily_proof.US_HOLIDAYS에 없습니다")
+        if not any(d.startswith(nxt) for d in US_EARLY_CLOSE):
+            out.append(f"달력: 뉴욕증시 {nxt}년 조기 마감일(13:00 ET)이 daily_proof.US_EARLY_CLOSE에 없습니다")
         from src.fetch_us import US_BOND_HOLIDAYS
         if not any(d.startswith(nxt) for d in US_BOND_HOLIDAYS):
             out.append(f"달력: 미국 채권만 쉬는 {nxt}년 날(SIFMA — 콜럼버스 데이·재향군인의 날)이 fetch_us.US_BOND_HOLIDAYS에 없습니다")
