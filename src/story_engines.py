@@ -190,6 +190,9 @@ def valuation(market: str) -> dict:
 
 
 # ── 엔진 2. 애널리스트 등급·목표주가 변경 ──────────────────────────────
+RATINGS_STALE_DAYS = 5   # 워치리스트 의견 이력의 가장 최근 줄이 이보다 오래되면 원천이 멈춘 것(대형주 16종목 — 평소 하루 이틀)
+
+
 def ratings(market: str, days: int = 7) -> dict:
     """최근 N일 안에 바뀐 투자의견과 목표주가만 추립니다.
 
@@ -198,6 +201,7 @@ def ratings(market: str, days: int = 7) -> dict:
     """
     cutoff = dt.datetime.now() - dt.timedelta(days=days)
     changes, failed, asked, empty = [], 0, 0, 0
+    newest = ""                                 # 받은 이력 전체에서 가장 최근 날짜 — 원천이 멈췄는지 본다
     for entry in core_watchlist(market):
         symbol, ticker = _resolve_yahoo(entry, market)
         if ticker is None:
@@ -214,6 +218,7 @@ def ratings(market: str, days: int = 7) -> dict:
             continue
         try:
             recent = frame[frame.index >= cutoff.strftime("%Y-%m-%d")]
+            newest = max(newest, str(frame.index.max())[:10]) if newest else str(frame.index.max())[:10]
         except Exception:
             failed += 1
             continue
@@ -226,12 +231,15 @@ def ratings(market: str, days: int = 7) -> dict:
                 "to_grade": row.get("ToGrade"),
                 "action": row.get("Action"),
             })
-    # 의견 이력은 몇 년치가 쌓여 있어 대형주는 늘 수백 줄이다 — **모든 종목이 빈 표**면 '변경 없음'이 아니라 '못 받음'이다
-    # (2026-12-01: 깃허브 실행에서 11/20부터 야후가 모든 종목에 빈 표를 줬고, 엔진은 열흘 넘게 "의견 변경이 없었다"고 찍었다.
-    # 같은 판본이 다른 곳에서는 종목마다 수백 줄을 받았다). 한국은 원래 자료가 거의 없어 따로 알린다(아래 note).
+    # 의견 이력은 몇 년치가 쌓여 있어 대형주는 늘 수백 줄이고, 워치리스트 전체로는 며칠에 한 번은 새 줄(유지 포함)이 붙는다 —
+    # **모든 종목이 빈 표**이거나 **가장 최근 줄이 RATINGS_STALE_DAYS일보다 오래됐으면** '변경 없음'이 아니라 '못 받음'이다
+    # (2026-12-01: 깃허브 실행에서 11/20부터 의견 유지까지 0건이 열흘 넘게 이어졌고 엔진은 "의견 변경이 없었다"고 찍었다 —
+    # 같은 판본이 다른 곳에서는 그 사이 변경 넷·유지 여덟을 받았다). 한국은 원래 자료가 거의 없어 따로 알린다(아래 note).
     all_empty = market != "kr" and asked > 0 and empty == asked
-    if all_empty:
-        failed += empty
+    stale = (market != "kr" and bool(newest)
+             and (dt.date.today() - dt.date.fromisoformat(newest)).days > RATINGS_STALE_DAYS)
+    if all_empty or stale:
+        failed += asked
     changes.sort(key=lambda c: c["date"], reverse=True)
     # 야후는 '유지(reiterate)'까지 같은 표에 담습니다. 한 주에 스무 건이 나오는데
     # 대부분이 `Buy → Buy`라 이야기가 되지 않습니다. 실제로 등급이 바뀐 것과
@@ -245,8 +253,11 @@ def ratings(market: str, days: int = 7) -> dict:
         "changes": moved,
         "reiterations": len(changes) - len(moved),
         "upgrade_count": len(upgrades), "downgrade_count": len(downgrades),
+        "newest": newest or None,
         "note": ("야후가 모든 종목의 의견 이력을 빈 표로 보냈습니다 — 0건은 '변경이 없었다'가 아니라 '자료를 못 받았다'입니다. "
                  "의견 변경을 쓰려면 뉴스에서 직접 찾고 출처를 적으십시오." if all_empty else
+                 f"야후 의견 이력이 {newest}에 멈춰 있습니다 — 그 뒤 변경은 받지 못했습니다(0건은 '변경이 없었다'가 아닙니다). "
+                 "의견 변경을 쓰려면 뉴스에서 직접 찾고 출처를 적으십시오." if stale else
                  "빈 결과도 결과입니다 — 그 주에 의견 변경이 없었다는 뜻입니다. 날짜는 야후가 기록한 날로, 보도일과 하루 다를 수 있습니다"
                  "(감사 F-188: 웰스파고 코인베이스 건 엔진 10/2, 보도 10/1) — '같은 날'이라고 쓰기 전에 출처에서 날짜를 확인하십시오."
                  if market != "kr" else
@@ -331,6 +342,7 @@ def _street_fallback(days: int) -> tuple[list[dict], int]:
     cutoff = dt.datetime.now() - dt.timedelta(days=days)
     out: list[dict] = []
     asked = empty = 0
+    newest = ""
     for symbol in tickers[:200]:
         try:
             frame = yf.Ticker(symbol).upgrades_downgrades
@@ -342,6 +354,7 @@ def _street_fallback(days: int) -> tuple[list[dict], int]:
             empty += 1
             continue
         index = frame.index.tz_localize(None) if getattr(frame.index, "tz", None) is not None else frame.index
+        newest = max(newest, str(index.max())[:10])
         for when, row in frame[index >= cutoff].iterrows():
             action = {"up": "up", "down": "down", "init": "init"}.get(str(row.get("Action")))
             if not action:
@@ -350,8 +363,11 @@ def _street_fallback(days: int) -> tuple[list[dict], int]:
                         "rank": 0 if action != "init" else 1, "from_grade": row.get("FromGrade") or None,
                         "to_grade": row.get("ToGrade"), "target_from": None, "target_to": None,
                         "price": None, "date": str(when)[:10]})
-    if asked and empty == asked:   # S&P 500 종목이 모두 빈 의견 이력 — '오늘 변경 없음'이 아니라 못 받은 것(ratings와 같은 까닭)
-        failed += empty
+    # S&P 500 종목이 모두 빈 의견 이력이거나 가장 최근 줄이 RATINGS_STALE_DAYS일보다 오래됐으면 — '오늘 변경 없음'이 아니라
+    # 못 받은 것(ratings와 같은 까닭). 200종목이면 평소 날마다 새 줄이 붙는다.
+    if asked and (empty == asked or (newest and (dt.date.today() - dt.date.fromisoformat(newest)).days > RATINGS_STALE_DAYS)):
+        failed += asked
+        print(f"[안내] 월가 리포트 야후 대체 경로: 의견 이력 마지막 날짜 {newest or '없음'} — 원천이 멈춘 것으로 셉니다", file=sys.stderr)
     return out, failed
 
 
@@ -1130,7 +1146,8 @@ def _print(result: dict) -> None:
     elif engine == "ratings":
         print(f"[의견 변경] {result['market'].upper()} · 최근 {result['days']}일 · "
               f"상향 {result['upgrade_count']} 하향 {result['downgrade_count']} "
-              f"(의견 유지 {result['reiterations']}건은 뺐습니다)")
+              f"(의견 유지 {result['reiterations']}건은 뺐습니다)"
+              + (f" · 야후 이력 마지막 {result['newest']}" if result.get("newest") else ""))
         for change in result["changes"]:
             arrow = {"up": "▲", "down": "▼"}.get(change["action"], "·")
             print(f"  {change['date']} {arrow} {change['name']:<12} {change['firm']}: "

@@ -89,7 +89,7 @@ class RatingsTest(unittest.TestCase):
         import pandas as pd
         empty = mock.Mock(); empty.upgrades_downgrades = pd.DataFrame()
         full = mock.Mock(); full.upgrades_downgrades = pd.DataFrame(
-            [{"Firm": "A", "FromGrade": "Buy", "ToGrade": "Buy", "Action": "main"}], index=pd.to_datetime(["2020-01-02"]))
+            [{"Firm": "A", "FromGrade": "Buy", "ToGrade": "Buy", "Action": "main"}], index=pd.to_datetime([dt.date.today().isoformat()]))
         watch = [{"ticker": "AAA", "name": "가"}, {"ticker": "ETF", "name": "나"}]
         with mock.patch.object(story_engines, "core_watchlist", return_value=watch), \
              mock.patch.object(story_engines, "_resolve_yahoo", lambda e, m: (e["ticker"], empty)):
@@ -101,6 +101,19 @@ class RatingsTest(unittest.TestCase):
             quiet = story_engines.ratings("us")
         self.assertEqual(quiet["fetch_failed"], 0)
         self.assertIn("빈 결과도 결과입니다", quiet["note"])
+
+    def test_history_stuck_in_the_past_is_a_failure(self) -> None:
+        """표는 오는데 가장 최근 줄이 오래됐으면 원천이 멈춘 것 — 의견 유지까지 0건이 열흘 넘게 이어졌다(2026-12-01)."""
+        import pandas as pd
+        old = (dt.date.today() - dt.timedelta(days=story_engines.RATINGS_STALE_DAYS + 7)).isoformat()
+        stuck = mock.Mock(); stuck.upgrades_downgrades = pd.DataFrame(
+            [{"Firm": "A", "FromGrade": "Hold", "ToGrade": "Buy", "Action": "up"}], index=pd.to_datetime([old]))
+        with mock.patch.object(story_engines, "core_watchlist", return_value=[{"ticker": "AAA", "name": "가"}]), \
+             mock.patch.object(story_engines, "_resolve_yahoo", lambda e, m: (e["ticker"], stuck)):
+            r = story_engines.ratings("us")
+        self.assertEqual(r["fetch_failed"], 1)
+        self.assertEqual(r["newest"], old)
+        self.assertIn(f"{old}에 멈춰 있습니다", r["note"])
 
 
 class InsidersTest(unittest.TestCase):
