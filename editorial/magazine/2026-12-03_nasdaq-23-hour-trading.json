@@ -1,0 +1,142 @@
+{
+ "kind": "feature",
+ "series": "매거진",
+ "group": "돈의 상식",
+ "date": "2026-12-03",
+ "slug": "nasdaq-23-hour-trading",
+ "radar_origin": "조선비즈 증권: 나스닥, 6일부터 하루 23시간 거래",
+ "featured_photo": {
+  "url": "https://images.unsplash.com/photo-1563861826100-9cb868fdbe1c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDQzMzk2fDB8MXxzZWFyY2h8MXx8d2FsbCUyMGNsb2NrfGVufDB8MHx8fDE3OTYyMzE2MDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "unsplash_id": "L0xOtAnv94Y",
+  "credit": "Unsplash / Ocean Ng"
+ },
+ "sources": [
+  {
+   "name": "나스닥",
+   "title": "23/5 Trading Information Hub (Nasdaq, 2026-12)",
+   "url": "https://www.nasdaq.com/23-5-trading"
+  },
+  {
+   "name": "이비엔",
+   "title": "신한투자증권, 美 주식 24시간 거래 지원…7일부터 서비스 개시 (2026-12-02)",
+   "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1733730"
+  },
+  {
+   "name": "비즈니스포스트",
+   "title": "신한투자증권 7일부터 미국 주식 24시간 거래 서비스, 실시간 시세 무료 제공 (2026-12-02)",
+   "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453530"
+  }
+ ],
+ "tags": [
+  "나스닥23시간거래",
+  "미국주식",
+  "대체거래소"
+ ],
+ "ko": {
+  "title": "하루 23시간 시장에서 얇은 시간대는 언제일까",
+  "search_phrase": "",
+  "title_candidates": [
+   "하루 23시간 시장에서 얇은 시간대는 언제일까",
+   "나스닥 23시간 거래, 낮에도 미국 주식을 사던 투자자에게 달라지는 것",
+   "나스닥이 밤새 열려도 주문을 서두르면 안 되는 이유"
+  ],
+  "narrative": [
+   {
+    "heading": "",
+    "body": "한국 투자자는 이미 낮에도 미국 주식을 사고팔고 있습니다.\n그동안 국내 투자자의 미국 주식 주간 거래는 대체거래소(ATS)를 중심으로 이뤄졌습니다. 대체거래소는 정규 거래소 밖에서 주문을 맞추는 시장입니다.\n그런데 왜 나스닥은 거래소 자체를 하루 23시간 열겠다고 나섰을까요?"
+   },
+   {
+    "heading": "달라지는 것은 누가 시장을 여느냐입니다",
+    "body": "나스닥 공식 안내에 따르면 12월 6일 일요일 도입이 예정돼 있고, 새 거래 세션은 미 동부시간 오후 9시부터 오전 3시 55분까지입니다.\n거래는 일요일 밤 9시에 시작해 금요일 밤 8시에 끝나며, 매일 오후 8시부터 9시까지 한 시간은 쉽니다.\n기존 연장 거래 시간인 오전 4시~9시 30분, 오후 4시~8시와 정규장이 이어져 하루 23시간이 됩니다.\n한국 시간으로는 오전 11시부터 다음 날 오전 10시까지입니다."
+   },
+   {
+    "heading": "증권사는 7일 오전 10시부터 연다고 합니다",
+    "body": "신한투자증권은 7일 오전 10시부터 미국 주식 24시간 거래 서비스를 시작한다고 밝혔습니다.\n실제 거래 가능 시간은 하루 23시간 50분입니다. 애프터마켓이 끝난 뒤 시스템 운영을 위한 10분은 새 주문 접수와 체결이 제한됩니다.\n한 번의 주문이 주간 거래부터 애프터마켓까지 이어지는 ‘종일주문’ 기능도 함께 나옵니다.\n이비엔과 비즈니스포스트가 같은 내용을 전했고, 다른 증권사의 일정은 따로 확인해야 합니다."
+   },
+   {
+    "heading": "가격의 기준은 여전히 정규 시간입니다",
+    "body": "시간이 길어졌다고 모든 시간대가 같은 무게를 갖는 것은 아닙니다. 나스닥은 정규 시간대가 계속 기준이 된다고 설명합니다.\n“미국 정규 거래 시간은 오전 9시 30분부터 오후 4시까지이며, 개장·마감 크로스로 표시되고, 모든 운영 시간에 걸쳐 투자자 투명성을 높이는 가격을 계속 정한다.”\n크로스(cross)는 개장과 마감 때 주문을 한꺼번에 모아 하루의 시작 가격과 끝 가격을 정하는 방식을 말합니다.\n밤 시간대의 가격이 정규장에서 정해지는 가격과 얼마나 다를 수 있는지는 시간대마다 따로 봐야 합니다."
+   },
+   {
+    "heading": "미국 휴장일에도 밤 거래는 열립니다",
+    "body": "나스닥은 월요일부터 목요일 사이에 휴장일이 끼면 그날 저녁 9시에 거래를 시작한다고 안내합니다.\n월요일이 휴장일이라면 월요일 밤 9시에 시작해 화요일 밤 8시까지 이어집니다.\n미국 시장이 쉬는 날을 기준으로 생각하던 습관이 이제는 맞지 않을 수 있습니다."
+   },
+   {
+    "heading": "종일주문은 편하지만 누가 지켜볼까",
+    "body": "거래 시간이 길어지면 주문을 넣어 둘 수 있는 시간도 길어집니다.\n하지만 정규장 밖 시간대에 걸어 둔 주문은 그 시간대의 가격 흐름에 따라 체결됩니다.\n내 주문이 어느 시간대에 체결될 수 있는지, 그 시간대에 가격은 얼마나 넓게 움직이는지 알고 있나요?"
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "claim": "12월 6일 일요일 도입이 예정",
+   "url": "https://www.nasdaq.com/23-5-trading",
+   "original": "The industry’s transition to a 23-hour trading day is currently expected to occur on Sunday, December 6, 2026, pending SIP readiness as well as any applicable SEC rule changes."
+  },
+  {
+   "claim": "오후 9시부터 오전 3시 55분까지",
+   "url": "https://www.nasdaq.com/23-5-trading",
+   "original": "Subject to SEC approval, Nasdaq will introduce a new trading session on the Nasdaq Stock Market from 9 p.m. to 3:55 a.m. ET."
+  },
+  {
+   "claim": "일요일 밤 9시에 시작해 금요일 밤 8시에 끝나며",
+   "url": "https://www.nasdaq.com/23-5-trading",
+   "original": "Trading will commence at 9 p.m. ET on Sunday evening and conclude at 8 p.m. ET on Friday evening with a 1-hour industry-wide trading pause from 8 p.m. to 9 p.m. ET daily"
+  },
+  {
+   "claim": "오전 4시~9시 30분, 오후 4시~8시",
+   "url": "https://www.nasdaq.com/23-5-trading",
+   "original": "together with Nasdaq’s current extended trading hours from 4 a.m. to 9:30 a.m. ET and 4 p.m. to 8 p.m. ET"
+  },
+  {
+   "claim": "오전 11시부터 다음 날 오전 10시까지",
+   "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1733730",
+   "original": "나스닥이 오는 6일(현지시간)부터 하루 거래시간을 23시간으로 확대하면서 한국시간 기준 오전 11시부터 다음 날 오전 10시까지 거래가 가능해진다."
+  },
+  {
+   "claim": "그동안 국내 투자자의 미국 주식 주간 거래는 대체거래소(ATS)를 중심으로",
+   "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1733730",
+   "original": "그동안 국내 투자자의 미국주식 주간거래는 대체거래소(ATS)를 중심으로 이뤄졌다."
+  },
+  {
+   "claim": "7일 오전 10시부터 미국 주식 24시간 거래 서비스",
+   "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1733730",
+   "original": "신한투자증권은 미국 정규 거래소의 거래시간 확대에 발맞춰 오는 7일 오전 10시부터 미국주식 24시간 거래 서비스를 시작한다고 2일 밝혔다."
+  },
+  {
+   "claim": "하루 23시간 50분",
+   "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1733730",
+   "original": "실제 거래 가능 시간은 하루 23시간 50분이다."
+  },
+  {
+   "claim": "10분은 새 주문 접수와 체결이 제한됩니다",
+   "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1733730",
+   "original": "애프터마켓 종료 후 시스템 운영을 위한 10분간은 신규 주문 접수와 체결이 제한된다."
+  },
+  {
+   "claim": "오전 9시 30분부터 오후 4시까지",
+   "url": "https://www.nasdaq.com/23-5-trading",
+   "original": "The U.S. trading hours, from 9:30 a.m. - 4:00 p.m. ET and marked by the Opening and Closing Crosses, will continue to set the prices to drive investor transparency across all hours of market operation."
+  },
+  {
+   "claim": "월요일이 휴장일이라면 월요일 밤 9시에 시작해 화요일 밤 8시까지",
+   "url": "https://www.nasdaq.com/23-5-trading",
+   "original": "if Monday is a US exchange holiday, trading will begin at 9 p.m. ET on Monday and continue until 8 p.m. ET on Tuesday."
+  },
+  {
+   "claim": "월요일부터 목요일 사이에 휴장일이 끼면 그날 저녁 9시",
+   "url": "https://www.nasdaq.com/23-5-trading",
+   "original": "if a holiday falls between Monday and Thursday, trading will commence at 9 p.m. ET on the holiday evening."
+  },
+  {
+   "claim": "하루 23시간이 됩니다",
+   "url": "https://www.nasdaq.com/23-5-trading",
+   "original": "this will allow for continuous trading 23 hours a day, 5 days a week."
+  },
+  {
+   "claim": "하루 23시간 열겠다고",
+   "url": "https://www.nasdaq.com/23-5-trading",
+   "original": "this will allow for continuous trading 23 hours a day, 5 days a week."
+  }
+ ]
+}
