@@ -246,6 +246,39 @@ class UsSecondSourcesTest(unittest.TestCase):
             self.assertEqual(fetch_us._settle_futures(entries), [])
         self.assertEqual(entries["GC=F"]["close_sources"], ["naver", "yahoo"])
 
+    def test_yahoo_rolled_early_is_checked_against_the_same_contract(self):
+        """2026-12-01 실측: 야후 GC=F 11/30 줄이 이미 2월물(3,665.8)인데 네이버·CNBC는 12월물 — 전일 네이버 3,637.7을 야후 12월물이 확인한다."""
+        entries = {"GC=F": {"name": "국제 금", "price": 3601.1, "change_pct": -1.76, "trading_date": "2026-12-01",
+                            "series": [3639.6, 3665.8, 3601.1],
+                            "history": {"dates": ["2026-11-27", "2026-11-30", "2026-12-01"], "close": [3639.6, 3665.8, 3601.1]}}}
+        naver = {"2026-11-27": 3639.6, "2026-11-30": 3637.7, "2026-12-01": 3600.4}
+        with mock.patch.object(fetch_us, "naver_future_closes", return_value=naver), \
+                mock.patch.object(fetch_us, "cnbc_settle", return_value=("2026-12-01", 3600.4, "Dec'26")), \
+                mock.patch.object(fetch_us, "contract_closes", return_value={"2026-11-30": 3637.7, "2026-12-01": 3603.5}) as got, \
+                mock.patch("builtins.print"):
+            self.assertEqual(fetch_us._settle_futures(entries), [])
+        got.assert_called_with("GC=F", "Dec'26")
+        self.assertEqual((entries["GC=F"]["price"], entries["GC=F"]["change_pct"]), (3600.4, -1.03))
+
+    def test_same_contract_that_disagrees_still_stops(self):
+        entries = {"GC=F": {"name": "국제 금", "price": 3601.1, "change_pct": -1.76, "trading_date": "2026-12-01",
+                            "series": [3665.8, 3601.1], "history": {"dates": ["2026-11-30", "2026-12-01"], "close": [3665.8, 3601.1]}}}
+        naver = {"2026-11-30": 3637.7, "2026-12-01": 3600.4}
+        for contract in ({"2026-11-30": 3650.0}, {}):
+            with mock.patch.object(fetch_us, "naver_future_closes", return_value=naver), \
+                    mock.patch.object(fetch_us, "cnbc_settle", return_value=("2026-12-01", 3600.4, "Dec'26")), \
+                    mock.patch.object(fetch_us, "contract_closes", return_value=contract):
+                self.assertEqual(len(fetch_us._settle_futures(entries)), 1)
+
+    def test_contract_symbol_is_built_from_the_cnbc_month(self):
+        frame = mock.Mock()
+        frame.history.return_value = {"Close": {}}
+        with mock.patch.object(fetch_us.yf, "Ticker", return_value=frame) as tk:
+            fetch_us.contract_closes("GC=F", "Dec'26")
+            fetch_us.contract_closes("CL=F", "Jan'27")
+        self.assertEqual([c.args[0] for c in tk.call_args_list], ["GCZ26.CMX", "CLF27.NYM"])
+        self.assertEqual(fetch_us.contract_closes("GC=F", None), {})
+
     def test_no_agreement_is_a_problem(self):
         for naver, cnbc in (({}, None), ({"2026-10-02": 4150.0}, ("2026-10-02", 4160.0))):
             with mock.patch.object(fetch_us, "naver_future_closes", return_value=naver), \

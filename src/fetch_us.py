@@ -239,6 +239,9 @@ _CBOE_SYMBOLS = {"^GSPC": ("_SPX", 1), "^RUT": ("_RUT", 1), "^TNX": ("_TNX", 10)
 # 금·원유 선물은 결제가가 공식 종가다. 수집 시각의 야후 값은 결제가가 아닐 때가 있다(2026-10-02: 야후 금 4,172.1·원유 91.26,
 # 결제가 4,162.30·91.11 — 야후도 나중에 고쳤다). 네이버 시장지표(뉴욕 선물 연결물)와 CNBC 결제가를 같이 본다.
 _FUTURES = {"GC=F": ("metals/GCcv1", "@GC.1"), "CL=F": ("energy/CLcv1", "@CL.1")}
+# 월물별 야후 시세(GCZ26.CMX 등) — 연결물(GC=F)이 네이버·CNBC보다 먼저 다음 월물로 넘어간 날, 전일 결제가를 같은 월물로 맞춰 볼 원천.
+_CONTRACT_ROOT = {"GC=F": ("GC", "CMX"), "CL=F": ("CL", "NYM")}
+_MONTH_CODE = dict(zip(("Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"), "FGHJKMNQUVXZ"))
 
 
 def cboe_closes(ticker: str) -> dict[str, float]:
@@ -325,17 +328,34 @@ def naver_future_closes(ticker: str) -> dict[str, float]:
             if r.get("localTradedAt") and r.get("closePrice")}
 
 
-def cnbc_settle(ticker: str) -> tuple[str, float] | None:
-    """CNBC 시세의 최근 결제가 (결제일, 값). 못 받으면 None."""
+def cnbc_settle(ticker: str) -> tuple[str, float] | tuple[str, float, str | None] | None:
+    """CNBC 시세의 최근 결제가 (결제일, 값, 월물 이름 예: "Dec'26"). 못 받으면 None."""
     try:
         quote = requests.get("https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol",
                              params={"symbols": _FUTURES[ticker][1], "requestMethod": "itv", "noform": 1, "partnerId": 2,
                                      "fund": 1, "exthrs": 1, "output": "json", "events": 1},
                              headers=_NASDAQ_HEADERS, timeout=20).json()["FormattedQuoteResult"]["FormattedQuote"][0]
-        return str(quote["settleDate"])[:10], float(str(quote["settlePrice"]).replace(",", ""))
+        month = re.search(r"\((\w{3}'\d{2})\)", str(quote.get("name") or ""))
+        return str(quote["settleDate"])[:10], float(str(quote["settlePrice"]).replace(",", "")), month.group(1) if month else None
     except (requests.RequestException, ValueError, KeyError, IndexError, TypeError) as exc:
         print(f"[안내] CNBC {_FUTURES[ticker][1]}: {exc}")
         return None
+
+
+def contract_closes(ticker: str, contract: str | None) -> dict[str, float]:
+    """야후의 그 월물 일별 종가 {날짜: 값} — `contract`는 CNBC 월물 이름("Dec'26"). 지난날 값은 결제가다(11/30 GCZ26 3,637.7 = 네이버).
+    못 받거나 월물 이름을 못 읽으면 빈 dict."""
+    month = re.fullmatch(r"(\w{3})'(\d{2})", contract or "")
+    if ticker not in _CONTRACT_ROOT or not month or month.group(1) not in _MONTH_CODE:
+        return {}
+    root, exchange = _CONTRACT_ROOT[ticker]
+    symbol = f"{root}{_MONTH_CODE[month.group(1)]}{month.group(2)}.{exchange}"
+    try:
+        closes = yf.Ticker(symbol).history(period="10d")["Close"]
+    except Exception as exc:  # noqa: BLE001 — yfinance는 여러 종류로 실패한다
+        print(f"[안내] 야후 월물 {symbol}: {exc}")
+        return {}
+    return {str(d.date()): round(float(v), 4) for d, v in closes.items() if v == v}
 
 
 def _at_day(entry: dict, day: str) -> dict:
@@ -394,6 +414,13 @@ def _settle_futures(entries: dict[str, dict], trading_date: str | None = None) -
             # 등락률'이 0.02%p 안으로 같으면 그 등락률을 쓴다 — 전에는 이때마다 미국장 수집 전체가 멈췄다.
             prev_settle = value / (naver_all[day] / naver_all[prev_day])
             print(f"[안내] {ticker}: 전일 값이 네이버 {naver_all[prev_day]} / 야후 {hist[prev_day]}로 달라(월물 교체기) 두 곳이 같은 등락률을 씁니다")
+        elif prev_day and {"naver", "cnbc_settle"} <= set(best) and len(settle) > 2 and settle[2] \
+                and abs(contract_closes(ticker, settle[2]).get(prev_day, -1.0) - naver_all[prev_day]) < 0.006:
+            # 야후 연결물이 먼저 다음 월물로 넘어간 날(2026-12-01 금: 야후 GC=F 11/30 줄이 2월물 3,665.8, 네이버·CNBC는 아직 12월물):
+            # 오늘 값은 네이버·CNBC가 같은 월물(CNBC가 이름을 준다)로 맞았고, 전일 네이버 값을 야후의 그 월물 시세가 확인한다.
+            prev_settle = naver_all[prev_day]
+            print(f"[안내] {ticker}: 야후 연결물 전일({prev_day}) {hist.get(prev_day)}가 다른 월물이라, 네이버 {prev_settle}를 "
+                  f"야후 {settle[2]} 월물 시세로 확인해 씁니다")
         else:
             why = ("네이버 일별에 전일 줄이 없습니다" if not prev_day else
                    f"야후 이력에 전일({prev_day}) 줄이 없습니다(야후 마지막 {max(hist) if hist else '-'})" if prev_day not in hist else
