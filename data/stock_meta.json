@@ -7153,10 +7153,14 @@
 "web": "www.tkbend.co.kr"
 },
 "0231Y0": {
-"corp": null,
-"en": "",
-"name": "",
-"pref": false
+"corp": "02041694",
+"en": "Shinyoung HappyTomorrow No.12 Special Purpose Acquisition Company",
+"founded": "2026",
+"industry": "Brokerage & asset management",
+"ksic": "6619",
+"name": "Shinyoung HappyTomorrow No.12 Special Purpose Acquisition",
+"pref": false,
+"web": ""
 },
 "023350": {
 "corp": "00159500",
