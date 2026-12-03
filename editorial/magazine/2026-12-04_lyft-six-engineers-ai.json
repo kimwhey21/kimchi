@@ -1,0 +1,166 @@
+{
+ "kind": "feature",
+ "series": "매거진",
+ "group": "기업과 기술",
+ "date": "2026-12-04",
+ "slug": "lyft-six-engineers-ai",
+ "radar_origin": "Fortune: ‘You get 6 engineers’: Lyft’s CEO sent back a plan with up to 40 people, told his team to use AI—and promised nobody would be fired",
+ "featured_photo": {
+  "url": "https://images.unsplash.com/photo-1607913894042-2c770aa8a0e4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDQzMzk2fDB8MXxzZWFyY2h8M3x8cmlkZXNoYXJlJTIwY2FyJTIwbmlnaHR8ZW58MHwwfHx8MTc5NjMxODUzMnww&ixlib=rb-4.1.0&q=80&w=1080",
+  "unsplash_id": "fBfF4PNSCuY",
+  "credit": "Unsplash / A n v e s h"
+ },
+ "sources": [
+  {
+   "name": "포춘",
+   "title": "‘You get 6 engineers’: Lyft’s CEO told his team to use AI—and promised nobody would be fired (2026-12-03)",
+   "url": "https://fortune.com/2026/12/03/lyft-ceo-david-risher-six-engineers-ai-nobody-fired/"
+  },
+  {
+   "name": "포춘",
+   "title": "$250 billion SAP surveyed over 4,000 workers and managers (2026-12-03)",
+   "url": "https://fortune.com/2026/12/03/sap-research-ai-push-without-clear-guidance-future-of-work-potential-layoffs-ceo-christian-klein/"
+  },
+  {
+   "name": "리프트",
+   "title": "Lyft Reports Strong Q3 2026 Financial Results (2026-11-05)",
+   "url": "https://www.lyft.com/blog/posts/lyft-reports-strong-q3-2026-financial-results"
+  }
+ ],
+ "tags": [
+  "리프트",
+  "AI와고용",
+  "AI에이전트"
+ ],
+ "ko": {
+  "title": "AI를 쓰라는 CEO가 해고 금지를 먼저 말한 이유",
+  "search_phrase": "",
+  "title_candidates": [
+   "AI를 쓰라는 CEO가 해고 금지를 먼저 말한 이유",
+   "리프트 CEO는 왜 엔지니어 여섯 명만 쓰라고 했을까",
+   "엔지니어 여섯 명으로 출시를 당긴 리프트, 믿어도 될까"
+  ],
+  "narrative": [
+   {
+    "heading": "",
+    "body": "리프트 CEO는 엔지니어 30~40명이 짜 온 계획서를 그대로 돌려보냈습니다. 사람이 너무 많다는 이유였습니다.\n그러면서 한 가지를 약속했습니다. 일이 안 끝나도 아무도 해고하지 않겠다는 것입니다.\n사람을 줄이라는 말과 해고하지 않겠다는 말이 한 문장에 함께 들어갈 수 있을까요?"
+   },
+   {
+    "heading": "계획서는 왜 돌아왔나",
+    "body": "데이비드 리셔 CEO는 출시 시기를 내년 하반기에서 2분기로 앞당기고 싶었습니다.\n포춘에 따르면 엔지니어들은 가능하다고 답하고 30~40명 규모로 인원을 짰습니다. 리셔는 그 계획을 돌려보냈습니다.\n“엔지니어는 여섯 명입니다. 2분기까지 끝내야 하고, 그러려면 AI를 써야 합니다.”\n그는 첫 계획이 부풀려진 책임을 자기에게 돌렸습니다.\n“내 요청이 불완전했습니다.” 반쯤 농담으로 한 말입니다. 인원을 정하지 않고 빨리만 하라고 했다는 뜻입니다."
+   },
+   {
+    "heading": "여섯 명이 과정을 바닥부터 다시 짰습니다",
+    "body": "리프트의 최고기술책임자(CTO) 센틸 파드마나반은 포춘에 보낸 이메일에서 방식을 설명했습니다.\n“핵심 팀을 엔지니어 여섯 명으로 제한하고, AI 에이전트를 중심에 놓고 소프트웨어 개발 과정을 바닥부터 다시 생각해 달라고 했습니다.”\n에이전트는 사람 대신 일을 나눠 맡는 AI 프로그램입니다.\n그는 기존 과정에 에이전트를 끼워 넣는 대신, 과정이 에이전트에서 시작해 끝까지 가고 필요할 때만 사람이 개입한다고 덧붙였습니다.\n어떤 프로젝트인지는 아직 밝히지 않았습니다."
+   },
+   {
+    "heading": "“내가 얼마나 자주 사람을 자릅니까”",
+    "body": "엔지니어들이 궁금해한 것은 인원이 아니라 실패였습니다. CTO가 리셔에게 못 끝내도 해고되지 않는다고 말해 줘도 되느냐고 물었습니다.\n리셔의 답은 단호했습니다.\n“당연히 해고되지 않습니다. 내가 얼마나 자주 사람을 자릅니까? 그런 생각이 어디서 나왔답니까?”\n그는 회사 밖의 분위기가 안으로 들어왔다고 읽었습니다."
+   },
+   {
+    "heading": "두려움은 실험을 멈춘다",
+    "body": "EY의 디아시오는 두려움이 AI에 필요한 실험을 꺾을 수 있다고 포춘에 말했습니다.\n그는 두려움이 뇌의 창의적인 부분을 꺼 버린다는 연구를 봤다고 했지만 이름은 대지 못했습니다.\nAI를 비용 절감으로 소개하면 직원들은 자기 일이 없어지거나 크게 바뀐다고 받아들인다는 것이 그의 말입니다.\n리셔도 리프트가 무른 회사라고 하지 않았습니다. 책임은 네 가지 핵심 가치 중 하나이고, 이 프로젝트가 ‘성공하지 못하면 끝’은 아니라고만 했습니다."
+   },
+   {
+    "heading": "해고 없이 해도 되는 회사일까",
+    "body": "리프트는 이 실험을 감당할 수 있는 형편입니다.\n포춘에 따르면 최근 12개월 동안 잉여현금흐름 11억 달러를 냈습니다. 2023년에는 2억 4,800만 달러를 태웠던 회사입니다.\n리프트의 3분기 실적 발표는 총예약액 56억 달러(전년 대비 17% 증가)와 이용 건수 2억 7,400만 건(10% 증가)을 기록했다고 밝혔습니다.\n그러니 사람을 줄이지 않고 같은 인원으로 더 만들겠다는 말이 나올 수 있습니다.\n같은 날 포춘이 소개한 SAP 조사는 다른 그림입니다. 직원과 관리자 4,016명 가운데 88%는 AI 때문에 이미 일이 바뀌었다고 했고, 그 변화의 절반은 상사의 지침 없이 일어났습니다.\n경영진 72%는 AI로 일을 바꾼다는 회사 대부분이 사실은 기존 일을 더 빨리 자동화할 뿐이라고 답했습니다."
+   },
+   {
+    "heading": "당신의 회사는 어느 쪽인가",
+    "body": "올해 기술 업계에서 일자리를 잃은 사람은 162,000명에 이르고, 이미 지난해 한 해의 약 123,000명을 넘어섰다고 포춘은 전합니다.\n리셔의 실험은 그 숫자와 반대 방향의 작은 사례입니다. 성공할지는 그도 모른다고 했습니다.\n출시는 5월로 잡혔습니다.\n한국 기업에서도 AI 도입은 ‘인원을 줄이는 이야기’로 먼저 들리기 쉽습니다.\n여러분의 회사에서 AI를 쓰라는 말은 해고하지 않겠다는 약속과 함께 오고 있나요, 아니면 약속 없이 오고 있나요?"
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "claim": "30~40명",
+   "url": "https://fortune.com/2026/12/03/lyft-ceo-david-risher-six-engineers-ai-nobody-fired/",
+   "original": "David Risher’s engineers returned with a plan to meet his deadline. It had 30 or 40 people on it."
+  },
+  {
+   "claim": "출시 시기를 내년 하반기에서 2분기로",
+   "url": "https://fortune.com/2026/12/03/lyft-ceo-david-risher-six-engineers-ai-nobody-fired/",
+   "original": "The Lyft CEO wanted to pull the launch forward from the second half of next year to the second quarter."
+  },
+  {
+   "claim": "엔지니어는 여섯 명입니다",
+   "url": "https://fortune.com/2026/12/03/lyft-ceo-david-risher-six-engineers-ai-nobody-fired/",
+   "original": "You get six engineers,” he told Fortune in an interview at Lyft’s New York office."
+  },
+  {
+   "claim": "2분기까지 끝내야 하고, 그러려면 AI를 써야 합니다",
+   "url": "https://fortune.com/2026/12/03/lyft-ceo-david-risher-six-engineers-ai-nobody-fired/",
+   "original": "It has to be done by Q2, and in order to do that, you’re going to have to use AI."
+  },
+  {
+   "claim": "“내 요청이 불완전했습니다.”",
+   "url": "https://fortune.com/2026/12/03/lyft-ceo-david-risher-six-engineers-ai-nobody-fired/",
+   "original": "My prompt was incomplete,” he said, half-joking."
+  },
+  {
+   "claim": "“핵심 팀을 엔지니어 여섯 명으로 제한하고, AI 에이전트를 중심에 놓고 소프트웨어 개발 과정을 바닥부터 다시 생각해 달라고 했습니다.”",
+   "url": "https://fortune.com/2026/12/03/lyft-ceo-david-risher-six-engineers-ai-nobody-fired/",
+   "original": "We capped the core team at six engineers, fully dedicated, and asked them to rethink the software development lifecycle from the ground up around AI agents,” he said."
+  },
+  {
+   "claim": "“당연히 해고되지 않습니다. 내가 얼마나 자주 사람을 자릅니까? 그런 생각이 어디서 나왔답니까?”",
+   "url": "https://fortune.com/2026/12/03/lyft-ceo-david-risher-six-engineers-ai-nobody-fired/",
+   "original": "Absolutely they are not going to be fired,” Risher said he told him, adding that the question surprised him. “How often do I fire people? Where did that come from?"
+  },
+  {
+   "claim": "네 가지 핵심 가치 중 하나",
+   "url": "https://fortune.com/2026/12/03/lyft-ceo-david-risher-six-engineers-ai-nobody-fired/",
+   "original": "accountability is one of its four values"
+  },
+  {
+   "claim": "최근 12개월 동안 잉여현금흐름 11억 달러",
+   "url": "https://fortune.com/2026/12/03/lyft-ceo-david-risher-six-engineers-ai-nobody-fired/",
+   "original": "it generated $1.1 billion in free cash flow over the past 12 months, after burning $248 million in 2023."
+  },
+  {
+   "claim": "2억 4,800만 달러",
+   "url": "https://fortune.com/2026/12/03/lyft-ceo-david-risher-six-engineers-ai-nobody-fired/",
+   "original": "it generated $1.1 billion in free cash flow over the past 12 months, after burning $248 million in 2023."
+  },
+  {
+   "claim": "총예약액 56억 달러(전년 대비 17% 증가)",
+   "url": "https://www.lyft.com/blog/posts/lyft-reports-strong-q3-2026-financial-results",
+   "original": "Gross Bookings of $5.6 billion, up 17% year over year."
+  },
+  {
+   "claim": "이용 건수 2억 7,400만 건(10% 증가)",
+   "url": "https://www.lyft.com/blog/posts/lyft-reports-strong-q3-2026-financial-results",
+   "original": "record Rides of 274 million, up 10% year over year."
+  },
+  {
+   "claim": "4,016명 가운데 88%",
+   "url": "https://fortune.com/2026/12/03/sap-research-ai-push-without-clear-guidance-future-of-work-potential-layoffs-ceo-christian-klein/",
+   "original": "In a survey of 4,016 global employees and managers conducted by SAP , 88% of employees said AI had already led to changes in their jobs, but half of those changes occurred without proper guidance from superiors."
+  },
+  {
+   "claim": "경영진 72%",
+   "url": "https://fortune.com/2026/12/03/sap-research-ai-push-without-clear-guidance-future-of-work-potential-layoffs-ceo-christian-klein/",
+   "original": "Meanwhile, 72% of C-suite leaders said most organizations claiming to transform work with AI were really just automating existing jobs faster."
+  },
+  {
+   "claim": "162,000명",
+   "url": "https://fortune.com/2026/12/03/sap-research-ai-push-without-clear-guidance-future-of-work-potential-layoffs-ceo-christian-klein/",
+   "original": "Some 162,000 tech workers, including thousands at Oracle , Amazon , and Dell , have lost their jobs this year, already surpassing the roughly 123,000 layoffs recorded in all of 2025."
+  },
+  {
+   "claim": "약 123,000명",
+   "url": "https://fortune.com/2026/12/03/sap-research-ai-push-without-clear-guidance-future-of-work-potential-layoffs-ceo-christian-klein/",
+   "original": "Some 162,000 tech workers, including thousands at Oracle , Amazon , and Dell , have lost their jobs this year, already surpassing the roughly 123,000 layoffs recorded in all of 2025."
+  },
+  {
+   "claim": "출시는 5월",
+   "url": "https://fortune.com/2026/12/03/lyft-ceo-david-risher-six-engineers-ai-nobody-fired/",
+   "original": "They moved the launch date to May."
+  },
+  {
+   "claim": "여섯 명",
+   "url": "https://fortune.com/2026/12/03/lyft-ceo-david-risher-six-engineers-ai-nobody-fired/",
+   "original": "We capped the core team at six engineers, fully dedicated"
+  }
+ ]
+}
