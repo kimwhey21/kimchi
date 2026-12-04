@@ -358,6 +358,58 @@ def contract_closes(ticker: str, contract: str | None) -> dict[str, float]:
     return {str(d.date()): round(float(v), 4) for d, v in closes.items() if v == v}
 
 
+def naver_future_month(ticker: str) -> str | None:
+    """네이버 연결물이 지금 보는 월물 "YYYY-MM"(시장지표 기본 정보의 `month` "26.12."). 못 받으면 None."""
+    try:
+        month = str(requests.get(f"https://api.stock.naver.com/marketindex/{_FUTURES[ticker][0]}", headers=_NASDAQ_HEADERS,
+                                 timeout=20).json().get("month") or "")
+    except (requests.RequestException, ValueError, AttributeError) as exc:
+        print(f"[안내] 네이버 {_FUTURES[ticker][0]} 월물: {exc}")
+        return None
+    found = re.fullmatch(r"(\d{2})\.(\d{1,2})\.?", month.strip())
+    return f"20{found.group(1)}-{int(found.group(2)):02d}" if found else None
+
+
+def _contract_month(contract: str | None) -> str | None:
+    """CNBC 월물 이름 "Feb'27" → "2027-02"."""
+    found = re.fullmatch(r"(\w{3})'(\d{2})", contract or "")
+    if not found or found.group(1) not in _MONTH_CODE:
+        return None
+    return f"20{found.group(2)}-{list(_MONTH_CODE).index(found.group(1)) + 1:02d}"
+
+
+# 네이버(앞 월물)와 CNBC(거래 많은 월물)가 다른 월물일 때, 네이버 등락률로 CNBC 결제가를 확인하는 허용 폭(%).
+# 두 월물의 하루 등락률 차이는 월물 사이 값 차이(스프레드)가 움직인 만큼이다 — 2026-12-02 0.002%p, 12-03 0.032%p.
+CROSS_CONTRACT_TOLERANCE_PCT = 0.1
+
+
+def _settle_across_contracts(ticker: str, day: str, readings: dict[str, float], settle, hist: dict[str, float]) -> tuple[float, float] | None:
+    """네이버와 CNBC가 서로 다른 월물을 볼 때(2026-12-02부터: 네이버 연결물은 인도월에 든 12월물, CNBC·야후는 2월물) 결제가를 맞춘다.
+
+    값은 CNBC 결제가(야후 연결물과 같은 월물 — 야후 그 월물 시세의 전일 값이 야후 연결물 전일 값과 같아야 한다). 확인은 두 갈래다:
+    야후 이력의 전일 값(지난날은 결제가로 고쳐져 있다) × 네이버 자기 월물의 그날 등락 = CNBC 결제가(허용 폭 안).
+    맞으면 (그날 값, 전일 결제가), 아니면 None — 부른 쪽이 종전대로 멈춘다."""
+    if "cnbc_settle" not in readings or "naver" not in readings or not settle or len(settle) < 3:
+        return None
+    theirs, ours = _contract_month(settle[2]), naver_future_month(ticker)
+    if not theirs or not ours or theirs == ours:
+        return None
+    naver_all = naver_future_closes(ticker)
+    prior = [d for d in naver_all if d < day]
+    prev_day = max(prior) if prior else None
+    if not prev_day or not hist.get(prev_day) or not naver_all.get(prev_day) or day not in naver_all:
+        return None
+    if abs(contract_closes(ticker, settle[2]).get(prev_day, -1.0) - hist[prev_day]) >= 0.006:
+        return None   # 야후 연결물이 CNBC 월물이 아니다
+    value, prev_settle = readings["cnbc_settle"], hist[prev_day]
+    implied = prev_settle * naver_all[day] / naver_all[prev_day]
+    if abs(implied - value) / value * 100 > CROSS_CONTRACT_TOLERANCE_PCT:
+        return None
+    print(f"[안내] {ticker}: 네이버는 {ours} 월물, CNBC는 {settle[2]} — CNBC 결제가 {value}를 야후 전일 {prev_settle} × 네이버 등락"
+          f"({naver_all[prev_day]}→{naver_all[day]}) = {implied:.1f}로 확인해 씁니다")
+    return value, prev_settle
+
+
 def _at_day(entry: dict, day: str) -> dict:
     """선물 줄을 지수 기준일 `day`로 맞춘다 — 휴장일 저녁엔 야후 마지막 줄이 다음 거래일 장일 수 있다. 이력에서 day 뒤를 자른다."""
     hist = entry.get("history") or {}
@@ -394,6 +446,18 @@ def _settle_futures(entries: dict[str, dict], trading_date: str | None = None) -
         same = lambda a, b: abs(a - b) < 0.006   # noqa: E731 — 선물 호가 단위(0.01)보다 작게
         groups = [[k for k in readings if same(readings[k], v)] for v in readings.values()]
         best = max(groups, key=len)
+        hist = dict(zip((entry.get("history") or {}).get("dates") or [], (entry.get("history") or {}).get("close") or []))
+        across = _settle_across_contracts(ticker, day, readings, settle, hist) if len(best) < 2 else None
+        if across:
+            value, prev_settle = across
+            if abs(yahoo - value) >= 0.006:
+                print(f"[안내] {ticker}: 야후 {yahoo}가 결제가가 아니라 cnbc_settle {value}로 바꿉니다")
+                entry["series"] = list(entry["series"][:-1]) + [round(value, 4)]
+                entry["history"] = price_history.replace_last(entry.get("history"), value)
+                entry["price"] = round(value, 2)
+            entry["change_pct"] = round((value - prev_settle) / prev_settle * 100, 2)
+            entry["close_sources"] = ["cnbc_settle", "naver_move"]
+            continue
         if len(best) < 2:
             missing = [k for k in ("naver", "cnbc_settle") if k not in readings]
             problems.append(f"{entry.get('name', ticker)}({ticker}): {day} 결제가를 확인할 수 없습니다 — " +
@@ -404,7 +468,6 @@ def _settle_futures(entries: dict[str, dict], trading_date: str | None = None) -
         # 등락률은 전일 결제가로 — 네이버 전일 값과 야후 이력의 같은 날 값(야후는 지난날을 결제가로 고쳐 둔다)이 같아야 쓴다
         naver_all = naver_future_closes(ticker)
         prior = [d for d in naver_all if d < day]
-        hist = dict(zip((entry.get("history") or {}).get("dates") or [], (entry.get("history") or {}).get("close") or []))
         prev_day = max(prior) if prior else None
         if prev_day and prev_day in hist and abs(hist[prev_day] - naver_all[prev_day]) < 0.006:
             prev_settle = naver_all[prev_day]

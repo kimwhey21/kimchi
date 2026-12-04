@@ -270,6 +270,42 @@ class UsSecondSourcesTest(unittest.TestCase):
                     mock.patch.object(fetch_us, "contract_closes", return_value=contract):
                 self.assertEqual(len(fetch_us._settle_futures(entries)), 1)
 
+    def _feb_gold(self, yahoo=3758.8):
+        return {"GC=F": {"name": "국제 금", "price": yahoo, "change_pct": 0.0, "trading_date": "2026-12-03",
+                         "series": [3627.7, 3679.5, yahoo],
+                         "history": {"dates": ["2026-12-01", "2026-12-02", "2026-12-03"], "close": [3627.7, 3679.5, yahoo]}}}
+
+    def _across(self, entries, cnbc=3770.9, naver_month="2026-12", contract_prev=3679.5):
+        naver = {"2026-12-01": 3600.4, "2026-12-02": 3651.9, "2026-12-03": 3743.8}
+        with mock.patch.object(fetch_us, "naver_future_closes", return_value=naver), \
+                mock.patch.object(fetch_us, "naver_future_month", return_value=naver_month), \
+                mock.patch.object(fetch_us, "cnbc_settle", return_value=("2026-12-03", cnbc, "Feb'27")), \
+                mock.patch.object(fetch_us, "contract_closes", return_value={"2026-12-02": contract_prev}), \
+                mock.patch("builtins.print"):
+            return fetch_us._settle_futures(entries)
+
+    def test_naver_on_the_delivery_month_confirms_cnbc_by_its_own_move(self):
+        """2026-12-03 실측: 네이버 12월물 3,743.8 · CNBC 2월물 결제가 3,770.9 · 야후 2월물 3,758.8(결제 전) — 셋이 다 달라 멈췄다.
+        야후 전일 3,679.5 × 네이버 등락(3,651.9→3,743.8) = 3,772.1 ≈ 3,770.9(0.03%) → 3,770.9, +2.48%."""
+        entries = self._feb_gold()
+        self.assertEqual(self._across(entries), [])
+        e = entries["GC=F"]
+        self.assertEqual((e["price"], e["change_pct"], e["series"][-1], e["close_sources"]),
+                         (3770.9, 2.48, 3770.9, ["cnbc_settle", "naver_move"]))
+
+    def test_cross_contract_check_still_stops_when_it_does_not_hold(self):
+        for kwargs in ({"cnbc": 3790.0},               # 네이버 등락과 0.1% 넘게 어긋남
+                       {"naver_month": "2027-02"},     # 같은 월물인데 셋이 다르면 종전대로 멈춤
+                       {"contract_prev": 3651.9}):     # 야후 연결물이 CNBC 월물이 아님
+            self.assertEqual(len(self._across(self._feb_gold(), **kwargs)), 1, kwargs)
+
+    def test_month_names_from_both_sources(self):
+        self.assertEqual(fetch_us._contract_month("Feb'27"), "2027-02")
+        self.assertIsNone(fetch_us._contract_month(None))
+        reply = mock.Mock(); reply.json.return_value = {"month": "26.12."}
+        with mock.patch.object(fetch_us.requests, "get", return_value=reply):
+            self.assertEqual(fetch_us.naver_future_month("GC=F"), "2026-12")
+
     def test_contract_symbol_is_built_from_the_cnbc_month(self):
         frame = mock.Mock()
         frame.history.return_value = {"Close": {}}
