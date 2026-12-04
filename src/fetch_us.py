@@ -514,10 +514,8 @@ def _cnbc_number(text) -> float | None:
         return None
 
 
-def cnbc_close(ticker: str, day: str) -> float | None:
-    """CNBC의 그날 종가. 마지막 체결 시각이 그날 정규장 마감(16:00 ET, 조기 마감일은 13:00 — `us_close_time`) 이후일 때만 — 장중 값은 쓰지 않는다. 못 받으면 None.
-    CNBC가 준 그날 등락률(%)은 `_CNBC_CHANGE[ticker]`에 둔다 — 공식 원천이 없는 예외 항목(TWO_SOURCE_ONLY)의 등락률을 맞출 때 쓴다."""
-    _CNBC_CHANGE.pop(ticker, None)
+def _cnbc_day_quote(ticker: str, day: str) -> dict | None:
+    """CNBC 시세 한 줄 — 마지막 체결 시각이 그날 정규장 마감(16:00 ET, 조기 마감일은 13:00 — `us_close_time`) 이후일 때만. 아니면 None."""
     symbol = _CNBC_INDEX.get(ticker) or ticker.replace("-", ".")
     try:
         quote = requests.get(_CNBC_QUOTE, params={"symbols": symbol, "requestMethod": "itv", "noform": 1, "partnerId": 2, "fund": 1,
@@ -529,6 +527,22 @@ def cnbc_close(ticker: str, day: str) -> float | None:
         print(f"[안내] CNBC {symbol}: {exc}")
         return None
     if when.date().isoformat() != day or when.time() < us_close_time(day):   # 시각은 CNBC가 준 뉴욕 현지 시각 그대로(조기 마감일은 13:00)
+        return None
+    return quote
+
+
+def cnbc_previous_close(ticker: str, day: str) -> float | None:
+    """CNBC가 그날 마감 뒤 주는 직전 거래일 종가(previous_day_closing — 10/2 공식 종가와 지수·금리·종목 모두 일치했다). 못 받으면 None."""
+    quote = _cnbc_day_quote(ticker, day)
+    return _cnbc_number(quote.get("previous_day_closing")) if quote else None
+
+
+def cnbc_close(ticker: str, day: str) -> float | None:
+    """CNBC의 그날 종가. 마지막 체결 시각이 그날 정규장 마감 이후일 때만 — 장중 값은 쓰지 않는다. 못 받으면 None.
+    CNBC가 준 그날 등락률(%)은 `_CNBC_CHANGE[ticker]`에 둔다 — 공식 원천이 없는 예외 항목(TWO_SOURCE_ONLY)의 등락률을 맞출 때 쓴다."""
+    _CNBC_CHANGE.pop(ticker, None)
+    quote = _cnbc_day_quote(ticker, day)
+    if quote is None:
         return None
     change = _cnbc_number(quote.get("change_pct"))
     if change is not None:
@@ -710,8 +724,16 @@ def _check_change(ticker: str, entry: dict, series: dict[str, float], day: str) 
               f"(야후 이력에 전일 줄이 빠졌거나 어긋났다)")
         entry["change_pct"] = official
         return None
+    # 그 전일 파일이 없으면(그날 수집이 다른 항목에서 멈췄다 — 2026-12-03 샌디스크: 12/2 파일이 금 월물 문제로 없었고, 러너의 야후는
+    # 직전 종가를 94.40으로 줘 +7.12%, 나스닥 공식·CNBC는 90.07 → +12.27%) CNBC의 직전 종가가 공식 전일 종가의 둘째 눈이 된다.
+    cnbc_prev = cnbc_previous_close(ticker, day) if ours is None else None
+    if cnbc_prev is not None and abs(cnbc_prev - series[prev_day]) <= max(0.011, abs(cnbc_prev) * 0.00001):
+        print(f"[안내] {ticker}: 등락률 {entry['change_pct']}%가 전일({prev_day}) 공식 종가 기준 {official}%와 달라 고칩니다 "
+              f"(우리 {prev_day} 파일이 없어 CNBC 직전 종가 {cnbc_prev}로 확인)")
+        entry["change_pct"] = official
+        return None
     return (f"{entry.get('name', ticker)}({ticker}): 등락률 야후 {entry['change_pct']}% / 공식 {official}%"
-            f"(전일 {prev_day} 공식 {series[prev_day]}, 우리 파일 {ours})")
+            f"(전일 {prev_day} 공식 {series[prev_day]}, 우리 파일 {ours}" + (f", CNBC 직전 {cnbc_prev}" if ours is None else "") + ")")
 
 
 def _verify_second_source(entries: dict[str, dict]) -> list[str]:

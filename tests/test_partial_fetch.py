@@ -413,8 +413,34 @@ class UsSecondSourcesTest(unittest.TestCase):
             self.assertIsNone(fetch_us._check_change("^DJI", entry, series, "2026-09-23"))
         self.assertEqual(entry["change_pct"], -0.68)
         entry["change_pct"] = -1.03
-        with mock.patch.object(fetch_us, "_committed_close", return_value=None):
+        with mock.patch.object(fetch_us, "_committed_close", return_value=None), \
+                mock.patch.object(fetch_us, "cnbc_previous_close", return_value=None):
             self.assertIn("등락률", fetch_us._check_change("^DJI", entry, series, "2026-09-23"))
+
+    def test_cnbc_previous_close_stands_in_when_our_previous_file_is_missing(self):
+        """2026-12-03 샌디스크: 12/2 파일이 없었고(금 월물 문제로 수집이 멈춘 날) 러너의 야후는 직전 종가 94.40으로 +7.12% —
+        나스닥 공식 90.07 → +12.27%. CNBC 직전 종가 90.07이 공식 전일 종가를 확인하면 고치고, 다르면 멈춘다."""
+        series = {"2026-12-02": 90.07, "2026-12-03": 101.12}
+        entry = {"name": "샌디스크", "price": 101.12, "change_pct": 7.12, "trading_date": "2026-12-03"}
+        with mock.patch.object(fetch_us, "_committed_close", return_value=None), \
+                mock.patch.object(fetch_us, "cnbc_previous_close", return_value=90.07), mock.patch("builtins.print"):
+            self.assertIsNone(fetch_us._check_change("SNDK", entry, series, "2026-12-03"))
+        self.assertEqual(entry["change_pct"], 12.27)
+        entry["change_pct"] = 7.12
+        with mock.patch.object(fetch_us, "_committed_close", return_value=None), \
+                mock.patch.object(fetch_us, "cnbc_previous_close", return_value=94.40):
+            self.assertIn("CNBC 직전 94.4", fetch_us._check_change("SNDK", entry, series, "2026-12-03"))
+        self.assertEqual(entry["change_pct"], 7.12)
+
+    def test_cnbc_previous_close_reads_only_after_the_close(self):
+        def quote(when):
+            r = mock.Mock(); r.json.return_value = {"FormattedQuoteResult": {"FormattedQuote": [
+                {"last": "101.12", "previous_day_closing": "90.07", "last_time": when}]}}
+            return r
+        with mock.patch.object(fetch_us.requests, "get", return_value=quote("2026-12-03T16:00:00.000-0500")):
+            self.assertEqual(fetch_us.cnbc_previous_close("SNDK", "2026-12-03"), 90.07)
+        with mock.patch.object(fetch_us.requests, "get", return_value=quote("2026-12-03T11:00:00.000-0500")):
+            self.assertIsNone(fetch_us.cnbc_previous_close("SNDK", "2026-12-03"))
 
     def test_futures_need_the_previous_settlement_from_two_places(self):
         entries = self._gold(4162.3)
