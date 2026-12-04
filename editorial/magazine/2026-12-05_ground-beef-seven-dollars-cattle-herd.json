@@ -1,0 +1,152 @@
+{
+ "kind": "feature",
+ "series": "매거진",
+ "group": "돈의 상식",
+ "date": "2026-12-05",
+ "slug": "ground-beef-seven-dollars-cattle-herd",
+ "radar_origin": "Fortune: Ground beef topped $7 a pound this year. Economists warn America’s shrinking cattle herd will keep prices high",
+ "featured_photo": {
+  "url": "https://images.unsplash.com/photo-1498191923457-88552caeccb3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDQzMzk2fDB8MXxzZWFyY2h8MXx8Y2F0dGxlJTIwaGVyZHxlbnwwfDB8fHwxNzk2NDA0MjY1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "unsplash_id": "tGtWKDdicn4",
+  "credit": "Unsplash / Priscilla Du Preez"
+ },
+ "sources": [
+  {
+   "name": "NPR",
+   "title": "Why the U.S. cattle herd is at a 75-year low — and what it means for beef prices (2026-05-29)",
+   "url": "https://www.npr.org/2026/05/29/nx-s1-5719511/beef-cattle-herd-food-prices"
+  },
+  {
+   "name": "WTTW",
+   "title": "Beef Prices Rise as US Cattle Herd Remains Near Historic Low (2026-09-17)",
+   "url": "https://news.wttw.com/2026/09/17/beef-prices-rise-us-cattle-herd-remains-near-historic-low"
+  }
+ ],
+ "tags": [
+  "소고기값",
+  "미국소고기",
+  "축산",
+  "물가"
+ ],
+ "ko": {
+  "title": "미국 다진 소고기 7달러 시대, 소는 왜 늘지 않을까",
+  "search_phrase": "",
+  "title_candidates": [
+   "미국 다진 소고기 7달러 시대, 소는 왜 늘지 않을까",
+   "소고기 값이 올라도 미국 농가가 소를 늘리지 않는 이유",
+   "마트 소고기 값은 뛰는데 농가는 왜 소를 팔까"
+  ],
+  "narrative": [
+   {
+    "heading": "",
+    "body": "미국 마트에서 파는 다진 소고기가 올해 8월 한 파운드에 7.16달러를 기록했습니다.\n그런데 소를 키우는 농가는 소를 늘리지 않고 있습니다.\n고기 값이 뛰는데 왜 소는 늘지 않을까요?"
+   },
+   {
+    "heading": "마트 가격표는 이렇게 올랐습니다",
+    "body": "미국 노동통계국 자료를 시카고 공영방송 WTTW가 정리했습니다. 올해 8월 다진 소고기는 파운드당 7.16달러였습니다.\n1년 전보다 7.9% 오른 값입니다.\n같은 기간 전체 물가 상승률 3.4%의 두 배가 넘고, 식품 전체 상승률의 거의 세 배입니다."
+   },
+   {
+    "heading": "소는 75년 만에 가장 적습니다",
+    "body": "미국 공영라디오 NPR이 농무부 자료로 전한 숫자를 보면, 올해 1월 1일 미국의 소는 8,620만 마리였습니다.\n1951년 이후 가장 적은 수입니다.\nNPR은 사육 비용 상승, 가뭄, 해외와의 경쟁, 업계 통합이 소를 줄인 이유로 꼽았습니다.\n소가 줄었다면 값이 오르는 건 당연해 보입니다."
+   },
+   {
+    "heading": "값은 올랐는데 농가는 왜 늘리지 않을까",
+    "body": "WTTW 기사에서 일리노이대 농업경제학자 브리트니 굿리치 교수는 이렇게 말했습니다.\n“경제적 유인이 줄곧 소의 수를 줄이는 쪽을 가리켜 왔습니다.”\n마트 값이 오르는 동안에도 농가는 소를 팔아 큰돈을 받지 못했습니다. 가뭄으로 사료 값이 오르고 연료 값도 뛰었기 때문입니다.\n농가가 값을 받는 사람이 아니라 값을 따라가는 사람이라는 말이 이 대목에서 나옵니다."
+   },
+   {
+    "heading": "일할 사람도 줄어들고 있습니다",
+    "body": "NPR이 만난 켄터키주 농부 라이드 홀은 이렇게 말했습니다.\n“농업에 관심 있는 젊은 사람들이 아직 있다고 생각하지만, 농업에 들어오는 장벽이 정말 높습니다.”\n농무부에 따르면 소를 키우는 농가는 2017년 882,692곳에서 5년 뒤 732,123곳으로 17%가량 줄었습니다.\n미국 농민의 중간 나이는 58세로, 가장 고령인 직업군입니다."
+   },
+   {
+    "heading": "값이 흔들리면 투자는 더 어려워집니다",
+    "body": "굿리치 교수는 막바지 살찌우기 전 단계의 소, 곧 비육용 소(feeder cattle) 값의 출렁임이 투자를 막는다고 짚었습니다.\n“최근 두 달 정도 사이에 비육용 소 값이 10% 떨어지는 것을 봤습니다. 이런 변동은 육우 농가가 소를 늘리기 어렵게 만듭니다.”\n8월 말에는 미국 정부가 분쇄육 원료로 쓰는 살코기 조각 30만 톤의 수입을 장려하는 조치도 내놓았습니다.\n현장 농가들은 시장 신호에서 나온 결정이 아니라며 당황했다고 WTTW는 전했습니다."
+   },
+   {
+    "heading": "소는 5년 안에 늘지 않습니다",
+    "body": "NPR에 따르면 축산업은 대략 10년 주기의 ‘소 순환’을 따라 줄었다 늘었다를 되풀이합니다.\n그러나 라이드 홀은 그 속도가 빠르지 않을 것이라고 봤습니다.\n“살아 있는 동물을 다루는 일입니다. 5년 안에 되지는 않습니다. 시간이 걸릴 것입니다.”\n값이 오르면 공급이 늘어난다는 교과서 문장은, 키우는 데 몇 해가 걸리는 물건에도 그대로 맞을까요?"
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "claim": "올해 8월 한 파운드에 7.16달러를 기록했습니다",
+   "url": "https://news.wttw.com/2026/09/17/beef-prices-rise-us-cattle-herd-remains-near-historic-low",
+   "original": "ground beef prices hit $7.16 per pound in August 2026, a 7.9% jump from 2025"
+  },
+  {
+   "claim": "올해 8월 다진 소고기는 파운드당 7.16달러",
+   "url": "https://news.wttw.com/2026/09/17/beef-prices-rise-us-cattle-herd-remains-near-historic-low",
+   "original": "ground beef prices hit $7.16 per pound in August 2026, a 7.9% jump from 2025"
+  },
+  {
+   "claim": "1년 전보다 7.9% 오른",
+   "url": "https://news.wttw.com/2026/09/17/beef-prices-rise-us-cattle-herd-remains-near-historic-low",
+   "original": "ground beef prices hit $7.16 per pound in August 2026, a 7.9% jump from 2025"
+  },
+  {
+   "claim": "전체 물가 상승률 3.4%의 두 배가 넘고",
+   "url": "https://news.wttw.com/2026/09/17/beef-prices-rise-us-cattle-herd-remains-near-historic-low",
+   "original": "That’s more than double the overall annual inflation rate of 3.4%, and nearly triple the rate for food overall."
+  },
+  {
+   "claim": "식품 전체 상승률의 거의 세 배",
+   "url": "https://news.wttw.com/2026/09/17/beef-prices-rise-us-cattle-herd-remains-near-historic-low",
+   "original": "That’s more than double the overall annual inflation rate of 3.4%, and nearly triple the rate for food overall."
+  },
+  {
+   "claim": "올해 1월 1일 미국의 소는 8,620만 마리",
+   "url": "https://www.npr.org/2026/05/29/nx-s1-5719511/beef-cattle-herd-food-prices",
+   "original": "Domestic producers had 86.2 million head of cattle on the first day of this year, according to U.S. Department of Agriculture (USDA) data , the lowest number since 1951"
+  },
+  {
+   "claim": "1951년 이후 가장 적은",
+   "url": "https://www.npr.org/2026/05/29/nx-s1-5719511/beef-cattle-herd-food-prices",
+   "original": "Domestic producers had 86.2 million head of cattle on the first day of this year, according to U.S. Department of Agriculture (USDA) data , the lowest number since 1951"
+  },
+  {
+   "claim": "경제적 유인이 줄곧 소의 수를 줄이는 쪽을 가리켜 왔습니다",
+   "url": "https://news.wttw.com/2026/09/17/beef-prices-rise-us-cattle-herd-remains-near-historic-low",
+   "original": "“The economic incentives have really been favoring decreasing herd sizes,” said Brittney Goodrich"
+  },
+  {
+   "claim": "농업에 관심 있는 젊은 사람들이 아직 있다고 생각하지만, 농업에 들어오는 장벽이 정말 높습니다",
+   "url": "https://www.npr.org/2026/05/29/nx-s1-5719511/beef-cattle-herd-food-prices",
+   "original": "\"I think there's still a sector of young people that have an interest in ag,\" Reid Hall said, \"but the barriers to entry to agriculture are huge.\""
+  },
+  {
+   "claim": "2017년 882,692곳에서 5년 뒤 732,123곳으로 17%가량",
+   "url": "https://www.npr.org/2026/05/29/nx-s1-5719511/beef-cattle-herd-food-prices",
+   "original": "The USDA reported that there were 882,692 cattle operations in 2017 but just 732,123 five years later — a roughly 17% decline."
+  },
+  {
+   "claim": "58세",
+   "url": "https://www.npr.org/2026/05/29/nx-s1-5719511/beef-cattle-herd-food-prices",
+   "original": "The median U.S. farmer is 58 years old, according to a 2023 U.S. Senate Committee on Aging report"
+  },
+  {
+   "claim": "최근 두 달 정도 사이에 비육용 소 값이 10% 떨어지는 것을 봤습니다",
+   "url": "https://news.wttw.com/2026/09/17/beef-prices-rise-us-cattle-herd-remains-near-historic-low",
+   "original": "“We’ve actually seen in the last two months or so, feeder cattle prices dropping by 10%,” Goodrich said. “This fluctuation really makes it hard for these beef cattle farmers to invest in their herd.”"
+  },
+  {
+   "claim": "살코기 조각 30만 톤",
+   "url": "https://news.wttw.com/2026/09/17/beef-prices-rise-us-cattle-herd-remains-near-historic-low",
+   "original": "At the end of August, the Trump administration took action to incentivize imports of 300,000 metric tons, or 660 million pounds, of lean beef trimmings used to make ground beef."
+  },
+  {
+   "claim": "대략 10년 주기",
+   "url": "https://www.npr.org/2026/05/29/nx-s1-5719511/beef-cattle-herd-food-prices",
+   "original": "The livestock industry tends to move in a roughly 10-year \"cattle cycle,\" where periods of contraction are followed by periods of expansion."
+  },
+  {
+   "claim": "5년 안에 되지는 않습니다",
+   "url": "https://www.npr.org/2026/05/29/nx-s1-5719511/beef-cattle-herd-food-prices",
+   "original": "\"You're dealing with a live animal,\" he said. \"It's not going to happen in five years. It's going to take time to do it."
+  },
+  {
+   "claim": "소는 5년 안에 늘지 않습니다",
+   "url": "https://www.npr.org/2026/05/29/nx-s1-5719511/beef-cattle-herd-food-prices",
+   "original": "\"It's not going to happen in five years. It's going to take time to do it."
+  }
+ ]
+}
