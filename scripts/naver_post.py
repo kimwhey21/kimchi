@@ -335,7 +335,7 @@ def build_doc(doc: dict, path: Path, graphics_dir: Path | None = None) -> dict:
         tags = list(FIXED_TAGS["이벤트"])
     elif doc.get("series") == "매거진":
         # 두 번째 네이버 블로그(2026-09-13). 본진에는 안 가므로 링크가 없고,
-        # 카테고리는 코너 이름(시장의 역사·투자 심리·기업과 기술·과학·돈의 상식·만약에)이다. 제목은 그대로 — 코너 이름을 앞에 붙이지 않는다.
+        # 카테고리는 코너 이름(시장 읽기·시장의 역사·투자 심리·기업과 기술·돈의 상식 — 과학·만약에는 2026-12-04에 뺐다)이다. 제목은 그대로 — 코너 이름을 앞에 붙이지 않는다.
         prefix = ""
         slug = doc.get("slug") or Path(path).stem
         url = ""

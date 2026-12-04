@@ -43,9 +43,17 @@ class MagazineIssuesTest(unittest.TestCase):
         doc = _doc(); doc.pop("brief", None)
         self.assertEqual(feature_checks.magazine_issues(doc), [])
 
-    def test_group_must_be_one_of_the_six_columns(self) -> None:
+    def test_group_must_be_one_of_the_five_columns(self) -> None:
         doc = _doc(); doc["group"] = "연예"
         self.assertTrue(any("코너" in i for i in feature_checks.magazine_issues(doc)))
+
+    def test_science_and_what_if_were_dropped_when_the_field_narrowed_to_money(self) -> None:
+        """2026-12-04: 분야를 돈·경제·투자로 좁혔다 — 과학·만약에 코너는 관문이 막는다."""
+        for group in ("과학", "만약에"):
+            doc = _doc(); doc["group"] = group
+            self.assertTrue(any("코너" in i for i in feature_checks.magazine_issues(doc)), group)
+        doc = _doc(); doc["group"] = "돈의 상식"
+        self.assertFalse(any("코너" in i for i in feature_checks.magazine_issues(doc)))
 
     def test_a_translation_opening_and_a_missing_photo_block(self) -> None:
         doc = _doc()

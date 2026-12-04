@@ -43,15 +43,7 @@ sets:
     - name: Fortune
       url: https://fortune.com/feed/
       column: 기업과 기술
-    - name: Big Think
-      url: https://bigthink.com/feed/
-      column: 만약에
-    - name: Phys.org
-      url: https://phys.org/rss-feed/
-      column: 과학
-    - name: The Conversation
-      url: https://theconversation.com/us/articles.atom
-      column: 과학
+    # Big Think(만약에)·Phys.org·The Conversation(과학)은 2026-12-04에 뺐다 — 잡지 분야를 돈·경제·투자로 좁혔다(docs/routine_magazine.md 「주제 범위」).
     - name: A Wealth of Common Sense (벤 칼슨)
       url: https://awealthofcommonsense.com/feed/
       column: 투자 심리
