@@ -299,10 +299,33 @@ def trend(phrases: list[str], keys: tuple[str, str], start: dt.date, end: dt.dat
         chunk = phrases[i:i + 5]
         body = {"startDate": start.isoformat(), "endDate": end.isoformat(), "timeUnit": unit,
                 "keywordGroups": [{"groupName": p, "keywords": sorted({p, re.sub(r"\s+", "", p)})} for p in chunk]}
-        for r in _hub(TREND_API, keys, body=body).get("results") or []:
+        for r in _trend_call(body, keys).get("results") or []:
             out[str(r.get("title", ""))] = {str(d["period"]): float(d["ratio"]) for d in r.get("data") or []}
         time.sleep(0.15)
     return out
+
+
+TREND_RETRY_WAITS = (1.0, 3.0)   # 거절되면 이만큼 쉬고 다시 묻는다(2026-12-05)
+TREND_RETRIED: list[str] = []    # 다시 물어서 받은 일 — 조용히 넘기지 않고 main이 알린다
+
+
+def _trend_call(body: dict, keys: tuple[str, str]) -> dict:
+    """검색어 트렌드 한 번. 2026-12-05 주간 검토에서 같은 요청이 일곱 번 중 다섯 번 400(Bad Request)으로 거절됐고
+    곧바로 다시 보내면 받아졌다 — 같은 내용이 받아지므로 요청 꼴 문제가 아니라 그 순간의 거절이다(원인은 네이버 쪽, 재현 안 됨).
+    TREND_RETRY_WAITS만큼 쉬고 다시 묻는다. 끝내 못 받으면 네이버가 준 거절 이유를 붙여 올린다(다음에 원인을 가리게)."""
+    for attempt, wait in enumerate((*TREND_RETRY_WAITS, None)):
+        try:
+            got = _hub(TREND_API, keys, body=body)
+        except urllib.error.HTTPError as e:
+            reason = e.read()[:200].decode("utf-8", "replace").strip() if e.fp else ""
+            if e.code not in (400, 429, 500, 502, 503, 504) or wait is None:
+                raise urllib.error.URLError(f"HTTP {e.code} {reason} (모두 {attempt + 1}번 물음)") from e
+            time.sleep(wait)
+            continue
+        if attempt:
+            TREND_RETRIED.append(", ".join(g["groupName"] for g in body["keywordGroups"]))
+        return got
+    raise AssertionError("unreachable")
 
 
 def surge(series: dict[str, float], today: dt.date) -> float | None:
@@ -418,6 +441,15 @@ def timing(rows: list[dict], keys: tuple[str, str], news_keys: tuple[str, str] |
         failed.append(("검색 추세", f"{type(e).__name__}: {e}"))
 
 
+def _report(failed: list[tuple[str, str]]) -> int:
+    """못 받은 것과 다시 물어 받은 것을 알리고 종료 코드를 돌려준다(못 받은 것이 있으면 3)."""
+    for p, why in failed:
+        print(f"⚠ 받지 못했습니다: {p} ({why})", file=sys.stderr)
+    for who in TREND_RETRIED:   # 실패가 아니다(값은 받았다) — 다만 거절이 얼마나 잦은지 보이게 한다
+        print(f"(검색 추세: 처음에 거절됐고 다시 물어 받았습니다 — {who})", file=sys.stderr)
+    return 3 if failed else 0
+
+
 def _line(r: dict) -> str:
     s_txt = "      –" if r.get("searches") is None else f"{r['searches']:>7,}"
     n = r.get("news24")
@@ -497,9 +529,7 @@ def guide_main(as_json: bool) -> int:
                   + ", ".join(f"{t['phrase']}({t['peak']}월)" for t in again))
         if not news_keys:
             print("(기사 수는 재지 못했습니다 — 뉴스 열쇠 NAVER_NEWS_CLIENT_ID·NAVER_NEWS_CLIENT_SECRET가 없습니다.)")
-    for p, why in failed:
-        print(f"⚠ 받지 못했습니다: {p} ({why})", file=sys.stderr)
-    return 3 if failed else 0
+    return _report(failed)
 
 
 def news_main(query: str, as_official: bool) -> int:
@@ -615,9 +645,7 @@ def main(argv: list[str]) -> int:
                   "다른 꼴(이름+사건, 이름+제도)을 더 재거나 `--related \"씨앗\"`으로 사람들이 실제로 치는 꼴을 찾으십시오.")
     if not news_keys and not want_related:   # 실패가 아니다(종료 코드는 그대로) — 다만 조용히 넘어가지 않는다
         print("(기사 수는 재지 못했습니다 — 뉴스 열쇠 NAVER_NEWS_CLIENT_ID·NAVER_NEWS_CLIENT_SECRET가 없습니다. 새로 뜬 말은 못 가립니다.)", file=sys.stderr)
-    for p, why in failed:
-        print(f"⚠ 받지 못했습니다: {p} ({why})", file=sys.stderr)
-    return 3 if failed else 0
+    return _report(failed)
 
 
 if __name__ == "__main__":

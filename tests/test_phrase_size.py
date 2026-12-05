@@ -282,6 +282,42 @@ class TimingTest(unittest.TestCase):
         self.assertEqual(bodies[0]["keywordGroups"][0]["keywords"], ["말 0", "말0"])
         self.assertEqual(got["말 6"], {"2026-11-13": 1.5})
 
+    def _trend_with(self, codes):
+        """검색어 트렌드가 codes 차례로 답한다(숫자면 그 HTTP 오류, None이면 받음). (결과 또는 예외, 물은 수, 쉰 초들)"""
+        calls, waits = [], []
+        def opener(req, timeout=0):
+            code = codes[len(calls)]; calls.append(code)
+            if code is not None:
+                raise ps.urllib.error.HTTPError(req.full_url, code, "Bad Request", {}, io.BytesIO(b'{"errorMessage":"why"}'))
+            return _Resp({"results": [{"title": "말", "data": [{"period": "2026-11-13", "ratio": 2.0}]}]})
+        ps.TREND_RETRIED.clear()
+        with mock.patch.object(ps.urllib.request, "urlopen", opener), mock.patch.object(ps.time, "sleep", waits.append):
+            try:
+                got = ps.trend(["말"], ("id", "sec"), dt.date(2026, 10, 25), dt.date(2026, 11, 14))
+            except ps.urllib.error.URLError as e:
+                got = e
+        return got, len(calls), [w for w in waits if w >= 1]
+
+    def test_trend_asks_again_after_a_momentary_rejection_and_says_so(self):
+        got, n, waits = self._trend_with([400, None])
+        self.assertEqual(got, {"말": {"2026-11-13": 2.0}})
+        self.assertEqual((n, waits), (2, [1.0]))
+        self.assertEqual(ps.TREND_RETRIED, ["말"])
+        err = io.StringIO()
+        with redirect_stderr(err):
+            self.assertEqual(ps._report([]), 0)                      # 받았으니 실패는 아니다
+        self.assertIn("다시 물어 받았습니다 — 말", err.getvalue())
+
+    def test_trend_gives_up_after_three_asks_with_naver_reason(self):
+        got, n, waits = self._trend_with([400, 429, 400])
+        self.assertIsInstance(got, ps.urllib.error.URLError)
+        self.assertIn("HTTP 400", str(got)); self.assertIn("why", str(got))
+        self.assertEqual((n, waits), (3, [1.0, 3.0]))
+        self.assertIn(type(got), ps.NET_ERRORS)                      # timing이 잡아 '못 받음'으로 센다
+        got, n, _ = self._trend_with([401])                          # 열쇠 문제는 다시 묻지 않는다
+        self.assertEqual(n, 1); self.assertIn("HTTP 401", str(got))
+        ps.TREND_RETRIED.clear()
+
     def test_in_season_needs_a_real_peak_near_now(self):
         dec_peak = {m: 5.0 for m in range(1, 13)} | {12: 100.0, 1: 60.0}
         self.assertTrue(ps.in_season(dec_peak, dt.date(2026, 11, 14)))      # 다음 달이 꼭대기
