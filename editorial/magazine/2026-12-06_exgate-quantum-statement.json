@@ -1,0 +1,122 @@
+{
+ "kind": "feature",
+ "series": "매거진",
+ "group": "시장 읽기",
+ "date": "2026-12-06",
+ "slug": "exgate-quantum-statement",
+ "radar_origin": "매일경제: AI ‘보안 공포’에 엑스게이트 일주일 새 134% 폭등 [이주의 Bull기둥]",
+ "featured_photo": {
+  "url": "https://images.unsplash.com/photo-1614064548237-096f735f344f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDQzMzk2fDB8MXxzZWFyY2h8Mnx8Y3liZXJzZWN1cml0eSUyMHBhZGxvY2slMjBjaXJjdWl0fGVufDB8MHx8fDE3OTY0OTA2MjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "unsplash_id": "C5pXRFEjq3w",
+  "credit": "Unsplash / FlyD"
+ },
+ "sources": [
+  {
+   "name": "이투데이",
+   "title": "[베스트&워스트] 美 암호체계 경고에 양자·보안株 급등 (2026-12-05)",
+   "url": "https://www.etoday.co.kr/news/view/2657198"
+  },
+  {
+   "name": "더레코드",
+   "title": "CISA, ONCD and NSA warn of AI discoveries affecting cryptography (2026-12-03)",
+   "url": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance"
+  },
+  {
+   "name": "바이라인네트워크",
+   "title": "엑스게이트, 2025년 매출 481억…양자VPN·홈네트워크 보안 매출 확대 (2026-02-23)",
+   "url": "https://byline.network/2026/02/23-556/"
+  }
+ ],
+ "tags": [
+  "엑스게이트",
+  "양자내성암호",
+  "보안주"
+ ],
+ "ko": {
+  "title": "엑스게이트 급등, 성명서 한 장이 매출이 될 수 있을까",
+  "search_phrase": "엑스게이트",
+  "title_candidates": [
+   "엑스게이트 급등, 성명서 한 장이 매출이 될 수 있을까",
+   "엑스게이트가 오른 이유, 성명서에는 없는 숫자 하나",
+   "엑스게이트 급등 뒤에 장부에서 확인할 것"
+  ],
+  "narrative": [
+   {
+    "heading": "",
+    "body": "엑스게이트라는 보안 회사의 주가가 한 주 만에 두 배가 됐습니다.\n그런데 이 회사의 지난해 영업이익은 37억 원입니다.\n주가를 움직인 것은 실적이 아니라 미국 정부의 공동성명 한 장이었습니다.\n그 성명이 이 회사의 매출을 정말 바꿀까요, 기대만 먼저 올려 놓았을까요?"
+   },
+   {
+    "heading": "성명 하나에 보안주가 줄지어 올랐습니다",
+    "body": "이투데이가 한국거래소 자료로 정리한 이번 주(11월 30일~12월 4일) 코스닥 상승률을 보면 엑스게이트는 1만 4,270원에서 3만 1,700원으로 122.14% 올랐습니다.\n아이씨티케이(88.80%)와 라닉스(61.37%) 같은 양자·보안 관련주도 주간 상승률 상위에 올랐습니다.\n해석은 미국 쪽 소식으로 모였습니다.\n미국 국가안보국(NSA)·사이버안보·인프라보안국(CISA)·백악관 국가사이버국(ONCD)이 12월 2일 공동성명을 내고 국가안보 시스템의 양자내성암호(PQC) 전환을 가속하라고 권고했습니다.\n양자내성암호는 미래의 양자컴퓨터로도 풀기 어렵도록 새로 설계한 암호를 가리킵니다."
+   },
+   {
+    "heading": "성명은 서두르라면서 동시에 달랬습니다",
+    "body": "미국 보안 전문 매체 더레코드(The Record)가 성명 내용을 정리했습니다.\n서두르라는 쪽은 NSA입니다. NSA는 가장 민감한 기밀·군사 네트워크의 운영자와 납품 업체에 양자내성암호로 옮겨 가는 일을 “즉시 가속하라”고 따로 촉구했습니다.\n달래는 쪽은 세 기관의 공동성명입니다. 더레코드에 따르면 성명은 AI 기업들이 알린 발견이 이렇다고 밝혔습니다.\n“지금 쓰이는 암호에 즉각적이고 광범위한 위협이 되지는 않는다.”\n급한 불이 난 것은 아니지만 준비는 서둘러 달라는 뜻입니다. 주가가 먼저 읽은 것은 앞쪽 절반이었을 수 있습니다."
+   },
+   {
+    "heading": "지난해 장부는 이랬습니다",
+    "body": "엑스게이트는 방화벽과 보안 접속 장치인 SSL VPN을 만드는 보안 장비 회사입니다. SSL VPN은 인터넷으로 원격 접속할 때 통신을 암호화해 지키는 방식입니다.\n바이라인네트워크가 전한 회사 발표를 보면 2025년 매출은 481억 원, 영업이익은 37억 원이었습니다.\n전년보다 매출은 11.3%, 영업이익은 5.7% 늘었습니다.\n회사는 실적 상승 배경으로 양자VPN과 홈네트워크 보안 매출 확대를 꼽았습니다.\n481억 원을 번 회사의 영업이익이 37억 원이니 100원을 팔아 8원쯤 남기는 구조입니다."
+   },
+   {
+    "heading": "같은 주 상승률 상위가 한 이유는 아니었습니다",
+    "body": "주간 상승률 1위는 엑스게이트가 아니라 에이전트AI(198.95%)였습니다.\n이투데이는 한국거래소가 상장폐지 요건 완화를 예고하면서 퇴출 우려가 줄어든 영향으로 풀이했습니다.\n에이전트AI는 지난달 시가총액 미달로 관리종목에 지정된 종목입니다.\n같은 표의 위쪽에 있어도 오른 이유는 제각각이라는 뜻입니다.\n한 주 상승률 표만 보면 양자 암호 기대와 제도 변화가 한 덩어리로 보입니다."
+   },
+   {
+    "heading": "기대와 장부 사이에는 시간이 있습니다",
+    "body": "성명이 권고한 대상은 국가안보 시스템이고, 그 전환이 민간 보안 장비 주문으로 이어지는 속도는 성명서에 나오지 않습니다.\n그래서 확인할 곳은 주가가 아니라 회사의 다음 보고서입니다.\n양자 관련 제품의 매출 비중이 늘었는지, 수주 공시가 나왔는지, 영업이익이 어디로 움직였는지가 그 칸입니다.\n기대가 먼저 달리고 장부가 뒤따라오는 경우와 기대만 남는 경우를 가르는 것은 결국 이 숫자들입니다.\n성명서 한 장이 올려 놓은 주가는 어느 쪽 장부를 기다리고 있을까요?"
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "claim": "1만 4,270원에서 3만 1,700원으로 122.14% 올랐습니다",
+   "url": "https://www.etoday.co.kr/news/view/2657198",
+   "original": "엑스게이트는 1만4270원에서 3만1700원으로 122.14% 급등했다"
+  },
+  {
+   "claim": "아이씨티케이(88.80%)와 라닉스(61.37%)",
+   "url": "https://www.etoday.co.kr/news/view/2657198",
+   "original": "아이씨티케이(88.80%), 파인텍(82.20%), 아이티센피엔에스(67.92%), 케이씨에스(66.91%), 라닉스(61.37%), 드림시큐리티(60.00%) 등도 동반 강세를 보였다"
+  },
+  {
+   "claim": "12월 2일 공동성명을 내고 국가안보 시스템의 양자내성암호(PQC) 전환을 가속하라고 권고했습니다",
+   "url": "https://www.etoday.co.kr/news/view/2657198",
+   "original": "미국 국가안보국(NSA)과 사이버안보·인프라보안국(CISA), 백악관 국가사이버국(ONCD)은 2일(현지시간) 공동성명을 통해 AI 기업들이 현재 사용되는 일부 암호체계의 보안에 영향을 미치는 발견을 전달했다며 국가안보 시스템의 양자내성암호(PQC) 전환을 가속화할 것을 권고했다"
+  },
+  {
+   "claim": "“즉시 가속하라”고 따로 촉구했습니다",
+   "url": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance",
+   "original": "the NSA separately urged owners, operators and vendors of the government’s most sensitive classified and military networks to “immediately accelerate” their move to quantum-resistant encryption."
+  },
+  {
+   "claim": "지금 쓰이는 암호에 즉각적이고 광범위한 위협이 되지는 않는다",
+   "url": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance",
+   "original": "said the advances “do not present an immediate and widespread threat to that cryptography.”"
+  },
+  {
+   "claim": "2025년 매출은 481억 원, 영업이익은 37억 원이었습니다",
+   "url": "https://byline.network/2026/02/23-556/",
+   "original": "엑스게이트(대표 주갑수)는 2025년 매출 481억원, 영업이익 37억원을 달성했다고 23일 밝혔다."
+  },
+  {
+   "claim": "전년보다 매출은 11.3%, 영업이익은 5.7% 늘었습니다",
+   "url": "https://byline.network/2026/02/23-556/",
+   "original": "회사는 2024년 대비 매출은 11.3%, 영업이익은 5.7% 증가했다고 설명했다."
+  },
+  {
+   "claim": "지난해 영업이익은 37억 원입니다",
+   "url": "https://byline.network/2026/02/23-556/",
+   "original": "엑스게이트(대표 주갑수)는 2025년 매출 481억원, 영업이익 37억원을 달성했다고 23일 밝혔다."
+  },
+  {
+   "claim": "481억 원을 번 회사의 영업이익이 37억 원이니",
+   "url": "https://byline.network/2026/02/23-556/",
+   "original": "엑스게이트(대표 주갑수)는 2025년 매출 481억원, 영업이익 37억원을 달성했다고 23일 밝혔다."
+  },
+  {
+   "claim": "주간 상승률 1위는 엑스게이트가 아니라 에이전트AI(198.95%)였습니다",
+   "url": "https://www.etoday.co.kr/news/view/2657198",
+   "original": "코스닥 주간 상승률 1위 종목은 에이전트AI다. 주가는 한 주간 1144원에서 3420원으로 198.95% 급등했다."
+  }
+ ]
+}

@@ -1,0 +1,172 @@
+{
+ "kind": "feature",
+ "series": "매거진",
+ "group": "기업과 기술",
+ "date": "2026-12-06",
+ "slug": "flock-safety-layoffs-valuation",
+ "radar_origin": "Fortune: From an $8.3 billion valuation to mass layoffs: Flock Safety exposes a blind spot in techn…",
+ "featured_photo": {
+  "url": "https://images.unsplash.com/photo-1746570059127-26b2ad42ddbf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDQzMzk2fDB8MXxzZWFyY2h8MXx8bGljZW5zZSUyMHBsYXRlJTIwY2FtZXJhfGVufDB8MHx8fDE3OTY0OTA2MzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "unsplash_id": "z3pF_BhFCqM",
+  "credit": "Unsplash / Mother Flocker"
+ },
+ "sources": [
+  {
+   "name": "포춘",
+   "title": "Flock Safety has been a venture darling. Will data privacy controversies halt its rise? (2026-08-24)",
+   "url": "https://fortune.com/2026/08/24/flock-safety-has-been-a-venture-darling-will-data-privacy-controversies-halt-its-rise/"
+  },
+  {
+   "name": "엔가젯",
+   "title": "Flock cuts over a quarter of its workforce after many cities ditch its contentious cameras (2026-12-02)",
+   "url": "https://engadget.com/2334277/flock-cuts-over-a-quarter-of-its-workforce-after-many-cities-ditch-its-despised-cameras/"
+  },
+  {
+   "name": "애틀랜타 뉴스 퍼스트",
+   "title": "Atlanta-based Flock announces layoffs (2026-12-02)",
+   "url": "https://www.atlantanewsfirst.com/2026/12/02/atlanta-based-flock-announces-layoffs/"
+  }
+ ],
+ "tags": [
+  "플록세이프티",
+  "기업가치",
+  "감원"
+ ],
+ "ko": {
+  "title": "감시 카메라 플록, 몸값은 올랐는데 직원은 왜 줄까",
+  "search_phrase": "",
+  "title_candidates": [
+   "감시 카메라 플록, 몸값은 올랐는데 직원은 왜 줄까",
+   "연매출 5억 달러 플록은 왜 직원 28%를 내보낼까",
+   "83억 달러 몸값 플록, 감원 28%의 속사정"
+  ],
+  "narrative": [
+   {
+    "heading": "",
+    "body": "미국 감시 카메라 회사 플록 세이프티(Flock Safety)가 직원의 28%를 내보냅니다.\n이 회사는 올해 상반기에 연간 반복 매출이 5억 달러를 넘었다고 밝힌 곳입니다.\n투자자들이 매긴 기업가치는 83억 달러였습니다.\n돈이 들어오는 회사가 사람을 줄이는 이 장면은 성장이 꺾였다는 신호일까요, 몸집을 맞추는 정리일까요?"
+   },
+   {
+    "heading": "몸값은 3년 사이 두 배 넘게 뛰었습니다",
+    "body": "경제지 포춘이 정리한 투자 이력을 보면 플록은 2022년 2월 기업가치 35억 달러로 1억 5,000만 달러를 모았습니다.\n2025년 3월에는 기업가치 75억 달러로 2억 7,500만 달러를 모았습니다.\n포춘에 회사는 5억 달러를 모으며 기업가치가 83억 달러가 됐고, 올해 상반기에 연간 반복 매출이 5억 달러를 넘었다고 밝혔습니다.\n연간 반복 매출은 구독료처럼 계속 들어오는 매출을 한 해 기준으로 환산한 값입니다."
+   },
+   {
+    "heading": "그 사이 계약을 끊는 도시가 나왔습니다",
+    "body": "같은 포춘 기사는 성장의 그늘도 짚었습니다.\n플록의 카메라는 번호판뿐 아니라 훨씬 많은 것을 추적할 수 있어서 개인정보와 감시 논란이 번졌습니다.\n올해 3월에는 보스턴·플래그스태프·산타클라라가 계약을 끊었습니다.\n7월에는 LA 경찰이 데이터 소유권 문제로 계약을 다시 협상하겠다고 밝혔습니다.\n회사는 데이터 보관 기본값을 30일에서 7일로 줄이자고 권고했지만 규칙이 아니라 권고여서, 도시마다 계약이 다릅니다. LA 경찰의 계약은 5년 보관을 보장합니다."
+   },
+   {
+    "heading": "감원 폭은 두 달 만에 더 커졌습니다",
+    "body": "엔가젯에 따르면 지난 10월에는 직원의 18%, 약 270명을 줄일 계획이라고 보도됐습니다.\n12월 2일 확인된 감원 폭은 28%로 예상보다 깊습니다. 와이어드 보도 기준으로 350개가 넘는 자리입니다.\n애틀랜타 뉴스 퍼스트는 회사가 낸 대량 해고 사전 통지(WARN) 서류에 391개 자리가 적혀 있다고 전했습니다.\n퇴직자에게는 9주치 퇴직금에 근속 1년마다 2주치가 더해집니다."
+   },
+   {
+    "heading": "회사는 이렇게 설명했습니다",
+    "body": "창업자들은 직원에게 보낸 글에서 지난 한 해를 이렇게 불렀습니다.\n“지난 한 해는 우리가 겪은 가장 힘든 해였습니다.”\n엔가젯은 이 글에 올해 성장이 둔해진 가운데 비용을 줄이려면 인원을 줄여야 한다는 설명이 담겼다고 전했습니다.\n애틀랜타 뉴스 퍼스트가 옮긴 직원 이메일에는 이런 문장도 있습니다.\n“이번 변화는 우리 조직을 계속 성장하면서도 흑자를 지켜 온 비슷한 규모의 회사들과 같은 수준으로 맞춰 줍니다.”\n흑자 회사들과 견준다는 말은, 지금까지의 구조가 그만큼 효율적이지 않았다는 뜻으로 읽힙니다."
+   },
+   {
+    "heading": "숫자는 어느 쪽 편일까요",
+    "body": "5억 달러가 넘는 반복 매출과 28% 감원은 모순처럼 보이지만 같은 이야기의 두 면일 수 있습니다.\n투자자들이 83억 달러를 매긴 것은 앞으로의 성장에 대한 값인데, 회사의 글은 올해 성장이 느려졌다고 적었습니다.\n기대가 값에 먼저 담긴 회사는 성장이 둔해지면 비용부터 맞출 수밖에 없습니다.\n다만 감원 규모와 매출 둔화 폭을 이어 주는 숫자는 공개된 자료에 없습니다.\n그렇다면 투자자들이 매긴 몸값과 줄어든 직원 수로 내는 이익 가운데 어느 쪽이 먼저 조정될까요?"
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "claim": "직원의 28%를 내보냅니다",
+   "url": "https://www.atlantanewsfirst.com/2026/12/02/atlanta-based-flock-announces-layoffs/",
+   "original": "The company will lay off 28% of its staff."
+  },
+  {
+   "claim": "올해 상반기에 연간 반복 매출이 5억 달러를 넘었다고 밝힌 곳입니다",
+   "url": "https://fortune.com/2026/08/24/flock-safety-has-been-a-venture-darling-will-data-privacy-controversies-halt-its-rise/",
+   "original": "Flock told Fortune the company has since raised $500 million at an $8.3 billion valuation and crossed $500 million in annual recurring revenue in the first half of this year."
+  },
+  {
+   "claim": "투자자들이 매긴 기업가치는 83억 달러였습니다",
+   "url": "https://fortune.com/2026/08/24/flock-safety-has-been-a-venture-darling-will-data-privacy-controversies-halt-its-rise/",
+   "original": "Flock told Fortune the company has since raised $500 million at an $8.3 billion valuation and crossed $500 million in annual recurring revenue in the first half of this year."
+  },
+  {
+   "claim": "2022년 2월 기업가치 35억 달러로 1억 5,000만 달러를 모았습니다",
+   "url": "https://fortune.com/2026/08/24/flock-safety-has-been-a-venture-darling-will-data-privacy-controversies-halt-its-rise/",
+   "original": "Tiger Global led the Series E in February 2022, a $150 million round at a $3.5 billion valuation"
+  },
+  {
+   "claim": "2025년 3월에는 기업가치 75억 달러로 2억 7,500만 달러를 모았습니다",
+   "url": "https://fortune.com/2026/08/24/flock-safety-has-been-a-venture-darling-will-data-privacy-controversies-halt-its-rise/",
+   "original": "By March 2025, Flock raised $275 million at a $7.5 billion valuation"
+  },
+  {
+   "claim": "포춘에 회사는 5억 달러를 모으며 기업가치가 83억 달러가 됐고, 올해 상반기에 연간 반복 매출이 5억 달러를 넘었다고 밝혔습니다",
+   "url": "https://fortune.com/2026/08/24/flock-safety-has-been-a-venture-darling-will-data-privacy-controversies-halt-its-rise/",
+   "original": "Flock told Fortune the company has since raised $500 million at an $8.3 billion valuation and crossed $500 million in annual recurring revenue in the first half of this year."
+  },
+  {
+   "claim": "올해 3월에는 보스턴·플래그스태프·산타클라라가 계약을 끊었습니다",
+   "url": "https://fortune.com/2026/08/24/flock-safety-has-been-a-venture-darling-will-data-privacy-controversies-halt-its-rise/",
+   "original": "In March, cities like Boston, Flagstaff and Santa Clara all dropped Flock following a now-viral Super Bowl ad"
+  },
+  {
+   "claim": "7월에는 LA 경찰이 데이터 소유권 문제로 계약을 다시 협상하겠다고 밝혔습니다",
+   "url": "https://fortune.com/2026/08/24/flock-safety-has-been-a-venture-darling-will-data-privacy-controversies-halt-its-rise/",
+   "original": "More recently, in July, the LAPD said it was renegotiating its Flock agreement over data-ownership concerns."
+  },
+  {
+   "claim": "데이터 보관 기본값을 30일에서 7일로 줄이자고 권고했지만",
+   "url": "https://fortune.com/2026/08/24/flock-safety-has-been-a-venture-darling-will-data-privacy-controversies-halt-its-rise/",
+   "original": "advocating for a seven-day data retention policy for its customers. Previously, Flock’s default was 30 days"
+  },
+  {
+   "claim": "LA 경찰의 계약은 5년 보관을 보장합니다",
+   "url": "https://fortune.com/2026/08/24/flock-safety-has-been-a-venture-darling-will-data-privacy-controversies-halt-its-rise/",
+   "original": "LAPD’s, for example, guarantees five years."
+  },
+  {
+   "claim": "지난 10월에는 직원의 18%, 약 270명을 줄일 계획이라고 보도됐습니다",
+   "url": "https://engadget.com/2334277/flock-cuts-over-a-quarter-of-its-workforce-after-many-cities-ditch-its-despised-cameras/",
+   "original": "It was reported in October that Flock was planning to let go approximately 18 percent of employees, or around 270 people"
+  },
+  {
+   "claim": "12월 2일 확인된 감원 폭은 28%로 예상보다 깊습니다",
+   "url": "https://engadget.com/2334277/flock-cuts-over-a-quarter-of-its-workforce-after-many-cities-ditch-its-despised-cameras/",
+   "original": "so the cuts are deeper than expected"
+  },
+  {
+   "claim": "와이어드 보도 기준으로 350개가 넘는 자리입니다",
+   "url": "https://engadget.com/2334277/flock-cuts-over-a-quarter-of-its-workforce-after-many-cities-ditch-its-despised-cameras/",
+   "original": "According to Wired , the scale of the layoffs equates to Flock cutting more than 350 positions."
+  },
+  {
+   "claim": "391개 자리가 적혀 있다고 전했습니다",
+   "url": "https://www.atlantanewsfirst.com/2026/12/02/atlanta-based-flock-announces-layoffs/",
+   "original": "That’s 391 positions, according to the Worker Adjustment and Retraining Notification (WARN) notice Flock filed."
+  },
+  {
+   "claim": "9주치 퇴직금에 근속 1년마다 2주치가 더해집니다",
+   "url": "https://www.atlantanewsfirst.com/2026/12/02/atlanta-based-flock-announces-layoffs/",
+   "original": "nine weeks of severance, “plus an additional 2 weeks for every year of service,”"
+  },
+  {
+   "claim": "지난 한 해는 우리가 겪은 가장 힘든 해였습니다",
+   "url": "https://engadget.com/2334277/flock-cuts-over-a-quarter-of-its-workforce-after-many-cities-ditch-its-despised-cameras/",
+   "original": "“The past year has been the most challenging we’ve faced,” Flock’s leaders told employees."
+  },
+  {
+   "claim": "이번 변화는 우리 조직을 계속 성장하면서도 흑자를 지켜 온 비슷한 규모의 회사들과 같은 수준으로 맞춰 줍니다",
+   "url": "https://www.atlantanewsfirst.com/2026/12/02/atlanta-based-flock-announces-layoffs/",
+   "original": "“These changes bring our organization in line with similarly sized peers that have stayed profitable while continuing to grow,”"
+  },
+  {
+   "claim": "5억 달러가 넘는 반복 매출과 28% 감원은 모순처럼 보이지만",
+   "url": "https://www.atlantanewsfirst.com/2026/12/02/atlanta-based-flock-announces-layoffs/",
+   "original": "The company will lay off 28% of its staff."
+  },
+  {
+   "claim": "투자자들이 83억 달러를 매긴 것은 앞으로의 성장에 대한 값인데",
+   "url": "https://fortune.com/2026/08/24/flock-safety-has-been-a-venture-darling-will-data-privacy-controversies-halt-its-rise/",
+   "original": "Flock told Fortune the company has since raised $500 million at an $8.3 billion valuation"
+  },
+  {
+   "claim": "28% 감원",
+   "url": "https://www.atlantanewsfirst.com/2026/12/02/atlanta-based-flock-announces-layoffs/",
+   "original": "The company will lay off 28% of its staff."
+  }
+ ]
+}
