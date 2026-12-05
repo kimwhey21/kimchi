@@ -1,14 +1,14 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "window": "3개월",
- "total_clicks": 26,
- "total_impressions": 4030,
+ "total_clicks": 25,
+ "total_impressions": 3920,
  "queries": [
   {
    "query": "kospi vs kosdaq",
    "clicks": 1,
-   "impressions": 38,
-   "ctr": 2.6,
+   "impressions": 37,
+   "ctr": 2.7,
    "position": 5.5
   },
   {
@@ -19,18 +19,18 @@
    "position": 7.2
   },
   {
-   "query": "englishdart",
-   "clicks": 0,
-   "impressions": 18,
-   "ctr": 0.0,
-   "position": 6.2
-  },
-  {
    "query": "kospi trading hours",
    "clicks": 0,
    "impressions": 18,
    "ctr": 0.0,
    "position": 65.6
+  },
+  {
+   "query": "englishdart",
+   "clicks": 0,
+   "impressions": 16,
+   "ctr": 0.0,
+   "position": 6.2
   },
   {
    "query": "krx 애프터마켓 거래대금 1조 붕괴 원인과 대체거래소 비교",
@@ -73,13 +73,6 @@
    "impressions": 4,
    "ctr": 0.0,
    "position": 5.0
-  },
-  {
-   "query": "what is kosdaq",
-   "clicks": 0,
-   "impressions": 4,
-   "ctr": 0.0,
-   "position": 10.2
   },
   {
    "query": "dart korean",
@@ -129,6 +122,13 @@
    "impressions": 3,
    "ctr": 0.0,
    "position": 9.7
+  },
+  {
+   "query": "what is kosdaq",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0.0,
+   "position": 10.3
   },
   {
    "query": "kospi futures trading hours",
