@@ -1,15 +1,15 @@
 {
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "window": "3개월",
- "total_clicks": 25,
- "total_impressions": 3920,
+ "total_clicks": 24,
+ "total_impressions": 3790,
  "queries": [
   {
    "query": "kospi vs kosdaq",
    "clicks": 1,
-   "impressions": 37,
-   "ctr": 2.7,
-   "position": 5.5
+   "impressions": 34,
+   "ctr": 2.9,
+   "position": 5.8
   },
   {
    "query": "kosdaq vs kospi",
@@ -21,9 +21,9 @@
   {
    "query": "kospi trading hours",
    "clicks": 0,
-   "impressions": 18,
+   "impressions": 17,
    "ctr": 0.0,
-   "position": 65.6
+   "position": 65.8
   },
   {
    "query": "englishdart",
@@ -68,13 +68,6 @@
    "position": 42.8
   },
   {
-   "query": "can foreigners buy korean stocks",
-   "clicks": 0,
-   "impressions": 4,
-   "ctr": 0.0,
-   "position": 5.0
-  },
-  {
    "query": "dart korean",
    "clicks": 0,
    "impressions": 4,
@@ -94,6 +87,13 @@
    "impressions": 3,
    "ctr": 0.0,
    "position": 2.7
+  },
+  {
+   "query": "can foreigners buy korean stocks",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0.0,
+   "position": 4.3
   },
   {
    "query": "kospi200 kosdaq150 2026 year end target forecast",
@@ -143,20 +143,6 @@
    "impressions": 3,
    "ctr": 0.0,
    "position": 59.3
-  },
-  {
-   "query": "what is kospi",
-   "clicks": 0,
-   "impressions": 3,
-   "ctr": 0.0,
-   "position": 81.3
-  },
-  {
-   "query": "kosdaq kospi difference",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0.0,
-   "position": 5.5
   },
   {
    "query": "dart filing",
@@ -234,6 +220,13 @@
    "impressions": 2,
    "ctr": 0.0,
    "position": 61.5
+  },
+  {
+   "query": "what is kospi",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0.0,
+   "position": 79.5
   },
   {
    "query": "how to enter korea market",
@@ -363,6 +356,13 @@
   },
   {
    "query": "ist die liste vollständig?",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0.0,
+   "position": 5.0
+  },
+  {
+   "query": "kosdaq kospi difference",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0.0,
