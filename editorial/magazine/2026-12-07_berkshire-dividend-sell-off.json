@@ -1,0 +1,157 @@
+{
+ "kind": "feature",
+ "series": "매거진",
+ "group": "돈의 상식",
+ "date": "2026-12-07",
+ "slug": "berkshire-dividend-sell-off",
+ "radar_origin": "24/7 Wall St.: In 1967, Warren Buffett Paid Berkshire Shareholders 10 Cents a Share. It Was the Only Dividend",
+ "featured_photo": {
+  "url": "https://images.unsplash.com/photo-1742415888265-d5044039d8e6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDQzMzk2fDB8MXxzZWFyY2h8MXx8b2xkJTIwc3RvY2slMjBjZXJ0aWZpY2F0ZXxlbnwwfDB8fHwxNzk2NTc3MDkyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "unsplash_id": "RuTa3MKO5IU",
+  "credit": "Unsplash / Community Archives of Belleville and Hastings County"
+ },
+ "sources": [
+  {
+   "name": "버크셔 주주서한",
+   "title": "Chairman's Letter to Berkshire shareholders (2012 annual report)",
+   "url": "https://www.berkshirehathaway.com/letters/2012ltr.pdf"
+  },
+  {
+   "name": "모틀리 풀",
+   "title": "Berkshire Hathaway Has Paid Exactly 1 Dividend Since 1965. Here's Where the Cash Goes Instead. (2026-09-12)",
+   "url": "https://www.fool.com/investing/2026/09/12/berkshire-hathaway-has-paid-exactly-1-dividend/"
+  },
+  {
+   "name": "모틀리 풀",
+   "title": "Buffett: You Want a Dividend? Go Make Your Own (2013-03-04)",
+   "url": "https://www.fool.com/investing/general/2013/03/04/buffett-you-want-a-dividend-go-make-your-own.aspx"
+  }
+ ],
+ "tags": [
+  "버크셔배당",
+  "워런버핏",
+  "배당과자사주"
+ ],
+ "ko": {
+  "title": "배당은 한 번뿐이었던 버핏, 주주에게 주식을 팔라는 이유",
+  "title_candidates": [
+   "배당은 한 번뿐이었던 버핏, 주주에게 주식을 팔라는 이유",
+   "버핏은 배당 대신 왜 주식을 팔라고 했을까",
+   "버핏의 배당 반대론, 주식을 파는 쪽이 4% 남는 이유"
+  ],
+  "search_phrase": "",
+  "narrative": [
+   {
+    "heading": "",
+    "body": "버크셔 해서웨이는 배당을 딱 한 번 줬습니다. 1967년, 한 주에 10센트였습니다.\n그런데 배당을 달라는 주주들에게 버핏이 내놓은 답은 배당이 아니라 주식을 파는 쪽이었습니다.\n현금이 필요한 주주에게는 배당이 나을까요, 주식을 조금씩 파는 쪽이 나을까요?"
+   },
+   {
+    "heading": "친구들까지 배당을 달라고 했습니다",
+    "body": "버핏은 버크셔 주주서한에서 이 문제를 직접 꺼냈습니다. 가까운 친구를 포함한 몇몇 주주가 배당을 원한다는 이야기였습니다.\n투자한 주식에서 나오는 배당은 반기면서 정작 자기네는 한 푼도 내놓지 않으니 의아하다는 것이었습니다.\n버핏은 변명 대신 계산을 내밀었습니다."
+   },
+   {
+    "heading": "같은 현금, 다른 결과: 버핏의 계산",
+    "body": "가치가 200만 달러인 회사를 가정합니다. 이익을 다시 투자하면 해마다 12%를 벌고, 시장에서는 장부가의 125%에 지분이 팔립니다.\n한 가지 길은 이익의 3분의 1을 배당으로 받는 것이고, 다른 길은 이익을 전부 남긴 채 해마다 지분 3.2%를 파는 것입니다.\n첫해에 손에 쥐는 현금은 4만 달러로 똑같습니다.\n10년 뒤 남은 지분의 시장 가치는 주식을 판 쪽이 배당을 받은 쪽보다 약 4% 큽니다. 해마다 받는 현금도 4% 더 많습니다.\n“짠! 해마다 쓸 현금도 더 많고, 자본 가치도 더 커지는 겁니다.”"
+   },
+   {
+    "heading": "차이는 세금과 선택권에서 났습니다",
+    "body": "버핏이 든 이유 가운데 하나는 세금입니다. 모틀리 풀이 옮긴 버핏의 설명은 이렇습니다.\n“배당 방식에서는 주주가 해마다 받는 현금 전부에 세금이 붙고, 주식을 파는 방식에서는 현금 가운데 이익 부분에만 세금이 붙습니다.”\n다른 하나는 선택권입니다. 배당은 모든 주주에게 같은 방식의 현금 회수를 강요하지만, 주식을 파는 방식에서는 현금이 필요한 주주는 많이 팔고 필요 없는 주주는 팔지 않으면 됩니다."
+   },
+   {
+    "heading": "이 셈이 맞으려면 두 가지가 필요합니다",
+    "body": "이 계산은 회사가 해마다 12%를 벌고 주식이 장부가의 125%에 팔린다는 가정 위에 서 있습니다.\n여기서부터는 우리의 해석입니다. 주가가 장부가 아래로 하락한 해에는 주식을 파는 쪽이 오히려 손해를 감수해야 합니다.\n버크셔가 자사주를 사는 기준도 가격입니다. 경영진이 보수적으로 계산한 내재가치보다 주가가 낮을 때만 산다는 원칙입니다."
+   },
+   {
+    "heading": "지금의 버크셔는 어디에 돈을 쓸까요",
+    "body": "투자 매체 모틀리 풀을 보면 그레그 에이블 체제의 버크셔는 배당 대신 자사주 매입을 되살렸습니다. 올해 1분기에는 2억 3,500만 달러어치를 샀고 2분기에는 45억 달러로 늘렸습니다.\n에이블은 첫 주주서한에서 배당 원칙을 이렇게 밝혔습니다.\n“유보한 이익 1달러가 주주에게 1달러가 넘는 시장 가치를 만들어 낼 것으로 보이는 한, 버크셔는 배당을 하지 않을 것입니다.”\n버크셔 총자산 1조 2,600억 달러 가운데 3,500억 달러 넘게가 현금성 자산이라는 점도 함께 짚였습니다.\n배당이 나오는 종목을 고를 때, 그 배당이 내 현금 사정에 맞춘 것인지 회사가 정한 일정에 내가 맞추는 것인지 따져 본 적 있나요?"
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "claim": "한 주에 10센트",
+   "url": "https://www.fool.com/investing/2026/09/12/berkshire-hathaway-has-paid-exactly-1-dividend/",
+   "original": "Berkshire Hathaway has paid a dividend just once: a $0.10-per-share cash distribution in 1967"
+  },
+  {
+   "claim": "200만 달러",
+   "url": "https://www.fool.com/investing/general/2013/03/04/buffett-you-want-a-dividend-go-make-your-own.aspx",
+   "original": "Imagine a business worth $2 million and earning $240,000 a year."
+  },
+  {
+   "claim": "해마다 12%를 벌고",
+   "url": "https://www.fool.com/investing/general/2013/03/04/buffett-you-want-a-dividend-go-make-your-own.aspx",
+   "original": "Profits can be reinvested back into the business and earn 12% per year"
+  },
+  {
+   "claim": "장부가의 125%에",
+   "url": "https://www.fool.com/investing/general/2013/03/04/buffett-you-want-a-dividend-go-make-your-own.aspx",
+   "original": "Shares are worth 125% of book value on the open market."
+  },
+  {
+   "claim": "3분의 1",
+   "url": "https://www.fool.com/investing/general/2013/03/04/buffett-you-want-a-dividend-go-make-your-own.aspx",
+   "original": "opt to take one-third of the company's profits out as a dividend every year."
+  },
+  {
+   "claim": "지분 3.2%",
+   "url": "https://www.fool.com/investing/general/2013/03/04/buffett-you-want-a-dividend-go-make-your-own.aspx",
+   "original": "we would leave all earnings in the company and each sell 3.2% of our shares annually."
+  },
+  {
+   "claim": "4만 달러",
+   "url": "https://www.fool.com/investing/general/2013/03/04/buffett-you-want-a-dividend-go-make-your-own.aspx",
+   "original": "this approach would produce the same $40,000 of cash initially"
+  },
+  {
+   "claim": "약 4% 큽니다",
+   "url": "https://www.fool.com/investing/general/2013/03/04/buffett-you-want-a-dividend-go-make-your-own.aspx",
+   "original": "the market value of your remaining shares would be $2,804,425, about 4% greater than the value of your shares if we had"
+  },
+  {
+   "claim": "4% 더 많습니다",
+   "url": "https://www.fool.com/investing/general/2013/03/04/buffett-you-want-a-dividend-go-make-your-own.aspx",
+   "original": "your annual cash receipts from the sell-off policy would now be running 4% more than you would have received under the dividend scenario."
+  },
+  {
+   "claim": "해마다 쓸 현금도 더 많고",
+   "url": "https://www.fool.com/investing/general/2013/03/04/buffett-you-want-a-dividend-go-make-your-own.aspx",
+   "original": "you would have both more cash to spend annually and more capital value."
+  },
+  {
+   "claim": "배당 방식에서는 주주가 해마다 받는 현금 전부에 세금이 붙고",
+   "url": "https://www.fool.com/investing/general/2013/03/04/buffett-you-want-a-dividend-go-make-your-own.aspx",
+   "original": "Under the dividend program, all of the cash received by shareholders each year is taxed whereas the sell-off program results in tax on only the gain portion of the cash receipt"
+  },
+  {
+   "claim": "해마다 12%를 벌고",
+   "url": "https://www.fool.com/investing/general/2013/03/04/buffett-you-want-a-dividend-go-make-your-own.aspx",
+   "original": "Profits can be reinvested back into the business and earn 12% per year"
+  },
+  {
+   "claim": "장부가의 125%에",
+   "url": "https://www.fool.com/investing/general/2013/03/04/buffett-you-want-a-dividend-go-make-your-own.aspx",
+   "original": "Shares are worth 125% of book value on the open market."
+  },
+  {
+   "claim": "2억 3,500만 달러",
+   "url": "https://www.fool.com/investing/2026/09/12/berkshire-hathaway-has-paid-exactly-1-dividend/",
+   "original": "Berkshire bought back just $235 million in shares during Q1 2026"
+  },
+  {
+   "claim": "45억 달러",
+   "url": "https://www.fool.com/investing/2026/09/12/berkshire-hathaway-has-paid-exactly-1-dividend/",
+   "original": "buying back $4.5 billion in Q2 and an additional $3.5 billion since then."
+  },
+  {
+   "claim": "유보한 이익 1달러가 주주에게 1달러가 넘는 시장 가치",
+   "url": "https://www.fool.com/investing/2026/09/12/berkshire-hathaway-has-paid-exactly-1-dividend/",
+   "original": "Our approach to cash dividends continues to be that Berkshire will not pay dividends so long as more than a dollar of market value for shareholders is reasonably likely to be created by each dollar of retained earnings."
+  },
+  {
+   "claim": "3,500억 달러",
+   "url": "https://www.fool.com/investing/2026/09/12/berkshire-hathaway-has-paid-exactly-1-dividend/",
+   "original": "over $350 billion out of Berkshire's $1.26 trillion in total assets remain in cash and cash equivalents."
+  }
+ ]
+}

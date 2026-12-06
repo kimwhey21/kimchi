@@ -1,0 +1,147 @@
+{
+ "kind": "feature",
+ "series": "매거진",
+ "group": "시장 읽기",
+ "date": "2026-12-07",
+ "slug": "yen-19-year-low-exchange-demand",
+ "radar_origin": "아시아경제 증권: 19년來 최저치 찍은 원·엔 환율…더 떨어진다는데[주末머니]",
+ "featured_photo": {
+  "url": "https://images.unsplash.com/photo-1631067958403-dcfb819057da?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDQzMzk2fDB8MXxzZWFyY2h8M3x8eWVuJTIwYmFua25vdGVzfGVufDB8MHx8fDE3OTY1NzcwNzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "unsplash_id": "GHXNJWmNAeI",
+  "credit": "Unsplash / Cullen Cedric"
+ },
+ "sources": [
+  {
+   "name": "아시아경제",
+   "title": "19년來 최저치 찍은 원·엔 환율…더 떨어진다는데[주末머니] (2026-12-06)",
+   "url": "https://view.asiae.co.kr/article/2026120415143467522"
+  },
+  {
+   "name": "코리아중앙데일리",
+   "title": "Koreans stock up on yen as Japanese currency hovers near 19-year low (2026-12-04)",
+   "url": "https://www.koreajoongangdaily.com/business/koreans-stock-up-on-yen-as-japanese-currency-hovers-near-19year-low/13006583"
+  },
+  {
+   "name": "칼리즈 타임스",
+   "title": "Bank of Japan chief signals strong chance of December rate hike (2026-11-30)",
+   "url": "https://www.khaleejtimes.com/bank-of-japan-chief-signals-strong-chance-of-december-rate-hike"
+  }
+ ],
+ "tags": [
+  "엔화19년최저",
+  "원엔환율",
+  "일본은행금리"
+ ],
+ "ko": {
+  "title": "엔화 19년 최저, 환전 창구에는 왜 사람이 몰렸나",
+  "title_candidates": [
+   "엔화 19년 최저, 820원대 환율을 떠받치는 두 힘",
+   "엔화 19년 최저에도 엔화 예금이 사상 최고인 이유",
+   "엔화 19년 최저, 환전 창구에는 왜 사람이 몰렸나"
+  ],
+  "search_phrase": "엔화 19년 최저",
+  "narrative": [
+   {
+    "heading": "",
+    "body": "엔화 19년 최저라는 말이 이번 주 환전 창구를 채웠습니다.\n엔화 값이 이렇게 낮은데도 엔화를 사 가는 사람은 오히려 늘었습니다.\n싸다는 이유만으로 사 두는 엔화는, 더 싸질 때도 같은 선택일까요?"
+   },
+   {
+    "heading": "820원대는 얼마나 낮은 값일까",
+    "body": "아시아경제에 따르면 원·엔 환율은 지난 4일 100엔당 820원대까지 내려갔습니다.\n2007년 글로벌 금융위기 이후 약 19년 만에 가장 낮은 값입니다.\n올 하반기 들어 원화는 강해지고 엔화는 약해졌고, 예전처럼 두 통화가 함께 움직이던 모습도 사라졌습니다."
+   },
+   {
+    "heading": "엔화가 약해진 만큼 원화도 세졌습니다",
+    "body": "iM증권은 두 나라의 경제 기초체력 차이를 첫째 원인으로 짚었습니다.\n한국 수출은 반도체 슈퍼 사이클을 타고 일본을 크게 앞질렀고, 경상수지 흑자는 국내총생산의 20%에 육박합니다.\n박상현 전문위원은 반도체 호황이 ‘칩 달러 시대’를 열고 있다고 봤습니다. 반도체를 판 돈이 달러로 들어와 원화를 떠받친다는 뜻입니다.\n“달러·엔 환율이 150엔대 후반에서 등락할 가능성이 커 보여, 원·엔 환율이 800원 수준을 위협할 수도 있습니다.”"
+   },
+   {
+    "heading": "엔화의 열쇠는 일본은행이 쥐고 있습니다",
+    "body": "일본은행의 금리 인상 속도가 미국보다 느린 점이 엔화 약세 요인으로 꼽힙니다.\n일본은행은 이달 17일과 18일 회의를 엽니다. 정책금리가 1.25%에서 1.5%로 오를 가능성이 높아졌다고 칼리즈 타임스는 전했습니다.\n우에다 가즈오 총재는 지난달 30일 연설에서 최근 엔화 약세가 미국 연준의 긴축 기조와 맞닿아 있다고 말했습니다.\n“물가가 오를 위험에 대한 경계를 늦출 수 없습니다.”\n이 발언이 사실상 12월 인상 예고로 읽히면서 같은 날 엔화는 달러 대비 올랐습니다."
+   },
+   {
+    "heading": "환전 창구는 이미 움직였습니다",
+    "body": "코리아중앙데일리 집계로 11월 5대 은행의 엔화 현찰 판매액은 294억 4,000만 엔이었고, 1년 전보다 59.8% 늘었습니다.\n엔화 예금 잔액은 1조 2,900억 엔으로 사상 최고를 기록했습니다. 한 환전 고객은 이렇게 말했습니다.\n“일본이 금리를 올릴 것으로 보여 미리 환전해 뒀습니다. 엔화가 더 크게 떨어질 것 같지는 않아서요.”"
+   },
+   {
+    "heading": "싸다는 것과 오른다는 것은 다릅니다",
+    "body": "일본 금리 인상 기대는 엔화를 지탱하는 쪽의 힘이고, 반도체 수출 호조는 원화를 떠받쳐 엔화를 더 싸 보이게 하는 쪽의 힘입니다.\n두 힘이 맞서는 동안 환율이 어디로 가는지는 이 글도 알지 못합니다.\n엔화를 살 이유가 ‘싸다’ 하나뿐이라면, 800원선이 깨진 뒤에도 같은 선택을 할 수 있을까요?"
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "claim": "엔화 19년 최저",
+   "url": "https://www.koreajoongangdaily.com/business/koreans-stock-up-on-yen-as-japanese-currency-hovers-near-19year-low/13006583",
+   "original": "Korean travelers and investors are stocking up on Japanese yen as the currency hovers near a 19-year low against the won."
+  },
+  {
+   "claim": "같은 날 엔화는 달러 대비 올랐습니다",
+   "url": "https://www.khaleejtimes.com/bank-of-japan-chief-signals-strong-chance-of-december-rate-hike",
+   "original": "the yen rose against the dollar after Ueda's comments"
+  },
+  {
+   "claim": "800원선",
+   "url": "https://view.asiae.co.kr/article/2026120415143467522",
+   "original": "원·엔 환율이 800원 수준을 위협할 수도 있다"
+  },
+  {
+   "claim": "100엔당 820원대",
+   "url": "https://view.asiae.co.kr/article/2026120415143467522",
+   "original": "원·엔 환율은 지난 4일 100엔당 820원대까지 내려갔다"
+  },
+  {
+   "claim": "2007년 글로벌 금융위기 이후 약 19년 만에",
+   "url": "https://view.asiae.co.kr/article/2026120415143467522",
+   "original": "이는 2007년 글로벌 금융위기 이후 약 19년 만에 최저치다"
+  },
+  {
+   "claim": "20%에 육박",
+   "url": "https://view.asiae.co.kr/article/2026120415143467522",
+   "original": "한국은 국내총생산(GDP) 대비 20%에 육박하는 경상수지 흑자 규모에 더불어"
+  },
+  {
+   "claim": "원·엔 환율이 800원 수준을 위협할 수도 있습니다",
+   "url": "https://view.asiae.co.kr/article/2026120415143467522",
+   "original": "달러·엔 환율은 150엔대 후반대 수준에서 등락할 가능성이 커 보여 따라서 원·엔 환율이 800원 수준을 위협할 수도 있다"
+  },
+  {
+   "claim": "1.25%에서 1.5%로",
+   "url": "https://www.khaleejtimes.com/bank-of-japan-chief-signals-strong-chance-of-december-rate-hike",
+   "original": "heighten the chances the central bank will hike its policy rate to 1.5% from 1.25% at the next meeting on December 17 and 18."
+  },
+  {
+   "claim": "17일과 18일",
+   "url": "https://www.khaleejtimes.com/bank-of-japan-chief-signals-strong-chance-of-december-rate-hike",
+   "original": "heighten the chances the central bank will hike its policy rate to 1.5% from 1.25% at the next meeting on December 17 and 18."
+  },
+  {
+   "claim": "지난달 30일",
+   "url": "https://www.khaleejtimes.com/bank-of-japan-chief-signals-strong-chance-of-december-rate-hike",
+   "original": "PUBLISHED: Mon 30 Nov 2026, 10:10 AM"
+  },
+  {
+   "claim": "물가가 오를 위험에 대한 경계를 늦출 수 없습니다",
+   "url": "https://www.khaleejtimes.com/bank-of-japan-chief-signals-strong-chance-of-december-rate-hike",
+   "original": "We can't let our guard down against upside price risks"
+  },
+  {
+   "claim": "59.8%",
+   "url": "https://www.koreajoongangdaily.com/business/koreans-stock-up-on-yen-as-japanese-currency-hovers-near-19year-low/13006583",
+   "original": "reached 29.44 billion yen ($183.1 million) in November, up 59.8 percent from 18.42 billion yen a year earlier"
+  },
+  {
+   "claim": "294억 4,000만 엔",
+   "url": "https://www.koreajoongangdaily.com/business/koreans-stock-up-on-yen-as-japanese-currency-hovers-near-19year-low/13006583",
+   "original": "reached 29.44 billion yen ($183.1 million) in November, up 59.8 percent from 18.42 billion yen a year earlier"
+  },
+  {
+   "claim": "1조 2,900억 엔",
+   "url": "https://www.koreajoongangdaily.com/business/koreans-stock-up-on-yen-as-japanese-currency-hovers-near-19year-low/13006583",
+   "original": "The combined balance of yen deposits at the five lenders reached a record 1.29 trillion yen at the end of November."
+  },
+  {
+   "claim": "일본이 금리를 올릴 것으로 보여 미리 환전해 뒀습니다",
+   "url": "https://www.koreajoongangdaily.com/business/koreans-stock-up-on-yen-as-japanese-currency-hovers-near-19year-low/13006583",
+   "original": "I exchanged some money in advance because Japan is expected to raise its interest rates, and the yen seems unlikely to fall much further"
+  }
+ ]
+}

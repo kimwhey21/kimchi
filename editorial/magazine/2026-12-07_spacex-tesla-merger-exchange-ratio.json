@@ -1,0 +1,153 @@
+{
+ "kind": "feature",
+ "series": "매거진",
+ "group": "기업과 기술",
+ "date": "2026-12-07",
+ "slug": "spacex-tesla-merger-exchange-ratio",
+ "radar_origin": "아시아경제 증권: 스페이스X·테슬라 합병설에 동반 강세…추가 상승 여지는 [주末머니]",
+ "featured_photo": {
+  "url": "https://images.unsplash.com/photo-1541185933-ef5d8ed016c2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDQzMzk2fDB8MXxzZWFyY2h8MXx8c3BhY2V4fGVufDB8MHx8fDE3OTY1NzcwODh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "unsplash_id": "Ptd-iTdrCJM",
+  "credit": "Unsplash / SpaceX"
+ },
+ "sources": [
+  {
+   "name": "24/7 월스트리트",
+   "title": "Tesla and SpaceX Are Reportedly Haggling Over the Merger Price (2026-11-30)",
+   "url": "https://247wallst.com/investing/2026/11/30/tesla-and-spacex-are-reportedly-haggling-over-the-merger-price/"
+  },
+  {
+   "name": "더 스탠더드",
+   "title": "Tesla and SpaceX race to finalize megamerger terms before Christmas",
+   "url": "https://www.thestandard.com.hk/finance/article/350428/Tesla-and-SpaceX-race-to-finalize-megamerger-terms-before-Christmas"
+  },
+  {
+   "name": "일렉트렉",
+   "title": "SpaceX could announce $1.5 trillion Tesla merger in December: report (2026-11-12)",
+   "url": "https://electrek.co/2026/11/12/spacex-tesla-merger-announcement-december-report/"
+  },
+  {
+   "name": "SBS",
+   "title": "테슬라·스페이스X 합병시 주식 안 팔아도 세금 낸다고?…서학개미 '뜨악'",
+   "url": "https://biz.sbs.co.kr/amp/article/20000344270"
+  }
+ ],
+ "tags": [
+  "스페이스X테슬라합병",
+  "교환비율",
+  "서학개미양도세"
+ ],
+ "ko": {
+  "title": "스페이스X 테슬라 합병, 프리미엄은 누가 낼까",
+  "title_candidates": [
+   "스페이스X 테슬라 합병, 프리미엄은 누가 낼까",
+   "스페이스X 테슬라 합병, 두 회사 주가는 왜 엇갈릴까",
+   "스페이스X 테슬라 합병, 주식을 안 팔아도 세금이 나오는 이유"
+  ],
+  "search_phrase": "스페이스X 테슬라 합병",
+  "narrative": [
+   {
+    "heading": "",
+    "body": "스페이스X 테슬라 합병 협상이 알려진 뒤 두 회사 주가는 반대로 움직였습니다.\n테슬라는 14~15% 올랐고, 스페이스X는 10월 20일 실적 발표 뒤 6%쯤 하락했습니다.\n한 회사로 합치는 일인데 왜 한쪽만 웃는 걸까요?"
+   },
+   {
+    "heading": "아직 서명된 것은 없습니다",
+    "body": "홍콩 매체 더 스탠더드에 따르면 테슬라 이사회 의장 로빈 덴홀름은 지난 목요일 주주총회에서 합병이 정식 안건이 아니라고 밝혔습니다.\n“진전은 있지만 아직 합의에 이르지 못했고, 합의를 보장할 수도 없습니다.”\n머스크는 10월 스페이스X 실적 발표에서 양쪽이 특별위원회를 꾸렸다고 확인했습니다.\n24/7 월스트리트가 전한 월스트리트저널 보도는 주식끼리 바꾸는 방식의 합병이 올해 말이나 내년 초에 합의될 수 있다는 내용입니다."
+   },
+   {
+    "heading": "교환 비율이 곧 가격입니다",
+    "body": "주식끼리 바꾸는 합병에서는 현금이 오가지 않습니다. 테슬라 한 주를 스페이스X 몇 주로 바꿔 줄지 정하는 교환 비율이 곧 가격입니다.\n협상 자문단은 테슬라 주주가 20% 이상 프리미엄을 요구할 수 있다고 본다고 합니다.\n금요일 종가에 20%를 얹으면 한 주에 480달러쯤입니다. 24/7 월스트리트는 이 숫자가 가정일 뿐 제안된 적은 없다고 못박았습니다.\n프리미엄이 클수록 스페이스X가 새로 내줄 주식이 늘어 기존 스페이스X 주주의 몫이 줄어듭니다. 두 주가가 엇갈린 까닭을 읽는 열쇠가 여기 있습니다.\n실제로 24/7 월스트리트는 스페이스X 주가가 최근 3개월 동안 하락했다는 점을, 시장이 프리미엄을 스페이스X 주주가 낼 것으로 본다는 신호로 읽었습니다."
+   },
+   {
+    "heading": "가격이 머스크의 보상에도 걸려 있습니다",
+    "body": "전기차 전문 매체 일렉트렉은 테슬라 위임장 설명서를 근거로, 머스크의 2025년 보상안에서 합병이 일어나면 합병 가격이 시가총액 목표를 재는 기준이 된다고 짚었습니다.\n테슬라를 2조 달러로 평가하는 합병이면 첫 시가총액 구간이 그 자리에서 채워진다는 계산입니다.\n한 사람이 스페이스X를 쥐고 있고 테슬라의 보상안까지 가격에 걸려 있어서, 특별위원회가 얼마나 독립적으로 가격을 정하는지가 관전 거리가 됩니다."
+   },
+   {
+    "heading": "한국 투자자는 세금도 따져야 합니다",
+    "body": "SBS 보도에 따르면 합병이 주식교환으로 이뤄질 때 테슬라를 한 주도 팔지 않아도 세법상 양도로 봐 세금이 생길 수 있다는 우려가 나옵니다.\n해외주식 양도차익은 연 기본공제 250만 원을 넘는 부분에 22%가 붙습니다.\n국내 기업 간 합병에는 세금을 미뤄 주는 과세이연이 있지만, 외국 기업끼리의 합병과 주식교환에는 적용되지 않는다는 것이 청원인의 지적입니다.\n이를 고쳐 달라는 국민동의청원은 5만 명이 동의하면 국회 상임위원회로 넘어갑니다. 보도 시점에는 약 2만 7천 명이 동의한 상태였습니다.\n프리미엄을 받는 쪽이든 내는 쪽이든, 교환 비율이 나오는 날 내 계좌에서 먼저 달라지는 것은 무엇일까요?"
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "claim": "10월",
+   "url": "https://www.thestandard.com.hk/finance/article/350428/Tesla-and-SpaceX-race-to-finalize-megamerger-terms-before-Christmas",
+   "original": "In October, Musk confirmed during SpaceX's earnings call that both firms had formed special committees to formally negotiate a potential all-stock deal"
+  },
+  {
+   "claim": "가정일 뿐",
+   "url": "https://247wallst.com/investing/2026/11/30/tesla-and-spacex-are-reportedly-haggling-over-the-merger-price/",
+   "original": "The figure is purely hypothetical, and no offer has been made."
+  },
+  {
+   "claim": "14~15%",
+   "url": "https://www.thestandard.com.hk/finance/article/350428/Tesla-and-SpaceX-race-to-finalize-megamerger-terms-before-Christmas",
+   "original": "Since Musk publicly confirmed the talks, Tesla's stock has climbed roughly 14 to 15 percent"
+  },
+  {
+   "claim": "6%쯤",
+   "url": "https://www.thestandard.com.hk/finance/article/350428/Tesla-and-SpaceX-race-to-finalize-megamerger-terms-before-Christmas",
+   "original": "SpaceX shares have slipped about 6 percent since reporting third-quarter earnings on October 20."
+  },
+  {
+   "claim": "10월 20일",
+   "url": "https://www.thestandard.com.hk/finance/article/350428/Tesla-and-SpaceX-race-to-finalize-megamerger-terms-before-Christmas",
+   "original": "SpaceX shares have slipped about 6 percent since reporting third-quarter earnings on October 20."
+  },
+  {
+   "claim": "진전은 있지만 아직 합의에 이르지 못했고",
+   "url": "https://www.thestandard.com.hk/finance/article/350428/Tesla-and-SpaceX-race-to-finalize-megamerger-terms-before-Christmas",
+   "original": "While we are making progress, we have not yet reached agreement and we cannot guarantee that we will"
+  },
+  {
+   "claim": "올해 말이나 내년 초",
+   "url": "https://247wallst.com/investing/2026/11/30/tesla-and-spacex-are-reportedly-haggling-over-the-merger-price/",
+   "original": "moving closer to an all-stock merger that could be reached by year-end or early 2027."
+  },
+  {
+   "claim": "20% 이상 프리미엄",
+   "url": "https://247wallst.com/investing/2026/11/30/tesla-and-spacex-are-reportedly-haggling-over-the-merger-price/",
+   "original": "Deal advisors cited in the Wall Street Journal report say Tesla shareholders may seek a premium of 20% or more."
+  },
+  {
+   "claim": "한 주에 480달러쯤",
+   "url": "https://247wallst.com/investing/2026/11/30/tesla-and-spacex-are-reportedly-haggling-over-the-merger-price/",
+   "original": "A 20% premium on Friday’s close would put Tesla at about $480 a share. The figure is purely hypothetical, and no offer has been made."
+  },
+  {
+   "claim": "20%를 얹으면",
+   "url": "https://247wallst.com/investing/2026/11/30/tesla-and-spacex-are-reportedly-haggling-over-the-merger-price/",
+   "original": "A 20% premium on Friday’s close would put Tesla at about $480 a share."
+  },
+  {
+   "claim": "최근 3개월 동안 하락했다",
+   "url": "https://247wallst.com/investing/2026/11/30/tesla-and-spacex-are-reportedly-haggling-over-the-merger-price/",
+   "original": "SpaceX shares have fallen over the past three months."
+  },
+  {
+   "claim": "2025년 보상안",
+   "url": "https://electrek.co/2026/11/12/spacex-tesla-merger-announcement-december-report/",
+   "original": "Under the change-in-control terms in his 2025 CEO award, the operational milestones drop out and the market cap test runs at the deal price"
+  },
+  {
+   "claim": "2조 달러",
+   "url": "https://electrek.co/2026/11/12/spacex-tesla-merger-announcement-december-report/",
+   "original": "a deal valuing Tesla at $2 trillion (about a 33% premium to where it trades now) would clear the first market cap tranche on the spot."
+  },
+  {
+   "claim": "250만 원을 넘는 부분에 22%",
+   "url": "https://biz.sbs.co.kr/amp/article/20000344270",
+   "original": "해외주식 양도차익에는 연간 기본공제 250만원을 초과하는 금액에 22%의 세율이 적용됩니다."
+  },
+  {
+   "claim": "5만 명이 동의하면",
+   "url": "https://biz.sbs.co.kr/amp/article/20000344270",
+   "original": "5만명 이상이 동의할 시 청원은 국회 소관 상임위원회에 회부돼 심사받습니다."
+  },
+  {
+   "claim": "약 2만 7천 명",
+   "url": "https://biz.sbs.co.kr/amp/article/20000344270",
+   "original": "현재 약 2만7천150명이 동의한 것으로 나타났고"
+  }
+ ]
+}
