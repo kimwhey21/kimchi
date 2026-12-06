@@ -1,12 +1,9 @@
 {
  "base": {
-  "달력: 한국거래소 #년 휴장일(계산값)을 거래소 공고와 대조하고 KRX_HOLIDAYS_CONFIRMED에 더하십시오": 4,
-  "작업 market_brief.yml (us) (#): 실패": 4,
-  "작업 publish_check.yml (#): 건너뜀만": 2,
-  "홈 코스피 None None / 네이버 목록 # #": 1
- },
- "day": "2026-12-05",
- "issues": {
   "달력: 한국거래소 #년 휴장일(계산값)을 거래소 공고와 대조하고 KRX_HOLIDAYS_CONFIRMED에 더하십시오": 5
+ },
+ "day": "2026-12-06",
+ "issues": {
+  "달력: 한국거래소 #년 휴장일(계산값)을 거래소 공고와 대조하고 KRX_HOLIDAYS_CONFIRMED에 더하십시오": 6
  }
 }
