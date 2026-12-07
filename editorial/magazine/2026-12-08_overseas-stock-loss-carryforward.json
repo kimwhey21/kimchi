@@ -1,0 +1,134 @@
+{
+ "kind": "feature",
+ "series": "매거진",
+ "group": "돈의 상식",
+ "date": "2026-12-08",
+ "slug": "overseas-stock-loss-carryforward",
+ "radar_origin": "美·英, 해외주식 '이월공제' 무기한인데…韓은 손실 못넘겨 불이익 - 한국경제",
+ "featured_photo": {
+  "url": "https://images.unsplash.com/photo-1709880945165-d2208c6ad2ec?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDQzMzk2fDB8MXxzZWFyY2h8Mnx8Y2FsY3VsYXRvciUyMHBhcGVyd29yayUyMGRlc2t8ZW58MHwwfHx8MTc5NjY2MzQ5OXww&ixlib=rb-4.1.0&q=80&w=1080",
+  "unsplash_id": "8wLZi9OhsWU",
+  "credit": "Unsplash / Jakub Żerdzicki"
+ },
+ "sources": [
+  {
+   "name": "한국경제",
+   "title": "日은 배당소득도 손익통산하는데…韓은 해외주식 손실이월도 안돼",
+   "url": "https://www.hankyung.com/article/202612074456i"
+  },
+  {
+   "name": "미국 국세청(IRS)",
+   "title": "Topic no. 409, Capital gains and losses",
+   "url": "https://www.irs.gov/taxtopics/tc409"
+  },
+  {
+   "name": "영국 정부(GOV.UK)",
+   "title": "Capital Gains Tax: what you pay it on, rates and allowances: If you make a loss",
+   "url": "https://www.gov.uk/capital-gains-tax/losses"
+  }
+ ],
+ "tags": [
+  "해외주식세금",
+  "손실이월공제",
+  "손익통산",
+  "양도소득세"
+ ],
+ "ko": {
+  "title": "내 해외주식 손실, 내년 세금에서 얼마나 쓸 수 있을까",
+  "search_phrase": "",
+  "title_candidates": [
+   "내 해외주식 손실, 내년 세금에서 얼마나 쓸 수 있을까",
+   "올해 해외주식 손실, 연말 전에 알아둘 것 세 가지",
+   "해외주식 손실 이월공제, 한국에서는 왜 안 될까"
+  ],
+  "narrative": [
+   {
+    "heading": "",
+    "body": "해외주식에서 1000만 원을 잃은 사람이 이듬해 2000만 원을 벌어도, 한국 세법은 그 손실을 모른 척하고 세금을 매깁니다.\n같은 일이 미국이나 영국에서는 다르게 처리됩니다.\n투자 손실은 올해가 끝나면 사라지는 돈일까요, 내년에도 내 것일까요?"
+   },
+   {
+    "heading": "한국은 같은 해 안에서만 셉니다",
+    "body": "한국경제는 자본시장 대전환위원회가 출범하면서 해외주식 손실 이월공제 문제가 다시 거론된다고 전했습니다.\n한국은 올해 번 돈과 잃은 돈을 서로 빼 주는 손익통산은 허용하지만, 남은 손실을 다음 해로 넘겨 세금을 줄이는 이월공제는 열어 두지 않았습니다.\n해외주식 양도차익에는 기본공제 250만 원을 뺀 뒤 22% 세율이 적용됩니다.\n그래서 올해 -1000만 원, 내년 +2000만 원이면 내년 세금은 385만 원입니다."
+   },
+   {
+    "heading": "미국은 손실을 무기한 들고 갑니다",
+    "body": "한국경제에 따르면 미국은 주식 매매 손실과 이익을 서로 뺀 뒤에도 손실이 남으면 근로·이자·연금소득 등에서 연 3000달러까지 공제할 수 있습니다.\n올해 공제하지 못한 손실은 다음 연도 이후로 무기한 넘길 수 있습니다.\n미국 국세청(IRS) 안내도 같은 구조입니다. 순손실이 한도를 넘으면 이후 연도로 넘길 수 있습니다.\n공제 한도는 3000달러이고, 부부가 따로 신고하면 1500달러입니다."
+   },
+   {
+    "heading": "영국·일본·프랑스는 기간이 다릅니다",
+    "body": "영국과 캐나다는 무기한, 프랑스는 10년, 일본은 3년 동안 손실을 넘길 수 있습니다.\n영국 정부(GOV.UK) 안내는 쓰고 남은 손실을 이후 과세 연도로 넘길 수 있다고 적습니다.\n손실 신고도 서두를 필요가 없어서, 해당 과세 연도가 끝난 뒤 4년까지 할 수 있습니다.\n일본은 배당소득에서도 이월된 손실만큼 세금을 줄일 수 있습니다.\n같은 계산에서 일본의 세금은 약 203만 원으로, 한국보다 182만 원가량 적습니다."
+   },
+   {
+    "heading": "한국이 못 여는 이유는 국내 주식에 있습니다",
+    "body": "이 제도가 쉽지 않을 것이라는 한 공인회계사의 말을 한국경제가 전했습니다.\n“만약 해외 손실 이월공제를 시행하려면 현재 비과세인 국내 주식에도 양도세제와 손익통산을 도입하는 것이 자연스러운 흐름”\n“과거 금융투자소득세 사례처럼 국내 주식 양도세는 조세 저항이 강해 도입이 어렵다”\n한편 가상자산은 2029년 과세 시행에 맞춰 손실 이월공제가 허용돼, 해외주식 투자자만 불이익을 받는다는 목소리가 나옵니다.\n올해 내 해외주식 손익을 다 합치면 얼마인지, 나는 알고 있을까요?"
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "claim": "1000만 원을 잃은 사람이 이듬해 2000만 원",
+   "url": "https://www.hankyung.com/article/202612074456i",
+   "original": "예를 들어 올해 해외주식 투자에서 1000만원의 매매 손실을 본 뒤 내년에 2000만원의 매매 이익을 거뒀다면 한국 투자자가 내야 하는 세금은 총 385만원이다."
+  },
+  {
+   "claim": "기본공제 250만 원을 뺀 뒤 22% 세율",
+   "url": "https://www.hankyung.com/article/202612074456i",
+   "original": "385만원(이익 2000만원 – 기본공제 250만원에 양도세율 22% 적용)의 세금이 책정된다."
+  },
+  {
+   "claim": "올해 -1000만 원, 내년 +2000만 원이면 내년 세금은 385만 원",
+   "url": "https://www.hankyung.com/article/202612074456i",
+   "original": "예를 들어 올해 해외주식 투자에서 1000만원의 매매 손실을 본 뒤 내년에 2000만원의 매매 이익을 거뒀다면 한국 투자자가 내야 하는 세금은 총 385만원이다."
+  },
+  {
+   "claim": "연 3000달러까지",
+   "url": "https://www.hankyung.com/article/202612074456i",
+   "original": "예를 들어 미국은 해외주식을 팔아 생긴 손실과 이익을 서로 뺀 뒤 근로·이자·연금소득 등에서 연 3000달러까지 공제할 수 있다."
+  },
+  {
+   "claim": "공제 한도는 3000달러이고, 부부가 따로 신고하면 1500달러",
+   "url": "https://www.irs.gov/taxtopics/tc409",
+   "original": "the lesser of $3,000 ($1,500 if married filing separately)"
+  },
+  {
+   "claim": "순손실이 한도를 넘으면 이후 연도로 넘길 수 있습니다",
+   "url": "https://www.irs.gov/taxtopics/tc409",
+   "original": "If your net capital loss is more than this limit, you can carry the loss forward to later years."
+  },
+  {
+   "claim": "영국과 캐나다는 무기한, 프랑스는 10년, 일본은 3년",
+   "url": "https://www.hankyung.com/article/202612074456i",
+   "original": "영국과 캐나다에서도 해외주식 매매 손실분에 대해 무기한으로 이월 공제가 가능하다."
+  },
+  {
+   "claim": "쓰고 남은 손실을 이후 과세 연도로 넘길 수 있다",
+   "url": "https://www.gov.uk/capital-gains-tax/losses",
+   "original": "If they reduce your gain to the tax-free allowance, you can carry forward the remaining losses to a future tax year."
+  },
+  {
+   "claim": "해당 과세 연도가 끝난 뒤 4년까지",
+   "url": "https://www.gov.uk/capital-gains-tax/losses",
+   "original": "you can claim up to 4 years after the end of the tax year that you"
+  },
+  {
+   "claim": "일본의 세금은 약 203만 원으로, 한국보다 182만 원",
+   "url": "https://www.hankyung.com/article/202612074456i",
+   "original": "반면 일본은 약 203만원으로 한국보다 182만원가량 적다."
+  },
+  {
+   "claim": "“만약 해외 손실 이월공제를 시행하려면 현재 비과세인 국내 주식에도 양도세제와 손익통산을 도입하는 것이 자연스러운 흐름”",
+   "url": "https://www.hankyung.com/article/202612074456i",
+   "original": "만약 해외 손실 이월공제를 시행하려면 현재 비과세인 국내 주식에도 양도세제와 손익통산을 도입하는 것이 자연스러운 흐름"
+  },
+  {
+   "claim": "“과거 금융투자소득세 사례처럼 국내 주식 양도세는 조세 저항이 강해 도입이 어렵다”",
+   "url": "https://www.hankyung.com/article/202612074456i",
+   "original": "과거 금융투자소득세 사례처럼 국내 주식 양도세는 조세 저항이 강해 도입이 어렵다"
+  },
+  {
+   "claim": "2029년 과세 시행에 맞춰 손실 이월공제가 허용",
+   "url": "https://www.hankyung.com/article/202612074456i",
+   "original": "2029년 과세 시행에 맞춰 손실 이월공제가 허용된 가상자산과 달리 해외주식 투자자가 불이익을 받고 있다는 목소리도 나온다."
+  }
+ ]
+}

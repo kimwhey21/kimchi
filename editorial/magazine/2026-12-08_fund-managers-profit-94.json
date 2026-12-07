@@ -1,0 +1,178 @@
+{
+ "kind": "feature",
+ "series": "매거진",
+ "group": "시장 읽기",
+ "date": "2026-12-08",
+ "slug": "fund-managers-profit-94",
+ "radar_origin": "증시 얼어붙자 자산운용사 순익 94% 급감",
+ "featured_photo": {
+  "url": "https://images.unsplash.com/photo-1745509267945-b25cbb4d50ef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDQzMzk2fDB8MXxzZWFyY2h8M3x8dHJhZGluZyUyMHNjcmVlbiUyMHJlZCUyMG51bWJlcnN8ZW58MHwwfHx8MTc5NjY2MzQ4N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+  "unsplash_id": "MA1Xobltz5o",
+  "credit": "Unsplash / Arturo Añez"
+ },
+ "sources": [
+  {
+   "name": "이코노믹리뷰",
+   "title": "자산운용사 3분기 순익 94% 급감…10곳 중 6곳 적자",
+   "url": "https://www.econovill.com/news/articleView.html?idxno=759865"
+  },
+  {
+   "name": "데일리안",
+   "title": "급락장·단일 레버리지 후폭풍…순이익 94% 준 운용사, 과반이 적자",
+   "url": "https://www.dailian.co.kr/news/view/1723668/%EA%B8%89%EB%9D%BD%EC%9E%A5%EB%8B%A8%EC%9D%BC-%EB%A0%88%EB%B2%84%EB%A6%AC%EC%A7%80-%ED%9B%84%ED%8F%AD%ED%92%8D%EC%88%9C%EC%9D%B4%EC%9D%B5-94-2026"
+  },
+  {
+   "name": "데일리안",
+   "title": "'사팔사팔' 개미 떠나자 증권사 '울상'…3분기 순이익 60%↓",
+   "url": "https://www.dailian.co.kr/news/view/1723422/%EC%82%AC%ED%8C%94%EC%82%AC%ED%8C%94-%EA%B0%9C%EB%AF%B8-%EB%96%A0%EB%82%98%EC%9E%90-%EC%A6%9D%EA%B6%8C%EC%82%AC-%EC%9A%B8%EC%83%813%EB%B6%84-2026"
+  }
+ ],
+ "tags": [
+  "운용사순익",
+  "자산운용사",
+  "금융감독원",
+  "펀드"
+ ],
+ "ko": {
+  "title": "운용사 순익 94% 증발, 수수료보다 큰 구멍은 어디였을까",
+  "search_phrase": "운용사 순익",
+  "title_candidates": [
+   "운용사 순익 94% 증발, 수수료보다 큰 구멍은 어디였을까",
+   "내 펀드 운용사는 안전할까? 운용사 순익 급감 뒤 확인할 것",
+   "운용사 순익이 석 달 만에 사라진 이유는 고객 수수료가 아니었습니다"
+  ],
+  "narrative": [
+   {
+    "heading": "",
+    "body": "운용사 순익이 3개월 만에 94% 가까이 사라졌습니다.\n펀드를 굴려 주는 회사의 벌이가 줄었으니 고객에게 받는 수수료가 줄어서라고 생각하기 쉽지만, 금융감독원의 설명은 다른 곳을 가리킵니다.\n운용사의 벌이를 깎은 것은 고객이 낸 수수료였을까요, 운용사가 직접 들고 있던 주식과 펀드였을까요?"
+   },
+   {
+    "heading": "순이익이 2조 원대에서 1740억 원으로",
+    "body": "이코노믹리뷰는 금융감독원의 잠정 실적 발표를 이렇게 정리했습니다.\n국내 자산운용사의 3분기 당기순이익은 1740억 원입니다.\n전 분기 2조6889억 원과 비교하면 93.5% 줄어든 규모입니다.\n본업의 이익인 영업이익도 4556억 원으로 81.2% 줄었으니, 몇몇 회사의 사정이 아니라 업계 전체의 일입니다."
+   },
+   {
+    "heading": "수수료보다 큰 구멍은 회사 자기 돈이었습니다",
+    "body": "운용사의 수입은 크게 둘로 나뉩니다.\n하나는 고객 돈을 맡아 굴리고 받는 수수료(운용보수)이고, 다른 하나는 회사가 자기 돈(고유재산)으로 주식과 펀드에 투자해 얻는 손익입니다.\n3분기 수수료 수익은 1조9072억 원으로 7001억 원 줄었습니다.\n같은 기간 증권투자손익은 5358억 원 손실로 돌아섰고, 전 분기보다 1조3656억 원이 줄었습니다.\n수수료가 줄어든 몫의 두 배 가까운 돈이 회사 자기 돈 투자에서 빠져나간 셈입니다.\n금융감독원은 적자 회사가 늘어난 배경을 이렇게 설명했습니다.\n“보유주식 가치하락 등에 따른 고유재산 투자손실, 펀드 순자산 축소에 따른 운용보수 감소로 적자회사 비율이 높은 수준을 기록했다”"
+   },
+   {
+    "heading": "운용사 열 곳 중 여섯 곳이 적자였습니다",
+    "body": "전체 518개 운용사 가운데 흑자를 낸 곳은 197곳에 그쳤습니다.\n적자 회사 비율은 62.0%로, 전 분기 42.9%보다 19.1%포인트 올랐습니다.\n공모 운용사 77곳은 36.4%, 사모 운용사 441곳은 66.4%가 적자였습니다.\n공모는 불특정 다수에게, 사모는 소수의 투자자에게 돈을 모아 굴리는 방식입니다.\n사모 쪽 적자 비율이 공모보다 훨씬 높았습니다."
+   },
+   {
+    "heading": "맡긴 돈이 얼마나 줄었는지도 봐야 합니다",
+    "body": "9월 말 운용사들이 굴리는 자산은 2598조9000억 원입니다.\n6월 말보다 178조6000억 원, 6.4%가 줄었습니다.\n공모펀드 순자산은 67조 원(7.5%), 사모펀드 순자산은 21조 원(2.5%) 줄었습니다.\n금융감독원은 사모펀드에서 주식형 비중이 3.9%로 공모펀드의 42.8%보다 낮아 감소 폭이 제한적이었다고 분석했습니다.\n주식에 많이 담은 펀드일수록 증시 하락을 더 크게 맞는다는 이야기입니다."
+   },
+   {
+    "heading": "증권사도 같은 증시를 맞았습니다",
+    "body": "데일리안 보도에 따르면 앞서 4일 발표된 증권사 61곳의 3분기 순이익은 2조619억 원이었습니다.\n역대 최대 실적을 기록했던 전 분기 5조1914억 원보다 60.3% 줄었습니다.\n운용사 순이익은 93.5%, 증권사 순이익은 60.3% 줄었으니 증시 조정이 금융회사의 실적으로 번지는 데에는 한 분기도 걸리지 않았습니다.\n금융감독원은 금리 상승 가능성과 주가 변동성이 커진 만큼 건전성이 취약한 운용사를 더 들여다보겠다고 밝혔습니다.\n내 펀드를 맡긴 운용사가 자기 돈을 어디에 넣고 있는지, 마지막으로 확인한 것은 언제였을까요?"
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "claim": "94% 가까이",
+   "url": "https://www.econovill.com/news/articleView.html?idxno=759865",
+   "original": "올해 3분기 자산운용사 당기순이익이 전분기보다 94% 가까이 급감했다."
+  },
+  {
+   "claim": "1740억 원",
+   "url": "https://www.econovill.com/news/articleView.html?idxno=759865",
+   "original": "국내 자산운용사의 3분기 당기순이익은 1740억원으로 집계됐다."
+  },
+  {
+   "claim": "2조6889억 원",
+   "url": "https://www.econovill.com/news/articleView.html?idxno=759865",
+   "original": "전분기 2조6889억원과 비교하면 2조5149억원(93.5%) 줄어든 규모다."
+  },
+  {
+   "claim": "4556억 원으로 81.2%",
+   "url": "https://www.econovill.com/news/articleView.html?idxno=759865",
+   "original": "3분기 영업이익은 4556억원으로 전분기 2조4195억원보다 1조9639억원(81.2%) 줄었다."
+  },
+  {
+   "claim": "1조9072억 원으로 7001억 원",
+   "url": "https://www.econovill.com/news/articleView.html?idxno=759865",
+   "original": "3분기 수수료 수익은 1조9072억원으로 전분기보다 7001억원(26.9%) 줄었다."
+  },
+  {
+   "claim": "5358억 원 손실로 돌아섰고",
+   "url": "https://www.econovill.com/news/articleView.html?idxno=759865",
+   "original": "고유재산 운용 등을 통해 거둔 증권투자손익은 마이너스(-) 5358억원을 기록했다."
+  },
+  {
+   "claim": "1조3656억 원이 줄었습니다",
+   "url": "https://www.econovill.com/news/articleView.html?idxno=759865",
+   "original": "전분기와 비교한 감소액은 1조3656억원으로, 감소율은 164.6%에 달했다."
+  },
+  {
+   "claim": "두 배 가까운",
+   "url": "https://www.dailian.co.kr/news/view/1723668/%EA%B8%89%EB%9D%BD%EC%9E%A5%EB%8B%A8%EC%9D%BC-%EB%A0%88%EB%B2%84%EB%A6%AC%EC%A7%80-%ED%9B%84%ED%8F%AD%ED%92%8D%EC%88%9C%EC%9D%B4%EC%9D%B5-94-2026",
+   "original": "금감원은 \"수수료 수익 감소(7001억원)보다는 고유재산 등 관련 증권투자 손익의 감소(1조3656억원)에 주로 기인한 결과\"라고 전했다."
+  },
+  {
+   "claim": "“보유주식 가치하락 등에 따른 고유재산 투자손실, 펀드 순자산 축소에 따른 운용보수 감소로 적자회사 비율이 높은 수준을 기록했다”",
+   "url": "https://www.dailian.co.kr/news/view/1723668/%EA%B8%89%EB%9D%BD%EC%9E%A5%EB%8B%A8%EC%9D%BC-%EB%A0%88%EB%B2%84%EB%A6%AC%EC%A7%80-%ED%9B%84%ED%8F%AD%ED%92%8D%EC%88%9C%EC%9D%B4%EC%9D%B5-94-2026",
+   "original": "보유주식 가치하락 등에 따른 고유재산 투자손실, 펀드 순자산 축소에 따른 운용보수 감소로 적자회사 비율이 높은 수준을 기록했다"
+  },
+  {
+   "claim": "전체 518개 운용사 가운데 흑자를 낸 곳은 197곳",
+   "url": "https://www.econovill.com/news/articleView.html?idxno=759865",
+   "original": "전체 518개 자산운용사 가운데 흑자를 낸 곳은 197개사에 그쳤다."
+  },
+  {
+   "claim": "62.0%로, 전 분기 42.9%보다 19.1%포인트",
+   "url": "https://www.dailian.co.kr/news/view/1723668/%EA%B8%89%EB%9D%BD%EC%9E%A5%EB%8B%A8%EC%9D%BC-%EB%A0%88%EB%B2%84%EB%A6%AC%EC%A7%80-%ED%9B%84%ED%8F%AD%ED%92%8D%EC%88%9C%EC%9D%B4%EC%9D%B5-94-2026",
+   "original": "적자회사 비율(62.0%)은 전분기(42.9%) 대비 19.1%포인트 증가했다."
+  },
+  {
+   "claim": "공모 운용사 77곳은 36.4%, 사모 운용사 441곳은 66.4%",
+   "url": "https://www.dailian.co.kr/news/view/1723668/%EA%B8%89%EB%9D%BD%EC%9E%A5%EB%8B%A8%EC%9D%BC-%EB%A0%88%EB%B2%84%EB%A6%AC%EC%A7%80-%ED%9B%84%ED%8F%AD%ED%92%8D%EC%88%9C%EC%9D%B4%EC%9D%B5-94-2026",
+   "original": "공모운용사(77사) 적자회사 비율(36.4%)은 22.1%포인트 증가했고, 사모운용사(441사) 적자회사 비율(66.4%)은 18.5%포인트 늘었다."
+  },
+  {
+   "claim": "2598조9000억 원",
+   "url": "https://www.econovill.com/news/articleView.html?idxno=759865",
+   "original": "9월 말 기준 전체 운용자산은 2598조9000억원으로 집계됐다."
+  },
+  {
+   "claim": "178조6000억 원, 6.4%",
+   "url": "https://www.econovill.com/news/articleView.html?idxno=759865",
+   "original": "6월 말 2777조5000억원과 비교해 178조6000억원(6.4%) 감소했다."
+  },
+  {
+   "claim": "67조 원(7.5%)",
+   "url": "https://www.econovill.com/news/articleView.html?idxno=759865",
+   "original": "공모펀드 순자산은 830조4000억원으로 석 달 전보다 67조원(7.5%) 감소했다."
+  },
+  {
+   "claim": "21조 원(2.5%)",
+   "url": "https://www.econovill.com/news/articleView.html?idxno=759865",
+   "original": "사모펀드 순자산은 812조5000억원으로 21조원(2.5%) 줄었다."
+  },
+  {
+   "claim": "3.9%로 공모펀드의 42.8%",
+   "url": "https://www.econovill.com/news/articleView.html?idxno=759865",
+   "original": "사모펀드에서 주식형 등이 차지하는 비중은 3.9%로, 공모펀드의 42.8%보다 낮았던 점이 자산 감소 폭을 제한한 것으로 분석됐다."
+  },
+  {
+   "claim": "증권사 61곳의 3분기 순이익은 2조619억 원",
+   "url": "https://www.dailian.co.kr/news/view/1723422/%EC%82%AC%ED%8C%94%EC%82%AC%ED%8C%94-%EA%B0%9C%EB%AF%B8-%EB%96%A0%EB%82%98%EC%9E%90-%EC%A6%9D%EA%B6%8C%EC%82%AC-%EC%9A%B8%EC%83%813%EB%B6%84-2026",
+   "original": "증권사(61개사) 3분기 순이익은 2조619억원으로 집계됐다."
+  },
+  {
+   "claim": "5조1914억 원보다 60.3%",
+   "url": "https://www.dailian.co.kr/news/view/1723422/%EC%82%AC%ED%8C%94%EC%82%AC%ED%8C%94-%EA%B0%9C%EB%AF%B8-%EB%96%A0%EB%82%98%EC%9E%90-%EC%A6%9D%EA%B6%8C%EC%82%AC-%EC%9A%B8%EC%83%813%EB%B6%84-2026",
+   "original": "역대 최대 실적을 기록했던 전분기(5조1914억원)보다 3조1295억원(60.3%) 급감했다."
+  },
+  {
+   "claim": "운용사 순이익은 93.5%",
+   "url": "https://www.econovill.com/news/articleView.html?idxno=759865",
+   "original": "전분기 2조6889억원과 비교하면 2조5149억원(93.5%) 줄어든 규모다."
+  },
+  {
+   "claim": "증권사 순이익은 60.3%",
+   "url": "https://www.dailian.co.kr/news/view/1723422/%EC%82%AC%ED%8C%94%EC%82%AC%ED%8C%94-%EA%B0%9C%EB%AF%B8-%EB%96%A0%EB%82%98%EC%9E%90-%EC%A6%9D%EA%B6%8C%EC%82%AC-%EC%9A%B8%EC%83%813%EB%B6%84-2026",
+   "original": "역대 최대 실적을 기록했던 전분기(5조1914억원)보다 3조1295억원(60.3%) 급감했다."
+  }
+ ]
+}
