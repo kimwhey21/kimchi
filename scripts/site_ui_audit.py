@@ -22,6 +22,10 @@ SITE = "https://fermata.it.kr"
 OUT = Path(__file__).resolve().parent.parent / "output" / "site_ui_audit"
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0 Safari/537.36"
 WIDTHS = (390, 768, 1024, 1440, 1920)
+# 작성자 화면은 주소를 적어 두지 않고 글에 달린 작성자 링크에서 읽는다(2026-12-07) — 작성자 주소가 바뀐 뒤 옛 주소를 11·12월 점검이
+# 404로 잡았다. 글이 실제로 가리키는 곳을 본다. 링크를 못 찾으면 그것을 문제로 적는다.
+AUTHOR = "<작성자>"
+AUTHOR_FROM = "/sk-hynix-vs-micron/"
 # (주소, 메뉴에서 칠해져야 할 버튼 — 없으면 None)
 PAGES = [
     ("/", "Market"), ("/stocks/", "Stocks"), ("/stocks/?m=kospi", "Stocks"), ("/stocks/?m=kosdaq&pg=5", "Stocks"),
@@ -32,7 +36,7 @@ PAGES = [
     ("/category/wall-street-close/", "Daily"), ("/category/guides/", "Guides"),
     # 2026-09-28 템플릿 통일 — 글·작성자·개인정보에도 메뉴가 있고 글은 자기 갈래를 칠한다
     ("/editorial-us-2026-09-24-en/", "Daily"), ("/editorial-kr-2026-09-23-en/", "Daily"), ("/sk-hynix-vs-micron/", "Guides"),
-    ("/converting-dollars-to-won-the-fx-math-behind-buying-korean-stocks/", "Guides"), ("/author/kimwhey21/", None), ("/privacy/", None),
+    ("/converting-dollars-to-won-the-fx-math-behind-buying-korean-stocks/", "Guides"), (AUTHOR, None), ("/privacy/", None),
     ("/about-en/", None), ("/contact-en/", None), ("/no-such-page-xyz/", None), ("/stocks/999999/", None), ("/?s=samsung", None),
 ]
 PROBE = """() => {
@@ -62,8 +66,25 @@ def open_page(browser, path, width, problems, errors):
     return page, (resp.status if resp else None)
 
 
+def author_path(html: str) -> str | None:
+    """글 화면에 달린 첫 작성자 링크의 경로('/author/<이름>/'). 없으면 None."""
+    m = re.search(r'href="(?:https?://fermata\.it\.kr)?(/author/[^/"?#]+/)"', html)
+    return m.group(1) if m else None
+
+
+def resolve_pages(browser, problems) -> list[tuple[str, str | None]]:
+    page = browser.new_page(user_agent=UA)
+    block_trackers(page)
+    page.goto(SITE + AUTHOR_FROM, wait_until="domcontentloaded", timeout=90000)
+    found = author_path(page.content())
+    page.close()
+    if not found:
+        problems.append(f"{AUTHOR_FROM}: 작성자 링크를 찾지 못해 작성자 화면을 열어 보지 못함")
+    return [(found if p == AUTHOR else p, a) for p, a in PAGES if p != AUTHOR or found]
+
+
 def check_static(browser, problems):
-    for path, active in PAGES:
+    for path, active in resolve_pages(browser, problems):
         for w in WIDTHS:
             errors: list[str] = []
             page, status = open_page(browser, path, w, problems, errors)
