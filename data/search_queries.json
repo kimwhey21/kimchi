@@ -1,29 +1,22 @@
 {
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "window": "3개월",
- "total_clicks": 24,
- "total_impressions": 3790,
+ "total_clicks": 23,
+ "total_impressions": 3720,
  "queries": [
   {
    "query": "kospi vs kosdaq",
    "clicks": 1,
-   "impressions": 34,
-   "ctr": 2.9,
+   "impressions": 32,
+   "ctr": 3.1,
    "position": 5.8
   },
   {
    "query": "kosdaq vs kospi",
    "clicks": 0,
-   "impressions": 22,
+   "impressions": 21,
    "ctr": 0.0,
-   "position": 7.2
-  },
-  {
-   "query": "kospi trading hours",
-   "clicks": 0,
-   "impressions": 17,
-   "ctr": 0.0,
-   "position": 65.8
+   "position": 7.3
   },
   {
    "query": "englishdart",
@@ -31,6 +24,13 @@
    "impressions": 16,
    "ctr": 0.0,
    "position": 6.2
+  },
+  {
+   "query": "kospi trading hours",
+   "clicks": 0,
+   "impressions": 16,
+   "ctr": 0.0,
+   "position": 66.1
   },
   {
    "query": "krx 애프터마켓 거래대금 1조 붕괴 원인과 대체거래소 비교",
@@ -68,13 +68,6 @@
    "position": 42.8
   },
   {
-   "query": "dart korean",
-   "clicks": 0,
-   "impressions": 4,
-   "ctr": 0.0,
-   "position": 12.5
-  },
-  {
    "query": "how to buy korean stocks in us",
    "clicks": 0,
    "impressions": 4,
@@ -87,13 +80,6 @@
    "impressions": 3,
    "ctr": 0.0,
    "position": 2.7
-  },
-  {
-   "query": "can foreigners buy korean stocks",
-   "clicks": 0,
-   "impressions": 3,
-   "ctr": 0.0,
-   "position": 4.3
   },
   {
    "query": "kospi200 kosdaq150 2026 year end target forecast",
@@ -115,6 +101,13 @@
    "impressions": 3,
    "ctr": 0.0,
    "position": 9.0
+  },
+  {
+   "query": "dart korean",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0.0,
+   "position": 9.7
   },
   {
    "query": "kospi and kosdaq",
@@ -143,6 +136,13 @@
    "impressions": 3,
    "ctr": 0.0,
    "position": 59.3
+  },
+  {
+   "query": "can foreigners buy korean stocks",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0.0,
+   "position": 3.0
   },
   {
    "query": "dart filing",
@@ -227,13 +227,6 @@
    "impressions": 2,
    "ctr": 0.0,
    "position": 79.5
-  },
-  {
-   "query": "how to enter korea market",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0.0,
-   "position": 91.0
   },
   {
    "query": "9월 fomc 한국시간",
@@ -433,13 +426,6 @@
   },
   {
    "query": "kospi and kosdaq difference",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0.0,
-   "position": 8.0
-  },
-  {
-   "query": "site:it.kr",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0.0,
@@ -710,6 +696,13 @@
    "impressions": 1,
    "ctr": 0.0,
    "position": 87.0
+  },
+  {
+   "query": "how to enter korea market",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0.0,
+   "position": 91.0
   }
  ]
 }
