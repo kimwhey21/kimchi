@@ -14,8 +14,6 @@ import re
 import sys
 from pathlib import Path
 
-from playwright.sync_api import sync_playwright
-
 from src.quiet_browser import block_trackers, is_tracker_console
 
 SITE = "https://fermata.it.kr"
@@ -233,6 +231,9 @@ def check_clicks(browser, problems):
 def main() -> int:
     OUT.mkdir(parents=True, exist_ok=True)
     problems: list[str] = []
+    # 브라우저는 실제 점검할 때만 연다 — 맨 위에서 불러오면 playwright가 없는 GitHub 테스트 러너에서
+    # 주소 읽기 시험(tests/test_site_ui_audit.py)까지 불러오기 단계에서 죽는다(2026-12-08).
+    from playwright.sync_api import sync_playwright
     with sync_playwright() as pw:
         browser = pw.chromium.launch()
         check_static(browser, problems)
