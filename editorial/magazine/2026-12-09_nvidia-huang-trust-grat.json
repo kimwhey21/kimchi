@@ -1,0 +1,132 @@
+{
+ "kind": "feature",
+ "series": "매거진",
+ "group": "기업과 기술",
+ "date": "2026-12-09",
+ "slug": "nvidia-huang-trust-grat",
+ "radar_origin": "젠슨 황, 34조원 주식 신탁으로 '몰래' 상속세 회피",
+ "featured_photo": {
+  "url": "https://images.unsplash.com/photo-1603796846097-bee99e4a601f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDQzMzk2fDB8MXxzZWFyY2h8MXx8bGVnYWwlMjBkb2N1bWVudHMlMjBzaWduaW5nJTIwcGVufGVufDB8MHx8fDE3OTY3NDk5NTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "unsplash_id": "doplSDELX7E",
+  "credit": "Unsplash / Romain Dancre"
+ },
+ "sources": [
+  {
+   "name": "이코노미스트",
+   "title": "베일 가렸던 젠슨 황 부부 34조 증여, '상상초월 편법' 살펴보니 (2026-12-08)",
+   "url": "https://economist.co.kr/article/view/ecn202612080080"
+  },
+  {
+   "name": "더스탠더드",
+   "title": "Huang moved nearly 59 million Nvidia shares into family trusts before stepping down (2026-11-18)",
+   "url": "https://www.thestandard.com.hk/world/article/348808/Huang-moved-nearly-59-million-Nvidia-shares-into-family-trusts-before-stepping-down"
+  }
+ ],
+ "tags": [
+  "젠슨황신탁",
+  "GRAT",
+  "증여세"
+ ],
+ "ko": {
+  "title": "젠슨 황 신탁을 만든 날 엔비디아 주식은 얼마였을까",
+  "title_candidates": [
+   "젠슨 황 신탁, 증여세 0원은 설계일까 빈틈일까",
+   "젠슨 황 신탁에 넣은 주식, 5,100만 달러가 105억 달러가 됐다",
+   "젠슨 황 신탁을 만든 날 엔비디아 주식은 얼마였을까"
+  ],
+  "search_phrase": "젠슨 황 신탁",
+  "narrative": [
+   {
+    "heading": "",
+    "body": "세금을 거의 내지 않고 자녀에게 수십조 원어치 주식을 넘길 수 있는 길이 미국 세법 안에 열려 있습니다.\n젠슨 황 신탁 보도는 그 길을 이름 있는 사람의 사례로 보여 줬습니다.\n그 길을 걸은 것은 영리한 설계였을까요, 아니면 법의 빈틈을 지나치게 넓게 쓴 것일까요?"
+   },
+   {
+    "heading": "증여세는 신탁에 넣는 순간 0원으로 잡힙니다",
+    "body": "국내 경제 매체 이코노미스트는 미국 신문 보도를 옮기면서 구조를 풀어 설명했습니다.\n중심에 있는 도구는 증여자 유보 연금 신탁, 영어 약자로 GRAT입니다.\n부모가 주식을 이 신탁에 맡기면 신탁은 원금과 법정 이자를 연금처럼 부모에게 돌려줍니다.\n주식이 법정 이자율보다 더 오르면 남는 몫은 자녀에게 넘어갑니다.\n부모가 원금과 이자를 모두 되돌려받는 구조라서 세법상 증여 재산의 값은 0원으로 계산됩니다.\n그 계산 위에서 자녀가 받는 몫에는 증여세가 붙지 않습니다.\n여기에 취소 불능 신탁이라는 조건이 붙습니다.\n한 번 맡기면 맡긴 사람이 마음대로 해지하거나 받는 사람을 바꿀 수 없는 신탁입니다."
+   },
+   {
+    "heading": "주가가 오를수록 자녀 몫만 커집니다",
+    "body": "홍콩 매체 더스탠더드는 공시 서류를 바탕으로 숫자를 정리했습니다.\n2016년에 신탁을 채울 때 5,100만 달러쯤이던 주식이 올해 3월에는 105억 달러를 넘었습니다.\n신탁이 끝나면서 58,962,602주가 가족 신탁 한 곳으로 넘어갔습니다.\n공시에는 받는 사람이 적혀 있지 않고, 보도는 두 자녀로 보인다고 전했습니다.\n10년 동안 주가가 200배 넘게 올랐습니다.\n오른 만큼이 증여 계산에서 빠진다는 점이 이 구조의 핵심입니다."
+   },
+   {
+    "heading": "세금을 80억 달러로 본 쪽과 60억 달러로 본 쪽",
+    "body": "이코노미스트에 따르면 뉴욕타임스는 260억 달러어치 주식을 넘기는 과정에서 80억 달러의 세금을 피하려 한다고 지적했습니다.\n신탁 네 곳과 유한회사 여섯 곳을 엮은 구조라는 설명입니다.\n한편 데이터 분석 기업 이퀼러는 피한 증여세를 60억 달러쯤으로 추산했습니다.\n같은 구조를 놓고도 어떤 가정을 쓰느냐에 따라 세금 숫자가 이만큼 달라집니다.\n여기서 ‘피하려 한다’는 표현은 의혹이지 위법 판정이 아닙니다.\n미국 연방 세법은 부부 기준 3,000만 달러까지는 상속세 없이 물려주게 하고, 넘는 몫에는 40%를 매깁니다."
+   },
+   {
+    "heading": "신탁 속 주식도 시장 값을 따라갑니다",
+    "body": "세금 이야기 바깥에 시장 쪽 변수가 하나 더 있습니다.\n황 씨는 지난달 엔비디아 대표 자리에서 물러났고 엔비디아 주가는 10월 고점보다 30% 넘게 내려와 있습니다.\n더스탠더드는 11월 16일 종가로 계산하면 3월에 넘긴 주식의 값이 92억 달러쯤으로, 넘길 때보다 12%가량 낮다고 했습니다.\n투자은행 모건스탠리는 그의 사임을 이렇게 평가했습니다.\n“큰 차질입니다.”\n세금을 줄이려고 만든 구조도 주가까지 막아 주지는 못합니다.\n자녀에게 넘어간 몫도 시장 값을 따라 오르내립니다."
+   },
+   {
+    "heading": "같은 길은 우리 세법에서 어떻게 계산될까",
+    "body": "이 구조의 출발점은 주가가 낮을 때 신탁에 넣었다는 시점입니다.\n주식 값이 1달러도 안 되던 때 넣은 것이 지금의 숫자를 만들었습니다.\n한국 독자에게 남는 물음은 금액이 아니라 규칙입니다.\n오를 주식을 싼값에 넘기고 오른 몫을 자녀가 받는 일이 국내 세법에서는 어떻게 계산되는지, 우리는 얼마나 알고 있을까요?"
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "claim": "2016년에 신탁을 채울 때 5,100만 달러쯤이던 주식이 올해 3월에는 105억 달러를 넘었습니다",
+   "url": "https://www.thestandard.com.hk/world/article/348808/Huang-moved-nearly-59-million-Nvidia-shares-into-family-trusts-before-stepping-down",
+   "original": "The shares were worth more than US$10.5 billion at the time of the March transfer this year, compared with about US$51 million when the trusts were funded in 2016"
+  },
+  {
+   "claim": "58,962,602주",
+   "url": "https://www.thestandard.com.hk/world/article/348808/Huang-moved-nearly-59-million-Nvidia-shares-into-family-trusts-before-stepping-down",
+   "original": "transferred a combined 58,962,602 Nvidia shares into family irrevocable trusts under an arrangement set up a decade earlier"
+  },
+  {
+   "claim": "10년 동안 주가가 200배 넘게",
+   "url": "https://www.thestandard.com.hk/world/article/348808/Huang-moved-nearly-59-million-Nvidia-shares-into-family-trusts-before-stepping-down",
+   "original": "a more than 200-fold increase over the decade"
+  },
+  {
+   "claim": "0원으로 계산됩니다",
+   "url": "https://economist.co.kr/article/view/ecn202612080080",
+   "original": "부모가 원금과 이자를 모두 되돌려받는 구조로 설계됐기에 세법상 증여 재산 가치가 0원으로 계산된다"
+  },
+  {
+   "claim": "260억 달러어치 주식을 넘기는 과정에서 80억 달러의 세금",
+   "url": "https://economist.co.kr/article/view/ecn202612080080",
+   "original": "260억달러(약 34조원) 상당의 엔비디아 주식을 증여하는 과정에서 80억달러(약 10조5000억원)의 상속·증여세를 회피하려 하고 있다고 전했다"
+  },
+  {
+   "claim": "신탁 네 곳과 유한회사 여섯 곳",
+   "url": "https://economist.co.kr/article/view/ecn202612080080",
+   "original": "신탁 4곳과 유한회사 6곳을 복잡하게 엮으면서 교묘하게 감춘 것으로 나타났다"
+  },
+  {
+   "claim": "60억 달러쯤으로 추산했습니다",
+   "url": "https://economist.co.kr/article/view/ecn202612080080",
+   "original": "황 CEO 가족이 회피한 증여세가 60억달러(약 8조원)에 달할 것으로 추산했다"
+  },
+  {
+   "claim": "3,000만 달러까지는 상속세 없이",
+   "url": "https://economist.co.kr/article/view/ecn202612080080",
+   "original": "미국 연방 세법은 부부가 3000만달러(약 390억원)까지는 세금 없이 상속할 수 있다"
+  },
+  {
+   "claim": "넘는 몫에는 40%를 매깁니다",
+   "url": "https://economist.co.kr/article/view/ecn202612080080",
+   "original": "하지만 이를 초과한 금액에는 40%의 세금을 물린다"
+  },
+  {
+   "claim": "10월 고점보다 30% 넘게",
+   "url": "https://www.thestandard.com.hk/world/article/348808/Huang-moved-nearly-59-million-Nvidia-shares-into-family-trusts-before-stepping-down",
+   "original": "Nvidia shares have fallen more than 30 per cent from their October peak"
+  },
+  {
+   "claim": "92억 달러쯤으로, 넘길 때보다 12%가량 낮다",
+   "url": "https://www.thestandard.com.hk/world/article/348808/Huang-moved-nearly-59-million-Nvidia-shares-into-family-trusts-before-stepping-down",
+   "original": "the 58.96 million shares transferred in March were worth about US$9.2 billion, roughly 12 per cent less than at the time of the transfer"
+  },
+  {
+   "claim": "큰 차질입니다",
+   "url": "https://www.thestandard.com.hk/world/article/348808/Huang-moved-nearly-59-million-Nvidia-shares-into-family-trusts-before-stepping-down",
+   "original": "Morgan Stanley called Huang's resignation a \"major setback,\""
+  },
+  {
+   "claim": "주식 값이 1달러도 안 되던 때",
+   "url": "https://economist.co.kr/article/view/ecn202612080080",
+   "original": "엔비디아 주가가 주당 1달러 미만이었던 2012년과 2016년에 대량의 주식을"
+  }
+ ]
+}
