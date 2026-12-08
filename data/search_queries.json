@@ -1,8 +1,8 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "window": "3개월",
  "total_clicks": 23,
- "total_impressions": 3720,
+ "total_impressions": 3680,
  "queries": [
   {
    "query": "kospi vs kosdaq",
@@ -28,9 +28,9 @@
   {
    "query": "kospi trading hours",
    "clicks": 0,
-   "impressions": 16,
+   "impressions": 15,
    "ctr": 0.0,
-   "position": 66.1
+   "position": 66.0
   },
   {
    "query": "krx 애프터마켓 거래대금 1조 붕괴 원인과 대체거래소 비교",
@@ -61,18 +61,18 @@
    "position": 37.2
   },
   {
-   "query": "how to buy korean stocks",
-   "clicks": 0,
-   "impressions": 5,
-   "ctr": 0.0,
-   "position": 42.8
-  },
-  {
    "query": "how to buy korean stocks in us",
    "clicks": 0,
    "impressions": 4,
    "ctr": 0.0,
    "position": 40.0
+  },
+  {
+   "query": "how to buy korean stocks",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0.0,
+   "position": 42.2
   },
   {
    "query": "difference between kospi and kosdaq",
@@ -682,13 +682,6 @@
    "impressions": 1,
    "ctr": 0.0,
    "position": 73.0
-  },
-  {
-   "query": "kospi kosdaq 違い",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0.0,
-   "position": 74.0
   },
   {
    "query": "korea stock settlement cycle t+2 2025 2026 krx 결제일 t+2",
