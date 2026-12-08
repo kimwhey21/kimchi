@@ -17,7 +17,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 # `src.data_graphics`의 폰트 목록과 같은 자리(그 모듈은 Pillow를 불러서 여기서 가져올 수 없다).
-FONTS = ("/System/Library/Fonts/AppleSDGothicNeo.ttc", "/usr/share/fonts/truetype/nanum/NanumGothic.ttf",
+FONTS = (str(ROOT / "assets/fonts/NanumGothic-Regular.ttf"), "/System/Library/Fonts/AppleSDGothicNeo.ttc", "/usr/share/fonts/truetype/nanum/NanumGothic.ttf",
          "/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc", "/System/Library/Fonts/Supplemental/AppleGothic.ttf")
 
 

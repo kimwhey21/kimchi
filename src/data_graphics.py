@@ -35,13 +35,19 @@ from PIL import Image, ImageDraw, ImageFont
 # 이 그래픽들은 본문에 들어가고 종목명·업종명이 한글이므로 한글 폰트가 필요합니다.
 # GitHub Actions(우분투)에서도 돌아야 하므로 나눔고딕 경로를 함께 둡니다
 # (워크플로에서 fonts-nanum 설치).
+# 맨 앞은 저장소에 둔 나눔고딕(구글 폰트판, OFL — assets/fonts/OFL.txt)이다(2026-12-08).
+# 한국어 가이드를 맥에서 쓰기 시작하자 맥(애플SD고딕)에서 잰 표 칸 폭과 러너(우분투 fonts-nanum)에서 잰 폭이
+# 약 8% 달라, 맥 관문을 통과한 표가 러너 발행 단계에서 막혔다. 어느 기계든 같은 파일로 재고 그리게 한다.
+_REPO_FONTS = Path(__file__).resolve().parent.parent / "assets" / "fonts"
 _KO_REGULAR = (
+    str(_REPO_FONTS / "NanumGothic-Regular.ttf"),
     "/System/Library/Fonts/AppleSDGothicNeo.ttc",
     "/usr/share/fonts/truetype/nanum/NanumGothic.ttf",
     "/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc",
     "/System/Library/Fonts/Supplemental/AppleGothic.ttf",
 )
 _KO_BOLD = (
+    str(_REPO_FONTS / "NanumGothic-Bold.ttf"),
     "/System/Library/Fonts/AppleSDGothicNeo.ttc",
     "/usr/share/fonts/truetype/nanum/NanumGothicBold.ttf",
     "/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc",
