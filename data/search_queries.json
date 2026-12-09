@@ -1,22 +1,22 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "window": "3개월",
  "total_clicks": 23,
- "total_impressions": 3680,
+ "total_impressions": 3610,
  "queries": [
   {
    "query": "kospi vs kosdaq",
    "clicks": 1,
-   "impressions": 32,
-   "ctr": 3.1,
-   "position": 5.8
+   "impressions": 29,
+   "ctr": 3.4,
+   "position": 5.9
   },
   {
    "query": "kosdaq vs kospi",
    "clicks": 0,
-   "impressions": 21,
+   "impressions": 20,
    "ctr": 0.0,
-   "position": 7.3
+   "position": 7.2
   },
   {
    "query": "englishdart",
@@ -110,13 +110,6 @@
    "position": 9.7
   },
   {
-   "query": "kospi and kosdaq",
-   "clicks": 0,
-   "impressions": 3,
-   "ctr": 0.0,
-   "position": 9.7
-  },
-  {
    "query": "what is kosdaq",
    "clicks": 0,
    "impressions": 3,
@@ -187,6 +180,13 @@
    "position": 10.0
   },
   {
+   "query": "kospi and kosdaq",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0.0,
+   "position": 12.5
+  },
+  {
    "query": "korea dart",
    "clicks": 0,
    "impressions": 2,
@@ -220,13 +220,6 @@
    "impressions": 2,
    "ctr": 0.0,
    "position": 61.5
-  },
-  {
-   "query": "what is kospi",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0.0,
-   "position": 79.5
   },
   {
    "query": "9월 fomc 한국시간",
@@ -682,6 +675,13 @@
    "impressions": 1,
    "ctr": 0.0,
    "position": 73.0
+  },
+  {
+   "query": "what is kospi",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0.0,
+   "position": 79.0
   },
   {
    "query": "korea stock settlement cycle t+2 2025 2026 krx 결제일 t+2",
