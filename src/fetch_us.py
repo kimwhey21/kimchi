@@ -328,15 +328,22 @@ def naver_future_closes(ticker: str) -> dict[str, float]:
             if r.get("localTradedAt") and r.get("closePrice")}
 
 
-def cnbc_settle(ticker: str) -> tuple[str, float] | tuple[str, float, str | None] | None:
-    """CNBC 시세의 최근 결제가 (결제일, 값, 월물 이름 예: "Dec'26"). 못 받으면 None."""
+def cnbc_settle(ticker: str) -> tuple[str, float] | tuple[str, float, str | None] | tuple[str, float, str | None, float | None] | None:
+    """CNBC 시세의 최근 결제가 (결제일, 값, 월물 이름 예: "Dec'26", 같은 월물의 전일 값 `previous_day_closing`). 못 받으면 None.
+    전일 값은 그 월물의 전 거래일 결제가다(2026-12-09 실측: 2월물 3,797.10 = 12/8 결제가 — 네이버·야후 2월물과 같다).
+    다음 장이 열린 뒤에는 이 칸이 그날 결제가로 바뀌므로 부르는 쪽이 다른 원천과 같은지 보고서만 쓴다."""
     try:
         quote = requests.get("https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol",
                              params={"symbols": _FUTURES[ticker][1], "requestMethod": "itv", "noform": 1, "partnerId": 2,
                                      "fund": 1, "exthrs": 1, "output": "json", "events": 1},
                              headers=_NASDAQ_HEADERS, timeout=20).json()["FormattedQuoteResult"]["FormattedQuote"][0]
         month = re.search(r"\((\w{3}'\d{2})\)", str(quote.get("name") or ""))
-        return str(quote["settleDate"])[:10], float(str(quote["settlePrice"]).replace(",", "")), month.group(1) if month else None
+        try:
+            prev = float(str(quote.get("previous_day_closing")).replace(",", ""))
+        except ValueError:
+            prev = None
+        return (str(quote["settleDate"])[:10], float(str(quote["settlePrice"]).replace(",", "")),
+                month.group(1) if month else None, prev)
     except (requests.RequestException, ValueError, KeyError, IndexError, TypeError) as exc:
         print(f"[안내] CNBC {_FUTURES[ticker][1]}: {exc}")
         return None
@@ -484,6 +491,14 @@ def _settle_futures(entries: dict[str, dict], trading_date: str | None = None) -
             prev_settle = naver_all[prev_day]
             print(f"[안내] {ticker}: 야후 연결물 전일({prev_day}) {hist.get(prev_day)}가 다른 월물이라, 네이버 {prev_settle}를 "
                   f"야후 {settle[2]} 월물 시세로 확인해 씁니다")
+        elif prev_day and prev_day in hist and "cnbc_settle" in best and len(settle) > 3 and settle[3] is not None \
+                and abs(settle[3] - hist[prev_day]) < 0.006:
+            # 네이버 연결물이 그날 다음 월물로 넘어간 날(2026-12-08 금: 12/7 줄은 12월물 3,758.4, 12/8 줄은 2월물 3,797.1 —
+            # 네이버만 전일·당일 월물이 달라 전일 값도 등락률도 맞지 않아 이틀 동안 미국장 수집이 멈췄다). 오늘 값을 맞힌 CNBC 월물의
+            # 전일 값(previous_day_closing)과 야후 이력의 전일 값이 같으면 그 값이 전일 결제가다.
+            prev_settle = hist[prev_day]
+            print(f"[안내] {ticker}: 네이버 전일({prev_day}) {naver_all[prev_day]}는 다른 월물이라, CNBC {settle[2]} 전일 값 {settle[3]}과 "
+                  f"야후 전일 {prev_settle}가 같은 것으로 씁니다")
         else:
             why = ("네이버 일별에 전일 줄이 없습니다" if not prev_day else
                    f"야후 이력에 전일({prev_day}) 줄이 없습니다(야후 마지막 {max(hist) if hist else '-'})" if prev_day not in hist else

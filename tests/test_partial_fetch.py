@@ -270,6 +270,27 @@ class UsSecondSourcesTest(unittest.TestCase):
                     mock.patch.object(fetch_us, "contract_closes", return_value=contract):
                 self.assertEqual(len(fetch_us._settle_futures(entries)), 1)
 
+    def _roll_day(self, cnbc_prev):
+        """2026-12-08 실측: 네이버 연결물이 이날 12월물→2월물로 넘어가 12/7 줄(3,758.4)은 12월물, 12/8 줄(3,797.1)은 2월물.
+        야후 연결물은 이미 2월물(12/7 3,784.8), CNBC 2월물 결제가 3,797.1."""
+        entries = {"GC=F": {"name": "국제 금", "price": 3800.0, "change_pct": 0.0, "trading_date": "2026-12-08",
+                            "series": [3784.8, 3800.0],
+                            "history": {"dates": ["2026-12-07", "2026-12-08"], "close": [3784.8, 3800.0]}}}
+        with mock.patch.object(fetch_us, "naver_future_closes", return_value={"2026-12-07": 3758.4, "2026-12-08": 3797.1}), \
+                mock.patch.object(fetch_us, "cnbc_settle", return_value=("2026-12-08", 3797.1, "Feb'27", cnbc_prev)), \
+                mock.patch.object(fetch_us, "contract_closes", return_value={"2026-12-07": 3784.8}), \
+                mock.patch("builtins.print"):
+            return fetch_us._settle_futures(entries), entries["GC=F"]
+
+    def test_naver_rolling_that_day_uses_cnbc_previous_close_confirmed_by_yahoo(self):
+        problems, e = self._roll_day(3784.8)
+        self.assertEqual(problems, [])
+        self.assertEqual((e["price"], e["change_pct"], e["close_sources"]), (3797.1, 0.32, ["cnbc_settle", "naver"]))
+
+    def test_naver_rolling_still_stops_when_cnbc_previous_close_disagrees(self):
+        for prev in (3797.1, None):     # 다음 장이 열려 전일 칸이 당일 결제가로 바뀐 뒤 / 칸이 없음
+            self.assertEqual(len(self._roll_day(prev)[0]), 1, prev)
+
     def _feb_gold(self, yahoo=3758.8):
         return {"GC=F": {"name": "국제 금", "price": yahoo, "change_pct": 0.0, "trading_date": "2026-12-03",
                          "series": [3627.7, 3679.5, yahoo],
