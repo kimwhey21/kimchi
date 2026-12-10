@@ -181,8 +181,10 @@ class ExpectedArtifactsTest(unittest.TestCase):
         still = [n for n, _, _ in daily_proof.expected_artifacts(dt.date(2026, 11, 11), set(), root)]
         self.assertNotIn("미국장 프리뷰", still)   # 11/11 — 12/10까지 연장된 쉬는 기간
         self.assertIn("한국어 가이드", still)   # 11/7부터 가이드가 다시 돈다 — 다시 기다린다
-        after = [n for n, _, _ in daily_proof.expected_artifacts(dt.date(2026, 12, 14), set(), root)]
-        self.assertIn("미국장 프리뷰", after)   # 12/14 — 기간이 끝나면 다시 기다린다
+        held = [n for n, _, _ in daily_proof.expected_artifacts(dt.date(2026, 12, 14), set(), root)]
+        self.assertNotIn("미국장 프리뷰", held)   # 12/14 — 12/11에 1/29까지 다시 연장
+        after = [n for n, _, _ in daily_proof.expected_artifacts(dt.date(2027, 2, 1), set(), root)]
+        self.assertIn("미국장 프리뷰", after)   # 2/1 — 기간이 끝나면 다시 기다린다
 
     @mock.patch.object(daily_proof, "PAUSED_ARTIFACTS", (set(), dt.date(2000, 1, 1), dt.date(2000, 1, 1)))
     def test_holiday_and_weekend(self) -> None:
