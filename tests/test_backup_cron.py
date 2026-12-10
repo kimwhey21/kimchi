@@ -75,6 +75,17 @@ class BackupCronTest(unittest.TestCase):
         self.assertNotIn('[ "$late" -gt 120 ] && go false', text)
         self.assertIn("CRON: ${{ github.event.schedule }}", text)
 
+    def test_stock_db_retry_only_runs_after_a_failure(self):
+        """17:05 종목 DB가 실패하면 17:50에 한 번 더 — 재시도 누름은 retry 입력을 넘기고, 건너뛰기 판단은 본 작업(run)의 결과로 한다
+        (건너뛴 예약 실행도 실행 전체로는 '성공'이라 그것을 세면 재시도가 늘 건너뛴다)."""
+        job = next(j for j in JOBS["direct"] if j["workflow"] == "stock_db.yml" and "08:50" in j["utc"])
+        self.assertEqual(job["inputs"], {"retry": "true"})
+        stock = (ROOT / ".github" / "workflows" / "stock_db.yml").read_text(encoding="utf-8")
+        self.assertIn("retry: ${{ github.event.inputs.retry == 'true' }}", stock)
+        guard = (ROOT / ".github" / "workflows" / "skip_guard.yml").read_text(encoding="utf-8")
+        self.assertIn('[ "$RETRY" = "true" ] || [ "$EVENT" = "schedule" ] || go true', guard)
+        self.assertIn('select(.name == "run")', guard)
+
     def test_krx_commit_survives_missing_folder(self):
         text = (ROOT / ".github" / "workflows" / "krx_close.yml").read_text(encoding="utf-8")
         self.assertLess(text.index("[ -d data/krx_close ] ||"), text.index("git add data/krx_close"))

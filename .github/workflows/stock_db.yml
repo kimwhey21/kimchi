@@ -11,7 +11,15 @@ on:
   schedule:
     - cron: "5 8 * * 1-5"      # 17:05 KST 월~금 — 한국장 시세. 그날 종가는 15:53에 잠근 값(거래소·야후)을 써서 시간외 거래가 섞이지 않는다(2026-10-13 되돌림)
     - cron: "50 22 * * 0-5"    # 07:50 KST 월~토 — 전 거래일 수급(일~금 UTC = 월~토 KST 아침; 토요일은 금요일 수급)
+    # 17:50 KST — 17:05 실행의 재시도. 앞 실행이 성공했거나 아직 도는 중이면 건너뛴다(retry 입력 + skip_guard active).
+    # 한 번 실패하면 다음 날 07:50까지 홈 시장 판이 전 거래일 값으로 남았다 — 러너에서 다음 금융이 한때 전부 시간 초과로 끊긴 날.
+    - cron: "50 8 * * 1-5"
   workflow_dispatch:
+    inputs:
+      retry:
+        description: "재시도 — 최근 60분 안에 성공했거나 도는 실행이 있으면 건너뜀 (Cloudflare 17:50 누름용)"
+        required: false
+        default: "false"
 
 concurrency:
   group: stock-db
@@ -26,6 +34,7 @@ jobs:
     secrets: inherit
     with:
       mode: active
+      retry: ${{ github.event.inputs.retry == 'true' }}
 
   run:
     needs: guard

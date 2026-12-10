@@ -4,7 +4,7 @@ name: Skip Guard
 # 평소에는 Cloudflare 예비 예약(cloudflare/backup_cron)이 정시에 실행 버튼을 누르고, 깃허브 예약은 18~22분 늦게
 # 또 온다. 늦게 온 예약이 같은 일을 또 하면 종목 DB(25분)가 카페24에 두 번 들이치고 점검 실패 알림이 두 번 온다.
 # 그래서 예약(schedule)으로 온 실행만, 최근 60분 안에 같은 워크플로의 다른 실행이 있으면 건너뛴다.
-# 손으로 누른 실행·Cloudflare가 누른 실행은 늘 돈다. 조회가 실패하면 돈다(건너뛰다 하루를 잃는 것보다 두 번 도는 편이 낫다).
+# 손으로 누른 실행·Cloudflare가 누른 실행은 늘 돈다 — 부른 쪽이 retry: true를 넘긴 재시도 누름만 예약처럼 본다. 조회가 실패하면 돈다(건너뛰다 하루를 잃는 것보다 두 번 도는 편이 낫다).
 #   mode: success — 성공한 실행만 센다(시세 수집: 앞 실행이 실패했으면 재시도가 돌아야 한다)
 #         active  — 성공했거나 아직 도는 실행을 센다(종목 DB·재료·종가 사진)
 #         any     — 실패한 실행도 센다(발행 점검: 다시 돌아도 같은 실패 알림만 한 번 더 온다)
@@ -14,6 +14,10 @@ on:
       mode:
         type: string
         default: active
+      retry:
+        # 재시도로 누른 실행(workflow_dispatch)도 예약처럼 '이미 돌았나'를 본다 — 종목 DB 17:50 재시도(2026-12-10)
+        type: boolean
+        default: false
     outputs:
       run:
         value: ${{ jobs.check.outputs.run }}
@@ -34,9 +38,10 @@ jobs:
           RUN_ID: ${{ github.run_id }}
           MODE: ${{ inputs.mode }}
           CRON: ${{ github.event.schedule }}
+          RETRY: ${{ inputs.retry }}
         run: |
           go() { echo "run=$1" >> "$GITHUB_OUTPUT"; echo "$2"; exit 0; }
-          [ "$EVENT" = "schedule" ] || go true "예약 실행이 아니라 그대로 돕니다 ($EVENT)"
+          [ "$RETRY" = "true" ] || [ "$EVENT" = "schedule" ] || go true "예약 실행이 아니라 그대로 돕니다 ($EVENT)"
           # 깃허브 예약이 몇 시간씩 늦게 몰려올 때가 있다(2026-09-29: 15:32 종가 사진 예약이 22:16에 왔다).
           # 정시 실행은 Cloudflare가 한다. 2시간 넘게 늦은 예비는 '예약 시각 이후에 같은 작업이 돈 적이 있으면' 건너뛰고, 한 번도 안
           # 돌았으면(워커가 멈춘 날) 늦게라도 돈다(2026-10-06, 감사 F-037 — 전에는 확인 없이 건너뛰어 워커가 멈추면 아무것도 안 돌았다).
@@ -66,6 +71,19 @@ jobs:
           n=$(gh api "repos/$REPO/actions/workflows/$wf/runs?created=%3E%3D$since&per_page=30" \
                 --jq "[.workflow_runs[] | select(.id != $RUN_ID) | select($sel)] | length") \
             || go true "최근 실행 조회에 실패해 그대로 돕니다"
+          if [ "$RETRY" = "true" ] && [ "${n:-0}" -gt 0 ]; then
+            # 건너뛴 예약 실행도 실행 전체로는 '성공'으로 남는다 — 재시도는 본 작업(run)이 실제로 성공했거나 아직 도는 실행만 센다
+            ids=$(gh api "repos/$REPO/actions/workflows/$wf/runs?created=%3E%3D$since&per_page=30" \
+                    --jq "[.workflow_runs[] | select(.id != $RUN_ID) | select($sel) | .id] | map(tostring) | join(\" \")") \
+              || go true "최근 실행 조회에 실패해 그대로 돕니다"
+            n=0
+            for id in $ids; do
+              job=$(gh api "repos/$REPO/actions/runs/$id/jobs" --jq '[.jobs[] | select(.name == "run") | (.conclusion // "active")] | first // "active"') \
+                || go true "최근 실행 조회에 실패해 그대로 돕니다"
+              echo "  실행 $id: 본 작업 $job"
+              case "$job" in success|active) n=$((n + 1)) ;; esac
+            done
+          fi
           [ "${n:-0}" -gt 0 ] && go false "${window} 같은 작업이 이미 돌았습니다($MODE, ${n}건) — 이 예약 실행은 건너뜁니다"
           go true "${window} 같은 작업이 없어 돕니다"
 
