@@ -1,0 +1,138 @@
+{
+ "kind": "feature",
+ "series": "매거진",
+ "group": "투자 심리",
+ "date": "2026-12-11",
+ "slug": "gold-safe-haven-morgan-stanley",
+ "radar_origin": "MarketWatch: Gold failed as a safe haven in 2026 — Morgan Stanley still calls it the top commodity pick",
+ "featured_photo": {
+  "url": "https://images.unsplash.com/photo-1610375461246-83df859d849d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDQzMzk2fDB8MXxzZWFyY2h8Mnx8Z29sZHxlbnwwfDB8fHwxNzk2OTIyODY5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "unsplash_id": "iYsrkq5qq0Q",
+  "credit": "Unsplash / Jingming Pan"
+ },
+ "sources": [
+  {
+   "name": "모건스탠리",
+   "title": "Is Gold Still a Safe Haven?",
+   "url": "https://www.morganstanley.com/insights/articles/gold-prices-safe-haven-status-reality-check-iran-conflict"
+  },
+  {
+   "name": "키트코",
+   "title": "Gold the top commodity pick for 2027 even as broader commodities likely to underperform – Morgan Stanley (2026-11-19)",
+   "url": "https://www.kitco.com/news/article/2026-11-19/gold-top-commodity-pick-2027-even-broader-commodities-likely-underperform"
+  }
+ ],
+ "tags": [
+  "금값",
+  "안전자산",
+  "모건스탠리"
+ ],
+ "ko": {
+  "title": "전쟁 첫 달 금값은 왜 주식보다 더 하락했을까",
+  "search_phrase": "",
+  "title_candidates": [
+   "전쟁 첫 달 금값은 왜 주식보다 더 하락했을까",
+   "금은 아직 안전자산일까, 모건스탠리가 금을 1순위로 꼽는 조건",
+   "금값 14.5% 하락한 달, 모건스탠리는 왜 금을 놓지 않나"
+  ],
+  "narrative": [
+   {
+    "heading": "",
+    "body": "전쟁이 터지면 사람들은 금으로 달려간다고 배웠습니다.\n그런데 올해 이란 분쟁이 시작된 3월, 금값은 14.5% 하락했습니다. 같은 달 S&P 500은 7.8% 하락에 그쳤습니다.\n안전자산이 주식보다 더 크게 무너진 셈입니다. 그래도 모건스탠리는 아직 금을 가장 좋아하는 원자재로 꼽습니다.\n금은 왜 전쟁이 난 달에 무너졌을까요, 안전의 뜻이 바뀐 걸까요?"
+   },
+   {
+    "heading": "분쟁 첫 달의 성적표",
+    "body": "모건스탠리가 홈페이지에 올린 분석은 3월의 숫자부터 보여 줍니다.\n금은 14.5% 하락했고, 세계 주식을 담은 FTSE 올월드 지수는 9%, 미국 국채 전체 수익률 지수는 3.6% 하락했습니다.\n금은 2021년 이후 해마다 올랐고 2025년에는 55%나 뛰었습니다. 그래서 충격이 더 컸습니다.\n4월에도 금은 분쟁 전보다 약 10% 낮았고, 잃은 것의 일부만 되찾았습니다.\n그동안 주식은 분쟁 이전 수준 가까이 회복했습니다."
+   },
+   {
+    "heading": "안전자산이 안전하지 않았던 사정",
+    "body": "모건스탠리 리서치의 금속·광업 원자재 전략가 에이미 가워는 이렇게 설명했습니다.\n“분쟁이 에너지 공급 충격을 일으켜 미국 금리 인하 기대를 줄였으니, 이번에 금이 안전자산 구실을 하지 못한 것은 놀랍지 않다”\n금은 이자를 주지 않는 자산입니다. 금리가 오를 것 같으면 이자를 주는 채권과 예금이 상대적으로 매력적으로 보입니다.\n그래서 전쟁이 유가를 올리고 금리 전망을 높이면, 금에는 전쟁이 오히려 부담이 됩니다.\n가워는 요점을 이렇게 정리했습니다.\n“금값을 움직이는 첫째 요인은 이제 통화정책에 대한 민감도다”"
+   },
+   {
+    "heading": "그래도 금을 1순위로 두는 속사정",
+    "body": "키트코에 따르면 모건스탠리 리서치는 내년 전망에서 금을 가장 좋은 원자재로 꼽았습니다.\n가워는 9월 말 CNBC 인터뷰에서 지금이 금에 어려운 환경이라는 점부터 인정했습니다.\n“장기 채권 금리가 20년 만의 최고 수준이고, 달러는 강하고, 유가도 강하다”\n그러면서도 시간표를 제시했습니다.\n“내년 하반기에는 금값이 온스당 5,000달러를 다시 넘을 것으로 본다”\n4월 글에서는 올해 안에 온스당 5,200달러를 말했으니, 도달 시점이 내년 하반기로 넘어간 셈입니다."
+   },
+   {
+    "heading": "숫자는 어느 쪽 편일까",
+    "body": "숫자가 가리키는 쪽은 비교적 분명합니다. 올해 금은 전쟁 뉴스가 아니라 금리와 달러 뉴스를 따라 움직였습니다.\n모건스탠리도 금값이 국채와 비슷하게 움직였고, 지정학 위험보다 실질금리에 더 민감했다고 적었습니다.\n같은 금을 두고도 전쟁이 두려워 사는 사람과 금리가 꺾이기를 기대하며 사는 사람은 서로 다른 내기를 하고 있습니다.\n내 포트폴리오에서 안전 칸에 넣어 둔 자산은, 어떤 날에 안전할까요?"
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "claim": "14.5% 하락",
+   "url": "https://www.morganstanley.com/insights/articles/gold-prices-safe-haven-status-reality-check-iran-conflict",
+   "original": "In March, the first month of the conflict, gold fell 14.5%, while the FTSE All-World Index dropped 9%, the S&P 500 lost 7.8% and the U.S. Treasury Total Return Index declined 3.6%."
+  },
+  {
+   "claim": "7.8% 하락",
+   "url": "https://www.morganstanley.com/insights/articles/gold-prices-safe-haven-status-reality-check-iran-conflict",
+   "original": "In March, the first month of the conflict, gold fell 14.5%, while the FTSE All-World Index dropped 9%, the S&P 500 lost 7.8% and the U.S. Treasury Total Return Index declined 3.6%."
+  },
+  {
+   "claim": "14.5% 하락했고",
+   "url": "https://www.morganstanley.com/insights/articles/gold-prices-safe-haven-status-reality-check-iran-conflict",
+   "original": "In March, the first month of the conflict, gold fell 14.5%, while the FTSE All-World Index dropped 9%, the S&P 500 lost 7.8% and the U.S. Treasury Total Return Index declined 3.6%."
+  },
+  {
+   "claim": "9%, 미국 국채 전체 수익률 지수는 3.6%",
+   "url": "https://www.morganstanley.com/insights/articles/gold-prices-safe-haven-status-reality-check-iran-conflict",
+   "original": "In March, the first month of the conflict, gold fell 14.5%, while the FTSE All-World Index dropped 9%, the S&P 500 lost 7.8% and the U.S. Treasury Total Return Index declined 3.6%."
+  },
+  {
+   "claim": "2021년 이후 해마다 올랐고 2025년에는 55%",
+   "url": "https://www.morganstanley.com/insights/articles/gold-prices-safe-haven-status-reality-check-iran-conflict",
+   "original": "Gold has stumbled in the wake of the Iran conflict after delivering consistent annual gains since 2021—including a striking 55% surge in 2025."
+  },
+  {
+   "claim": "약 10% 낮았고",
+   "url": "https://www.morganstanley.com/insights/articles/gold-prices-safe-haven-status-reality-check-iran-conflict",
+   "original": "The weak performance extended into April: While equities recovered to near pre-conflict levels in the first half of the month, gold remains down roughly 10% from where it stood before the conflict, recouping only about one-third of its losses."
+  },
+  {
+   "claim": "3월",
+   "url": "https://www.morganstanley.com/insights/articles/gold-prices-safe-haven-status-reality-check-iran-conflict",
+   "original": "In March, the first month of the conflict, gold fell 14.5%, while the FTSE All-World Index dropped 9%, the S&P 500 lost 7.8% and the U.S. Treasury Total Return Index declined 3.6%."
+  },
+  {
+   "claim": "분쟁이 에너지 공급 충격을 일으켜 미국 금리 인하 기대를 줄였으니, 이번에 금이 안전자산 구실을 하지 못한 것은 놀랍지 않다",
+   "url": "https://www.morganstanley.com/insights/articles/gold-prices-safe-haven-status-reality-check-iran-conflict",
+   "original": "With the conflict triggering an energy supply shock that has reduced hopes for lower U.S. interest rates, it is not surprising that gold has struggled to work as a safe haven this time"
+  },
+  {
+   "claim": "금값을 움직이는 첫째 요인은 이제 통화정책에 대한 민감도다",
+   "url": "https://www.morganstanley.com/insights/articles/gold-prices-safe-haven-status-reality-check-iran-conflict",
+   "original": "Gold’s sensitivity to monetary policy has taken over as the key price driver"
+  },
+  {
+   "claim": "9월 말",
+   "url": "https://www.kitco.com/news/article/2026-11-19/gold-top-commodity-pick-2027-even-broader-commodities-likely-underperform",
+   "original": "In late September, Amy Gower, Morgan Stanley’s head of metals and mining strategy, said gold prices may be under pressure at the moment"
+  },
+  {
+   "claim": "장기 채권 금리가 20년 만의 최고 수준이고, 달러는 강하고, 유가도 강하다",
+   "url": "https://www.kitco.com/news/article/2026-11-19/gold-top-commodity-pick-2027-even-broader-commodities-likely-underperform",
+   "original": "We've got these long-dated bond yields hitting 20-year highs"
+  },
+  {
+   "claim": "내년 하반기에는 금값이 온스당 5,000달러를 다시 넘을 것으로 본다",
+   "url": "https://www.kitco.com/news/article/2026-11-19/gold-top-commodity-pick-2027-even-broader-commodities-likely-underperform",
+   "original": "We do see the price moving back above $5,000 an ounce by the second half of 2027"
+  },
+  {
+   "claim": "5,200달러",
+   "url": "https://www.morganstanley.com/insights/articles/gold-prices-safe-haven-status-reality-check-iran-conflict",
+   "original": "Morgan Stanley expects gold to rise to $5,200 per ounce later this year, or about 9% from late April"
+  },
+  {
+   "claim": "내년 하반기로",
+   "url": "https://www.kitco.com/news/article/2026-11-19/gold-top-commodity-pick-2027-even-broader-commodities-likely-underperform",
+   "original": "We do see the price moving back above $5,000 an ounce by the second half of 2027"
+  },
+  {
+   "claim": "4월",
+   "url": "https://www.morganstanley.com/insights/articles/gold-prices-safe-haven-status-reality-check-iran-conflict",
+   "original": "The weak performance extended into April: While equities recovered to near pre-conflict levels in the first half of the month, gold remains down roughly 10% from where it stood before the conflict, recouping only about one-third of its losses."
+  }
+ ]
+}
