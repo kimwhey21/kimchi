@@ -1,0 +1,169 @@
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/yfinance/base.py:716: Pandas4Warning: The inplace keyword in DataFrame.rename is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.rename(columns={'Surprise (%)': 'Surprise(%)'}, inplace=True)
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/yfinance/base.py:716: Pandas4Warning: The inplace keyword in DataFrame.rename is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.rename(columns={'Surprise (%)': 'Surprise(%)'}, inplace=True)
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/yfinance/base.py:716: Pandas4Warning: The inplace keyword in DataFrame.rename is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.rename(columns={'Surprise (%)': 'Surprise(%)'}, inplace=True)
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/yfinance/base.py:716: Pandas4Warning: The inplace keyword in DataFrame.rename is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.rename(columns={'Surprise (%)': 'Surprise(%)'}, inplace=True)
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/yfinance/base.py:716: Pandas4Warning: The inplace keyword in DataFrame.rename is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.rename(columns={'Surprise (%)': 'Surprise(%)'}, inplace=True)
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/yfinance/base.py:716: Pandas4Warning: The inplace keyword in DataFrame.rename is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.rename(columns={'Surprise (%)': 'Surprise(%)'}, inplace=True)
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/yfinance/base.py:716: Pandas4Warning: The inplace keyword in DataFrame.rename is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.rename(columns={'Surprise (%)': 'Surprise(%)'}, inplace=True)
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/yfinance/base.py:716: Pandas4Warning: The inplace keyword in DataFrame.rename is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.rename(columns={'Surprise (%)': 'Surprise(%)'}, inplace=True)
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/yfinance/base.py:716: Pandas4Warning: The inplace keyword in DataFrame.rename is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.rename(columns={'Surprise (%)': 'Surprise(%)'}, inplace=True)
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/yfinance/base.py:716: Pandas4Warning: The inplace keyword in DataFrame.rename is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.rename(columns={'Surprise (%)': 'Surprise(%)'}, inplace=True)
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/yfinance/base.py:716: Pandas4Warning: The inplace keyword in DataFrame.rename is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.rename(columns={'Surprise (%)': 'Surprise(%)'}, inplace=True)
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/yfinance/base.py:716: Pandas4Warning: The inplace keyword in DataFrame.rename is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.rename(columns={'Surprise (%)': 'Surprise(%)'}, inplace=True)
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/yfinance/base.py:716: Pandas4Warning: The inplace keyword in DataFrame.rename is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.rename(columns={'Surprise (%)': 'Surprise(%)'}, inplace=True)
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/yfinance/base.py:716: Pandas4Warning: The inplace keyword in DataFrame.rename is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.rename(columns={'Surprise (%)': 'Surprise(%)'}, inplace=True)
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/yfinance/base.py:716: Pandas4Warning: The inplace keyword in DataFrame.rename is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.rename(columns={'Surprise (%)': 'Surprise(%)'}, inplace=True)
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/yfinance/base.py:716: Pandas4Warning: The inplace keyword in DataFrame.rename is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.rename(columns={'Surprise (%)': 'Surprise(%)'}, inplace=True)
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/yfinance/base.py:716: Pandas4Warning: The inplace keyword in DataFrame.rename is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.rename(columns={'Surprise (%)': 'Surprise(%)'}, inplace=True)
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/yfinance/base.py:716: Pandas4Warning: The inplace keyword in DataFrame.rename is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.rename(columns={'Surprise (%)': 'Surprise(%)'}, inplace=True)
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/yfinance/base.py:716: Pandas4Warning: The inplace keyword in DataFrame.rename is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.rename(columns={'Surprise (%)': 'Surprise(%)'}, inplace=True)
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/yfinance/utils.py:568: Pandas4Warning: The inplace keyword in DataFrame.sort_index is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  quotes.sort_index(inplace=True)
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/yfinance/utils.py:514: Pandas4Warning: The inplace keyword in DataFrame.drop is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.drop(
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/yfinance/utils.py:518: Pandas4Warning: The inplace keyword in DataFrame.rename is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.rename(columns={
+[밸류에이션] KR · 2026-12-10 · FWD PER 중앙값 13.8
+  (목표가까지 = 목표주가가 지금 주가보다 몇 % 높은가 · 주가 위치 = 지금 주가가 목표주가보다 몇 % 낮은가 — 둘은 다른 숫자)
+  (FWD PER·목표가는 야후 — 기준 연도가 달라 한국 증권 앱과 다르다. 글에는 오른쪽 네이버 추정PER(올해 예상 이익)·네이버 컨센서스 목표가를 쓰고 출처를 '네이버 금융 컨센서스'로 밝힌다)
+  종목            FWD PER      목표가까지      주가 위치     52주고점 대비    애널 네이버추정PER   네이버목표가까지
+  SK하이닉스            2.4    +120.1%     -54.6%       -57.5%    39      3.6    +133.4%
+  삼성전자              2.5    +131.1%     -56.7%       -50.1%    36      4.1    +147.6%
+  기아                5.2     +55.4%     -35.6%       -53.8%    30      5.5     +57.6%
+  신한지주              6.9     +42.3%     -29.7%       -21.5%    22      7.5     +46.0%
+  현대차               6.9     +74.7%     -42.8%       -64.5%    32      8.4     +73.3%
+  KB금융              7.6     +40.3%     -28.7%       -21.2%    22      8.3     +43.2%
+  HD현대중공업           7.9    +130.5%     -56.6%       -65.4%    22     10.0    +112.3%
+  삼성생명             10.0     +31.8%     -24.1%       -45.7%    17     13.8     +26.1%
+  네이버              12.6     +64.2%     -39.1%       -45.9%    29     14.2     +77.5%
+  한화에어로스페이스        13.8     +79.3%     -44.2%       -56.4%    21     22.9     +66.7%
+  에이피알             14.6     +54.2%     -35.1%       -36.3%    26     20.9     +51.3%
+  카카오              17.9     +37.5%     -27.3%       -50.4%    26     27.5     +35.7%
+  삼성전기             19.2    +140.8%     -58.5%       -59.7%    27     43.2    +116.5%
+  셀트리온             27.6     +28.2%     -22.0%        -7.8%    22     37.3     +34.9%
+  삼성바이오로직스         31.5     +27.8%     -21.8%       -26.5%    28     37.1     +33.2%
+  알테오젠             32.6     +87.3%     -46.6%       -55.7%     8     45.7    +117.5%
+  한미반도체            37.5     +33.3%     -25.0%       -60.0%     7        -     +40.8%
+  LG에너지솔루션         49.7     +39.6%     -28.4%       -31.7%    29    -68.6     +49.3%
+  두산에너빌리티          52.2    +113.9%     -53.2%       -64.1%    22    116.3    +101.1%
+  (추정치 없음: 에코프로비엠, 레인보우로보틱스)
+
+[의견 변경] KR · 최근 7일 · 상향 0 하향 0 (의견 유지 0건은 뺐습니다)
+  야후는 한국 증권사 의견을 거의 주지 않습니다 — 0건은 '변경이 없었다'가 아니라 '자료가 없다'입니다(감사 F-106). 한국 목표가 변경은 뉴스·증권사 리포트에서 찾으십시오.
+
+[실적 일정] KR · 앞으로 21일
+  해당 기간에 예정된 코어 종목 실적이 없습니다.
+
+[한국 내부자 매수] 최근 7일 · 공시 15건을 열어 장내매수 7건
+  ※ 목록에서 15건만 나왔습니다(요청 40건) — 그 기간 공시가 그만큼이거나 목록 형식이 바뀐 것입니다.
+  변동 2026-12-10 (공시 2026-12-10) 대창              182,489,290원  조시영 (182,855주 @ 998)
+  변동 2026-12-10 (공시 2026-12-10) 대창              117,890,220원  서원 (116,148주 @ 1,015)
+  변동 2026-12-10 (공시 2026-12-10) KSS해운            18,987,800원  케이에스에스해운우리사주조합 (1,742주 @ 10,900)
+  변동 2026-12-10 (공시 2026-12-10) KSS해운            16,263,408원  케이에스에스해운우리사주조합 (1,552주 @ 10,479)
+  변동 2026-12-10 (공시 2026-12-10) KSS해운            10,256,020원  케이에스에스해운우리사주조합 (965주 @ 10,628)
+  변동 2026-12-10 (공시 2026-12-10) MDS스피어            3,155,140원  김재욱 (1,805주 @ 1,748)
+  변동 2026-12-10 (공시 2026-12-10) MDS스피어            2,546,028원  김재욱 (1,436주 @ 1,773)
+  ★ = 우리 코어 워치리스트 종목
+  장내매수만 담았습니다. 상속·증여·대여주식상환·스톡옵션 행사는 본인이 값을 치르고 산 것이 아니라 신호가 되지 않습니다.
+
+[업종 등락] 2026-12-10 · 업종 79개
+  오른 쪽
+    소프트웨어            +4.75%   76종목 중 상승  52 / 하락  16
+    창업투자             +4.36%   85종목 중 상승  25 / 하락  38
+    건강관리기술           +3.72%   13종목 중 상승  10 / 하락   3
+    IT서비스            +3.64%  119종목 중 상승  80 / 하락  36
+    통신장비             +3.48%   56종목 중 상승  36 / 하락  13
+    전자제품             +3.45%   15종목 중 상승  10 / 하락   4
+    전자장비와기기          +2.81%  104종목 중 상승  60 / 하락  39
+    반도체와반도체장비        +2.68%  174종목 중 상승 118 / 하락  52
+  내린 쪽
+    가구               -1.35%   11종목 중 상승   4 / 하락   6
+    문구류              -1.27%    1종목 중 상승   0 / 하락   1
+    카드               -1.26%    1종목 중 상승   0 / 하락   1
+    손해보험             -1.18%   12종목 중 상승   4 / 하락   8
+    부동산              -1.07%   29종목 중 상승  12 / 하락  15
+    전문소매             -0.98%    5종목 중 상승   1 / 하락   3
+    다각화된소비자서비스       -0.92%    1종목 중 상승   0 / 하락   1
+    종이와목재            -0.89%   14종목 중 상승   7 / 하락   7
+  업종 등락률만 보지 말고 그 안에서 몇 종목이 올랐는지 함께 보십시오. 한 종목이 끌어올린 업종과 여럿이 함께 오른 업종은 다릅니다.
+
+[미 거시] 최근 90일
+  미 10년물 국채금리           5.01  [2026-12-08 기준]  (+0.05) 기간 최저 4.84(2026-11-05) 최고 5.31(2026-10-05)
+  미 2년물 국채금리            4.83  [2026-12-08 기준]  (+0.20) 기간 최저 4.46(2026-11-05) 최고 4.92(2026-09-28)
+  장단기 금리차(10년-2년)       0.14  [2026-12-09 기준]  (-0.19) 기간 최저 0.14(2026-12-09) 최고 0.51(2026-10-07)
+  연방기금금리                3.88  [2026-11-01 기준]  (+0.13) 기간 최저 3.75(2026-09-01) 최고 3.88(2026-10-01)
+  미 소비자물가지수           337.48  [2026-10-01 기준]  (+1.18) 기간 최저 336.30(2026-09-01) 최고 337.48(2026-10-01)
+
+[한국은행 ECOS] 시장금리(일별) (817Y002, 주기 D)
+  20261209  CD(91일)                          3.41 연%  (+0.0)
+  20261209  CMA(수시형)                         2.68 연%  (+0.0)
+  20261209  CP(91일)                          3.97 연%  (+0.0)
+  20261208  KOFR(공시RFR)                     3.313 연%  (+0.077)
+  20261210  KORIBOR(12개월)                    3.97 연%  (-0.02)
+  20261210  KORIBOR(3개월)                     3.69 연%  (+0.0)
+  20261210  KORIBOR(6개월)                     3.98 연%  (-0.01)
+  20261209  MMF(7일)                          3.56 연%  (+0.0)
+  20261209  국고채(10년)                        3.776 연%  (-0.067)
+  20261209  국고채(1년)                         3.681 연%  (-0.014)
+  20261209  국고채(20년)                        3.915 연%  (-0.08)
+  20261209  국고채(2년)                         3.698 연%  (-0.028)
+  20261209  국고채(30년)                        3.891 연%  (-0.079)
+  20261209  국고채(3년)                          3.64 연%  (-0.042)
+
+[수급 엇갈림] 2026-12-10 · 반대 0종목 / 같은 방향 0종목
+
+[계절성] ^KS11 · 최근 20년
+   1월  평균  +1.11%  중앙  +1.76%  상승확률  58%  (n=19)
+   2월  평균  +1.13%  중앙  +1.20%  상승확률  65%  (n=20)
+   3월  평균  +0.74%  중앙  +1.89%  상승확률  65%  (n=20)
+   4월  평균  +4.26%  중앙  +2.86%  상승확률  70%  (n=20)
+   5월  평균  +1.86%  중앙  +1.57%  상승확률  55%  (n=20)
+   6월  평균  +0.04%  중앙  +0.18%  상승확률  55%  (n=20)
+   7월  평균  +0.98%  중앙  +1.94%  상승확률  65%  (n=20)
+   8월  평균  -1.35%  중앙  -0.65%  상승확률  40%  (n=20)
+   9월  평균  +0.39%  중앙  +0.66%  상승확률  65%  (n=20)
+  10월  평균  -1.47%  중앙  -1.58%  상승확률  45%  (n=20)
+  11월  평균  -0.08%  중앙  -1.41%  상승확률  45%  (n=20)
+  12월  평균  +1.89%  중앙  +2.17%  상승확률  53%  (n=19)  ←이번 달
+
