@@ -344,7 +344,8 @@ def hook_names(title: str) -> list[str]:
 # 4%뿐. 편당 개수 중앙값 14(p25 12). 우리 9/8 한국장은 6절, 소제목 30~35자였다.
 HEADING_MAX_CHARS = 32
 HEADING_MIN_CHARS = 6      # "1. 지금 숫자"(5자) 같은 슬라이드 라벨 — 드문 것이라 알려만 준다
-SECTION_FLOORS = {"시황": 8, "기준표": 5, "프리뷰": 10, "가이드": 5,   # 프리뷰 10: 2026-09-17 메인 글로 확대
+SECTION_FLOORS = {"시황": 6,   # 시황 6: 2026-12-10 이야기 하나로 묶는 구조(벤치마크 시황 60편 소제목 중앙값 7·p25 6)
+                  "기준표": 5, "프리뷰": 10, "가이드": 5,   # 프리뷰 10: 2026-09-17 메인 글로 확대
                   "주간 결산": 5, "다음 주 일정": 4,   # 주말 편성(2026-09-12)
                   "Guide": 5, "이벤트": 4,             # 유입 편성(2026-09-12): 영어 가이드·이벤트 글
                   "매거진": 4,                       # 두 번째 네이버 블로그(2026-09-13)
@@ -699,8 +700,9 @@ def collect_heading_issues(sections: list, kind: str | None = None,
     names = _configured_names() | set(names or ())
     floor = min_sections if min_sections is not None else SECTION_FLOORS.get(str(kind or ""))
     if floor and len(sections) < floor:
-        hint = (" 긴 절을 쪼개고 지수·업종·수급·주인공 종목·환율·유가·다음 거래일처럼 절마다 "
-                "하나만 말하세요(벤치마크 편당 소제목 중앙값 14개)." if kind == "시황" else "")
+        hint = (" 그날 이야기 하나를 무슨 일·왜·숫자로 본 뜻·내 돈과 한국장으로 나눠 절마다 하나만 말하고, "
+                "어제 확인·그 밖에 움직인 종목·금리와 유가·다음 거래일 절을 더하세요(벤치마크 시황 60편 소제목 중앙값 7개)."
+                if kind == "시황" else "")
         issues.append(f"절이 {len(sections)}개입니다 — {kind or '이 글'}은 {floor}개 이상 씁니다.{hint}")
     for index, section in enumerate(sections, start=1):
         bare = _HEADING_NUMBER.sub("", str(section.get("heading", ""))).strip()
@@ -743,6 +745,37 @@ def collect_heading_issues(sections: list, kind: str | None = None,
                              "슬라이드 라벨처럼 읽힙니다(벤치마크 4%). 그 절이 무슨 말을 하는지 드러나게 쓰십시오.")
     issues += heading_mix_issues(sections)   # 시황·Checkpoint 공통(2026-09-09 통합)
     return issues
+
+
+# 시황 한 편은 그날 이야기 하나다(2026-12-10). 종목마다 한 절씩 `○○는 N% 올랐습니다`로 이어 가면 날마다 같은
+# 종목 나열이 된다 — 소제목에 이름이 나오는 종목은 셋까지(주인공과 그 이야기에 필요한 종목), 나머지는 한 절에 묶는다.
+MAX_HEADING_STOCKS = 3
+_NAME_EDGE = r"(?<![가-힣A-Za-z0-9])"
+
+
+def roundup_issues(sections: list, price_data: dict | None) -> list[str]:
+    """시황 전용: 소제목에 이름이 나오는 종목(지수·원자재 제외)이 MAX_HEADING_STOCKS를 넘으면 막는다."""
+    stocks: dict[str, set[str]] = {}
+    for ticker, entry in ((price_data or {}).get("watchlist") or {}).items():
+        if any(c in str(ticker) for c in "=^"):
+            continue
+        names = {str(entry.get(k)).strip() for k in ("name", "name_en") if entry.get(k)}
+        names = {n for n in names if len(n) >= 2}
+        if names:
+            stocks[str(ticker)] = names
+    found: dict[str, str] = {}
+    for section in sections:
+        bare = _HEADING_NUMBER.sub("", str(section.get("heading", ""))).strip()
+        for ticker, names in stocks.items():
+            if ticker not in found and any(re.search(_NAME_EDGE + re.escape(n), bare) for n in names):
+                found[ticker] = bare
+    if len(found) <= MAX_HEADING_STOCKS:
+        return []
+    shown = " / ".join(list(found.values())[:6])
+    return [f"소제목에 이름이 나오는 종목이 {len(found)}개입니다({shown}) — 종목 나열입니다. 시황 한 편은 그날 이야기 하나입니다: "
+            f"주인공 이야기를 앞 절 서넛에 걸쳐 풀고(무슨 일·왜·숫자로 본 뜻·내 돈과 한국장), 소제목에 이름을 거는 종목은 "
+            f"{MAX_HEADING_STOCKS}개까지. 나머지 종목은 `그 밖에 움직인 종목` 같은 한 절에 묶고 movers_list 표 한 장으로 "
+            "보여 주세요(docs/editorial-style.md 「시황의 뼈대」)."]
 
 
 def heading_mix_issues(sections: list) -> list[str]:
@@ -845,6 +878,8 @@ def collect_issues(doc: dict, price_data: dict | None = None, *,
                 names.add(str(entry[key]).strip())
     issues += collect_heading_issues(ko.get("narrative") or [], kind=kind,
                                      min_sections=min_sections, notes_out=notes_out, names=names)
+    if kind == "시황":
+        issues += roundup_issues(ko.get("narrative") or [], price_data)
     return issues
 
 

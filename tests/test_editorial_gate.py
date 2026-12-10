@@ -73,11 +73,11 @@ class GateTest(unittest.TestCase):
 
     def test_numbered_title_and_thin_body_fail(self) -> None:
         issues, _ = self._run(_doc("대우건설 8.47% 급등, 삼성전기 5.78% 급락. 코스피가 0.58% 하락한 이유.",
-                                   _sections(6)))
+                                   _sections(5)))
         joined = "\n".join(issues)
         self.assertIn("제목·소제목 —", joined)
         self.assertIn("등락률이 둘 이상", joined)
-        self.assertIn("절이 6개", joined)
+        self.assertIn("절이 5개", joined)
         self.assertIn("시각자료 —", joined)
 
     def test_good_manuscript_passes_and_renders(self) -> None:
@@ -120,10 +120,10 @@ class PublishWarnsInsteadOfBlockingTest(unittest.TestCase):
 
     def test_style_issues_become_warnings(self) -> None:
         ko = {"title": "대우건설 8.47% 급등, 삼성전기 5.78% 급락. 코스피가 0.58% 하락한 이유.",
-              "narrative": _sections(6), "closing": {"body": ""}}
+              "narrative": _sections(5), "closing": {"body": ""}}
         warnings = publish_editorial._style_warnings(ko, None, PRICE)
         self.assertTrue(any("등락률이 둘 이상" in w for w in warnings))
-        self.assertTrue(any("8개 이상" in w for w in warnings))
+        self.assertTrue(any("6개 이상" in w for w in warnings))
 
     def test_section_photo_from_pool_and_dynamic_skip(self) -> None:
         narrative = [{"heading": "1. a", "body": "b", "photo": {"ticker": "005930"}},

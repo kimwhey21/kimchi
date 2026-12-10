@@ -16,9 +16,11 @@ def _doc(n: int, heading: str = "업종별 흐름") -> list:
 
 
 class DailyStructureTest(unittest.TestCase):
-    def test_six_sections_is_too_few(self) -> None:
-        issues = editorial_title.collect_heading_issues(_doc(6), kind="시황")
-        self.assertTrue(any("8개 이상" in i for i in issues), issues)
+    def test_five_sections_is_too_few(self) -> None:
+        # 2026-12-10: 하한 8 → 6(그날 이야기 하나로 묶는 구조, 벤치마크 시황 60편 소제목 중앙값 7)
+        issues = editorial_title.collect_heading_issues(_doc(5), kind="시황")
+        self.assertTrue(any("6개 이상" in i for i in issues), issues)
+        self.assertEqual(editorial_title.collect_heading_issues(_doc(6), kind="시황"), [])
 
     def test_ten_short_sections_pass(self) -> None:
         self.assertEqual(editorial_title.collect_heading_issues(_doc(10), kind="시황"), [])

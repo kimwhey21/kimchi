@@ -258,7 +258,7 @@ class UniversalRulesTest(unittest.TestCase):
         doc = {"title": "오늘 밤 미국장, 유가가 반도체를 흔들까?", "narrative": sections, "title_candidates": CANDS}
         self.assertTrue(any("10개 이상" in i for i in collect_issues(doc, kind="프리뷰")))   # 2026-09-17 확대
         self.assertEqual(collect_issues(doc, kind="이벤트"), [i for i in collect_issues(doc, kind="이벤트") if "개 이상" in i])
-        self.assertTrue(any("8개 이상" in i for i in collect_issues(doc, kind="시황")))
+        self.assertTrue(any("6개 이상" in i for i in collect_issues(doc, kind="시황")))   # 2026-12-10 8 → 6
         self.assertTrue(any("5개 이상" in i for i in collect_issues(doc, kind="기준표")))
         self.assertEqual(editorial_title.SECTION_FLOORS["가이드"], 5)
 

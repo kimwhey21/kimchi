@@ -30,6 +30,9 @@ _INSTITUTION = re.compile(
     r"증권|리포트|목표주가|투자의견|애널리스트|골드만|JP모건|모건스탠리|씨티|UBS|뱅크오브아메리카"
     r"|노무라|맥쿼리|HSBC|CLSA|바클레이즈|도이치|웰스파고|제프리스|베어드|번스타인|에버코어")
 MIN_REPEAT_CHARS = 15
+# 헤드라인만 보고 쓴 말(2026-12-10). 검색에 막힌 매체의 헤드라인은 단서일 뿐이다 — 원인·발언은 검색되는 매체에서 확인해
+# 그 매체를 출처로 쓴다(docs/routine_common.md 「턴을 아끼는 규칙」). '헤드라인에 따르면'은 확인하지 않았다는 고백이다.
+_HEADLINE_SOURCED = re.compile(r"헤드라인(?:에 따르면|으로는|에서는|만으로는|을 보면)")
 
 
 def previous_manuscript(market: str, date_str: str) -> dict | None:
@@ -147,6 +150,19 @@ def collect_issues(doc: dict, previous: dict | None = None,
     b_issues, b_notes = feature_checks.beginner_issues(text)
     issues += b_issues
     notes += b_notes
+    # 시황의 초보자 설명은 본문 절에 둔다(2026-12-10) — 인사이트에만 있으면 본문의 VIX·금리차·시간외 같은 말이
+    # 풀리지 않은 채 지나간다. 본문에 설명이 필요한 말이 셋 이상이면 본문 절 하나에 '초보자 설명:' 문단.
+    narrative = " ".join(str(s.get("body", "")) for s in ko.get("narrative") or [])
+    if not b_issues and "초보자" not in narrative and not is_rewrite:
+        used = [w for w in feature_checks.JARGON_IN_BODY if w in narrative]
+        if len(used) >= 3:
+            issues.append(f"초보자 설명이 본문 절에 없습니다(인사이트에만 있음) — 본문에 {', '.join(used[:6])}이(가) 나옵니다. "
+                          "그날 이야기를 따라가는 데 꼭 필요한 말 하나를 그 말이 처음 나오는 본문 절에서 '초보자 설명:' 문단으로 푸세요.")
+    for sentence in re.split(r"(?<=[.!?])\s+", re.sub(r"<[^>]+>", "", text)):
+        if _HEADLINE_SOURCED.search(sentence):
+            issues.append(f"헤드라인만 보고 쓴 문장입니다 — '{sentence.strip()[:60]}'. 막힌 매체의 헤드라인은 단서입니다: "
+                          "검색되는 매체에서 같은 사실을 확인해 그 매체를 출처로 쓰고, 확인하지 못하면 쓰지 않습니다.")
+            break
     issues += feature_checks.position_issues(text)
 
     # 4. 증권사·기관 견해 한 건 (옛 글 재작성은 새 조사가 없을 수 있어 참고만)
