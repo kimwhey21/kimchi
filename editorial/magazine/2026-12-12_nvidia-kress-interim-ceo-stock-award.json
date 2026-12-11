@@ -1,0 +1,148 @@
+{
+ "kind": "feature",
+ "series": "매거진",
+ "group": "기업과 기술",
+ "date": "2026-12-12",
+ "slug": "nvidia-kress-interim-ceo-stock-award",
+ "radar_origin": "Fortune: Could Nvidia CFO’s $20 million stock award redefine interim CEO pay?",
+ "featured_photo": {
+  "url": "https://images.unsplash.com/photo-1431540015161-0bf868a2d407?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDQzMzk2fDB8MXxzZWFyY2h8Mnx8ZW1wdHklMjBib2FyZHJvb20lMjB0YWJsZXxlbnwwfDB8fHwxNzk3MDA5MDIzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "unsplash_id": "GWe0dlVD9e0",
+  "credit": "Unsplash / Benjamin Child"
+ },
+ "sources": [
+  {
+   "name": "언유주얼 웨일즈",
+   "title": "Nvidia CFO Colette Kress Gets $20 Million in Stock for 11 Days as Interim CEO (2026-12)",
+   "url": "https://unusualwhales.com/news/nvidia-kress-20-million-interim-ceo-retention-awards-sec"
+  },
+  {
+   "name": "포춘",
+   "title": "Nvidia CFO Colette Kress takes over as interim CEO, but the succession question remains (2026-11-13)",
+   "url": "https://fortune.com/2026/11/13/nvidia-cfo-colette-kress-takes-over-as-interim-ceobut-the-succession-question-remains/"
+  }
+ ],
+ "tags": [
+  "엔비디아",
+  "콜레트크레스",
+  "임시CEO보수",
+  "주식보상"
+ ],
+ "ko": {
+  "title": "엔비디아 임시 CEO 11일 보상, 일당일까 붙잡는 값일까",
+  "search_phrase": "",
+  "narrative": [
+   {
+    "heading": "",
+    "body": "11일 일하고 받은 돈이 2천만 달러라면, 하루 일당이 얼마인지 따지고 싶어집니다.\n엔비디아의 최고재무책임자 콜레트 크레스는 지난달 임시 최고경영자를 맡았고, 그 대가로 회사 주식 2천만 달러어치를 받습니다.\n같은 보고서에는 정작 원래 최고경영자의 보수를 사실상 없애는 내용도 들어 있습니다.\n이 돈은 일당일까요, 붙잡아 두는 값일까요?"
+   },
+   {
+    "heading": "임시 CEO는 어떻게 11일을 일했나",
+    "body": "언유주얼 웨일즈는 미국 증권거래위원회(SEC)에 낸 서류를 바탕으로 이렇게 정리했습니다.\n젠슨 황이 11월 11일 사임하자 크레스가 회사를 이끌었고, 이사회가 11월 22일 황을 복귀시키면서 임시 체제가 끝났습니다.\n포춘은 크레스가 임시 최고경영자를 맡으면서도 재무 책임자 자리를 그대로 유지한다고 전했습니다.\n한 사람이 두 자리를 함께 맡은 11일이었습니다."
+   },
+   {
+    "heading": "2천만 달러는 현금이 아닙니다",
+    "body": "서류에 적힌 보상은 양도제한조건부 주식(RSU)입니다.\nRSU는 지금 주식을 주는 것이 아니라, 정해진 조건을 채우면 나중에 주식으로 바꿔 주겠다는 약속입니다.\n그 목표 가치가 2천만 달러이고, 현금은 별도로 25만 달러의 수당이 나옵니다.\n목표 가치란 지급 시점의 주가가 달라지면 실제 금액도 달라진다는 말입니다."
+   },
+   {
+    "heading": "그런데 1,500만 달러가 더 있습니다",
+    "body": "크레스는 임시 CEO 보상과 별개로 1,500만 달러 규모의 유지(리텐션) 보상도 받습니다.\n상업 총괄, 운영 총괄, 법무 책임자 등 다른 임원 세 명도 같은 금액을 받습니다.\n언유주얼 웨일즈는 이를 합쳐 네 명에게 6,000만 달러, 크레스 개인으로는 3,500만 달러라고 계산했습니다.\n보상위원회가 12월 7일 승인했고 지급은 이튿날 시작됐습니다.\n주식은 분기마다 나뉘어 2년에 걸쳐 확정되는데, 임원이 회사에 남아 있어야 합니다.\n엔비디아는 격동의 한 달 뒤 경영진의 연속성을 지키려는 조치라고 설명했습니다."
+   },
+   {
+    "heading": "황의 연봉은 1달러가 됩니다",
+    "body": "같은 서류에서 황의 보수는 거의 없는 수준으로 줄었습니다.\n황은 2028 회계연도까지 연봉 1달러를 받고, 현금 상여와 새 주식 보상은 받지 않기로 했습니다.\n또 11월의 사임 때문에 아직 확정되지 않은 주식 약 1억 8,900만 달러어치를 잃은 것으로 보도됐습니다.\n한쪽은 붙잡기 위해 늘리고, 한쪽은 책임을 지는 뜻으로 줄인 셈입니다."
+   },
+   {
+    "heading": "주주는 이 숫자를 어떻게 읽을까",
+    "body": "포춘에 인용된 임원 채용 전문가 스콧 시먼스는 크레스를 이렇게 평가했습니다.\n“very much the right interim CEO”\n13년째 재무 책임자인 크레스가 회사 이야기를 처음부터 끝까지 안다는 것이 이유였습니다.\n주주가 볼 것은 두 가지입니다. 이 보상이 사람을 붙잡는 값으로 합당한지, 그리고 임원 네 명에게 몰린 6,000만 달러가 앞으로 발행될 주식 수에 얼마나 부담이 되는지입니다.\n내가 가진 회사가 위기 때 누구에게 얼마를 약속하는지, 주주총회 안건을 열어 본 적 있으신가요?"
+   }
+  ],
+  "title_candidates": [
+   "엔비디아 임시 CEO 11일 보상, 일당일까 붙잡는 값일까",
+   "엔비디아 임원 네 명 6천만 달러, 주주가 확인할 것 둘",
+   "엔비디아 황의 연봉 1달러, 임원 보상은 왜 늘었을까"
+  ]
+ },
+ "evidence": [
+  {
+   "claim": "11일 일하고 받은 돈이 2천만 달러라면",
+   "url": "https://unusualwhales.com/news/nvidia-kress-20-million-interim-ceo-retention-awards-sec",
+   "original": "Nvidia's chief financial officer, Colette Kress, is being paid $20 million in stock for the 11 days she spent as interim CEO in November, according to an SEC filing."
+  },
+  {
+   "claim": "주식 2천만 달러어치를 받습니다",
+   "url": "https://unusualwhales.com/news/nvidia-kress-20-million-interim-ceo-retention-awards-sec",
+   "original": "Nvidia's chief financial officer, Colette Kress, is being paid $20 million in stock for the 11 days she spent as interim CEO in November, according to an SEC filing."
+  },
+  {
+   "claim": "11월 11일 사임하자 크레스가 회사를 이끌었고, 이사회가 11월 22일 황을 복귀시키면서",
+   "url": "https://unusualwhales.com/news/nvidia-kress-20-million-interim-ceo-retention-awards-sec",
+   "original": "Kress stepped in when Jensen Huang resigned on November 11, and ran the company until the board reinstated him on November 22."
+  },
+  {
+   "claim": "11일이었습니다",
+   "url": "https://unusualwhales.com/news/nvidia-kress-20-million-interim-ceo-retention-awards-sec",
+   "original": "Nvidia's chief financial officer, Colette Kress, is being paid $20 million in stock for the 11 days she spent as interim CEO in November, according to an SEC filing."
+  },
+  {
+   "claim": "목표 가치가 2천만 달러이고, 현금은 별도로 25만 달러의 수당이 나옵니다",
+   "url": "https://unusualwhales.com/news/nvidia-kress-20-million-interim-ceo-retention-awards-sec",
+   "original": "The $20 million award is in restricted stock units with a target value of $20 million, granted for what the filing calls her significant interim CEO responsibilities. She also receives a $250,000 cash stipend for the stint."
+  },
+  {
+   "claim": "1,500만 달러 규모의 유지(리텐션) 보상",
+   "url": "https://unusualwhales.com/news/nvidia-kress-20-million-interim-ceo-retention-awards-sec",
+   "original": "On top of the interim CEO award, Kress receives a retention award of restricted stock units with a target value of $15 million."
+  },
+  {
+   "claim": "다른 임원 세 명도 같은 금액을 받습니다",
+   "url": "https://unusualwhales.com/news/nvidia-kress-20-million-interim-ceo-retention-awards-sec",
+   "original": "Three other top executives get the same $15 million retention award: chief commercial officer Nicholas Parker, executive vice president of operations Debora Shoquist, and general counsel and secretary Timothy S. Teter."
+  },
+  {
+   "claim": "네 명에게 6,000만 달러, 크레스 개인으로는 3,500만 달러라고 계산했습니다",
+   "url": "https://unusualwhales.com/news/nvidia-kress-20-million-interim-ceo-retention-awards-sec",
+   "original": "That is $60 million of retention stock across the four executives, and $35 million in total target-value awards for Kress."
+  },
+  {
+   "claim": "12월 7일 승인했고 지급은 이튿날 시작됐습니다",
+   "url": "https://unusualwhales.com/news/nvidia-kress-20-million-interim-ceo-retention-awards-sec",
+   "original": "The compensation committee approved the changes on December 7. The grants took effect December 8 and vest quarterly over two years, as long as each executive stays at the company."
+  },
+  {
+   "claim": "2년에 걸쳐 확정되는데",
+   "url": "https://unusualwhales.com/news/nvidia-kress-20-million-interim-ceo-retention-awards-sec",
+   "original": "The grants took effect December 8 and vest quarterly over two years, as long as each executive stays at the company."
+  },
+  {
+   "claim": "2028 회계연도까지 연봉 1달러를 받고",
+   "url": "https://unusualwhales.com/news/nvidia-kress-20-million-interim-ceo-retention-awards-sec",
+   "original": "Huang agreed to a $1 annual salary through fiscal 2028, with no cash bonus and no new stock awards, and his November resignation cost him roughly $189 million in unvested stock awards."
+  },
+  {
+   "claim": "약 1억 8,900만 달러어치를 잃은 것으로",
+   "url": "https://unusualwhales.com/news/nvidia-kress-20-million-interim-ceo-retention-awards-sec",
+   "original": "Huang agreed to a $1 annual salary through fiscal 2028, with no cash bonus and no new stock awards, and his November resignation cost him roughly $189 million in unvested stock awards."
+  },
+  {
+   "claim": "very much the right interim CEO",
+   "url": "https://fortune.com/2026/11/13/nvidia-cfo-colette-kress-takes-over-as-interim-ceobut-the-succession-question-remains/",
+   "original": "Kress is “very much the right interim CEO,” Scott W. Simmons, co-managing partner of executive search firm Crist Kolder Associates, told me."
+  },
+  {
+   "claim": "13년째 재무 책임자인 크레스",
+   "url": "https://fortune.com/2026/11/13/nvidia-cfo-colette-kress-takes-over-as-interim-ceobut-the-succession-question-remains/",
+   "original": "As CFO for 13 years, she knows the company’s story “front and back” and is a highly respected spokesperson with credibility among investors, Simmons said."
+  },
+  {
+   "claim": "임시 최고경영자를 맡으면서도 재무 책임자 자리를 그대로 유지한다고",
+   "url": "https://fortune.com/2026/11/13/nvidia-cfo-colette-kress-takes-over-as-interim-ceobut-the-succession-question-remains/",
+   "original": "Kress will continue serving as finance chief while taking the helm of Nvidia."
+  },
+  {
+   "claim": "6,000만 달러가 앞으로 발행될 주식 수에",
+   "url": "https://unusualwhales.com/news/nvidia-kress-20-million-interim-ceo-retention-awards-sec",
+   "original": "That is $60 million of retention stock across the four executives, and $35 million in total target-value awards for Kress."
+  }
+ ]
+}
