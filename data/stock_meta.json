@@ -4452,10 +4452,14 @@
 "web": "www.daiyangmetal.co.kr"
 },
 "0091L0": {
-"corp": null,
-"en": "",
-"name": "",
-"pref": false
+"corp": "01795859",
+"en": "ENKI WhiteHat Co., Ltd.",
+"founded": "2016",
+"industry": "Software & game publishing",
+"ksic": "58222",
+"name": "ENKI WhiteHat",
+"pref": false,
+"web": "www.enki.co.kr"
 },
 "0091W0": {
 "corp": "01945339",
