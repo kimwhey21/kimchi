@@ -1,8 +1,8 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "window": "3개월",
- "total_clicks": 23,
- "total_impressions": 3560,
+ "total_clicks": 22,
+ "total_impressions": null,
  "queries": [
   {
    "query": "kospi vs kosdaq",
@@ -21,16 +21,16 @@
   {
    "query": "englishdart",
    "clicks": 0,
-   "impressions": 16,
+   "impressions": 14,
    "ctr": 0.0,
-   "position": 6.2
+   "position": 6.1
   },
   {
    "query": "kospi trading hours",
    "clicks": 0,
-   "impressions": 14,
+   "impressions": 13,
    "ctr": 0.0,
-   "position": 65.9
+   "position": 65.6
   },
   {
    "query": "krx 애프터마켓 거래대금 1조 붕괴 원인과 대체거래소 비교",
@@ -194,13 +194,6 @@
    "position": 17.5
   },
   {
-   "query": "korean brokerage account",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0.0,
-   "position": 26.0
-  },
-  {
    "query": "how to buy korean stock in us",
    "clicks": 0,
    "impressions": 2,
@@ -334,21 +327,7 @@
    "position": 3.0
   },
   {
-   "query": "krx trading hours extension",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0.0,
-   "position": 4.0
-  },
-  {
    "query": "ist die liste vollständig?",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0.0,
-   "position": 5.0
-  },
-  {
-   "query": "kosdaq kospi difference",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0.0,
@@ -521,6 +500,13 @@
    "impressions": 1,
    "ctr": 0.0,
    "position": 39.0
+  },
+  {
+   "query": "korean brokerage account",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0.0,
+   "position": 40.0
   },
   {
    "query": "krx regular trading hours 09:00 15:30",
