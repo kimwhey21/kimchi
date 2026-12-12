@@ -1,0 +1,163 @@
+{
+ "kind": "feature",
+ "series": "매거진",
+ "group": "기업과 기술",
+ "date": "2026-12-13",
+ "slug": "trump-accounts-anthropic-gift",
+ "radar_origin": "이데일리 (구글뉴스 경유 — RSS 연결 거부): 앤스로픽 공동창업자, 美 어린이 2000만명에게 주식 쏜다...3.3조원 규모 - 마켓인",
+ "featured_photo": {
+  "url": "https://images.unsplash.com/photo-1579900543017-901ed8c97351?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDQzMzk2fDB8MXxzZWFyY2h8Mnx8Y2hpbGQlMjBzYXZpbmclMjBjb2luc3xlbnwwfDB8fHwxNzk3MDk1NDIxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "unsplash_id": "d3L6mElUk9U",
+  "credit": "Unsplash / Andriyko Podilnyk"
+ },
+ "sources": [
+  {
+   "name": "아시아경제",
+   "title": "앤스로픽 공동창업자, 2000만명 어린이 대상 3조 기부…\"AI 혜택 모두가 누려야\"",
+   "url": "https://view.asiae.co.kr/article/2026121213261968072"
+  },
+  {
+   "name": "로이터",
+   "title": "Anthropic's Tom Brown plans to donate to Trump's investment accounts for kids, source says",
+   "url": "https://www.thestandard.com.hk/world/article/349189/Anthropics-Tom-Brown-plans-to-donate-to-Trumps-investment-accounts-for-kids-source-says"
+  },
+  {
+   "name": "NBC뉴스",
+   "title": "Dells' billions donation to Trump accounts",
+   "url": "https://www.nbcnews.com/business/business-news/dells-billions-donation-trump-accounts-rcna246946"
+  }
+ ],
+ "tags": [
+  "트럼프계좌앤트로픽",
+  "톰브라운",
+  "트럼프계좌",
+  "어린이투자계좌"
+ ],
+ "ko": {
+  "title": "트럼프 계좌 앤트로픽 주식, 2천만 아이에게 무엇을 남길까",
+  "search_phrase": "트럼프 계좌 앤트로픽",
+  "title_candidates": [
+   "트럼프 계좌 앤트로픽 주식, 2천만 아이에게 무엇을 남길까",
+   "트럼프 계좌 앤트로픽 주식 선물, 부모가 확인할 것 셋",
+   "트럼프 계좌 앤트로픽 기부, 3조원에 숨은 한 가지 조건"
+  ],
+  "narrative": [
+   {
+    "heading": "",
+    "body": "나눠 주는 쪽은 회사의 공동창업자이고, 받는 쪽은 아직 글도 읽지 못하는 아이들입니다.\n앤트로픽의 공동창업자 톰 브라운(Tom Brown)이 부인과 함께 자기 회사 주식을 미국 어린이 2000만 명에게 기부한다고 밝혔습니다. 대상은 2022~2026년에 태어난 모든 미국 아동입니다.\n방법은 트럼프 계좌(Trump Accounts)입니다. 미국 정부가 어린이 이름으로 열어 주는 투자 계좌입니다.\n그렇다면 주식을 받은 아이에게 실제로 무엇이 남을까요?"
+   },
+   {
+    "heading": "3조 원 선물의 값은 주가가 정합니다",
+    "body": "아시아경제는 최근 상장한 앤트로픽 주식의 전날 종가 116.2달러를 기준으로, 기부 액수를 약 23억 2400만 달러, 한국 돈으로 3조 1000억 원쯤이라고 계산했습니다.\n주식으로 건네는 선물이라서 값은 주가가 움직이는 만큼 달라집니다. 이 숫자는 하루치 종가로 잰 값입니다.\n브라운은 기부의 취지를 이렇게 설명했습니다.\n“우리는 인공지능(AI) 기술이 경제 성장을 촉진하고 질병을 치료하며 다음 세대에 새로운 문을 열어줄 잠재력이 있다고 믿는다.”\n이어 “모든 미국인이 이 기술의 혜택을 누려야 한다”고 말했습니다."
+   },
+   {
+    "heading": "정부가 연 계좌에 기업인들이 줄을 섭니다",
+    "body": "로이터에 따르면 미국 재무장관 스콧 베선트는 CNBC 인터뷰에서 앤트로픽 창업자 한 명이 앞으로 몇 주 안에 이 프로그램에 기부할 것이라고 말했습니다.\n트럼프 계좌는 2025년부터 2028년 사이에 태어난 미국 시민권자 아이에게 정부가 1,000달러를 넣어 주는 투자 계좌입니다.\n델 부부(Michael and Susan Dell)는 이미 62.5억 달러를 약속했습니다. 정부 지원금 1,000달러를 받지 못한 아이들 약 2500만 명의 계좌에 250달러씩 넣는 계획입니다.\n수전 델은 백악관에서 트럼프 대통령 곁에 서서 이렇게 말했습니다.\n“우리가 할 수 있는 가장 큰 투자는 아이들에 대한 투자입니다.”"
+   },
+   {
+    "heading": "아이는 열여덟 살까지 꺼내 쓰지 못합니다",
+    "body": "델 부부의 기부를 전하며 NBC뉴스가 정리한 규칙으로는, 계좌의 돈은 아이가 열여덟 살이 될 때까지 인출할 수 없습니다.\n그 전까지 해마다 5,000달러까지 추가로 넣을 수 있습니다.\n투자 대상은 S&P 500 같은 미국 주가지수를 따라가는 저비용 지수펀드나 ETF로 제한됩니다. 지수펀드는 특정 지수를 그대로 따라가도록 만든 펀드입니다.\n그렇다면 브라운이 건네는 개별 회사 주식은 이 규칙 안에서 어떻게 담길까요?\n확인한 기사들에는 그 방식이 나와 있지 않습니다. 기부하는 주식 수도 적혀 있지 않습니다."
+   },
+   {
+    "heading": "기부 뒤에는 할아버지 이야기가 있었습니다",
+    "body": "브라운은 자동차 영업사원으로 다섯 자녀를 키운 할아버지를 언급하며, 당시 이런 기부 프로그램이 있었다면 큰 의미가 있었을 것이라고 덧붙였습니다.\n모든 아이가 태어날 때부터 미국의 미래와 경제적 이해관계로 묶이는 것을 그는 트럼프 계좌의 장점으로 꼽았습니다.\n다른 경영자들에게도 기부에 동참하라고 촉구했습니다."
+   },
+   {
+    "heading": "받는 아이에게 남는 것은 현금이 아닙니다",
+    "body": "열여덟 살까지 꺼낼 수 없는 계좌, 그 안에서 주가를 따라 오르내리는 회사의 지분, 그리고 주식이 계좌에 어떻게 담기는지 아직 확인되지 않은 규칙입니다.\n상장한 지 얼마 안 된 회사의 주식은 거래 이력이 짧아, 값이 어디에서 안정될지 가늠할 자료가 적습니다.\n그 주식이 열여덟 해 뒤 아이에게 선물이 될지는 앤트로픽의 주가가 정합니다.\n아이에게 가장 오래 남는 것은 주식 숫자일까요, 처음으로 투자 계좌를 갖는다는 경험일까요?"
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "claim": "2000만 명에게 기부한다고",
+   "url": "https://view.asiae.co.kr/article/2026121213261968072",
+   "original": "11일(현지시간) 브라운 최고연산책임자(CCO)는 사회관계망서비스(SNS) 엑스(X·옛 트위터)를 통해 부인과 함께 2000만명에 달하는 미국 어린이들에게 부부 소유의 앤스로픽 주식을 기부한다고 밝혔다."
+  },
+  {
+   "claim": "2022~2026년",
+   "url": "https://view.asiae.co.kr/article/2026121213261968072",
+   "original": "기부 대상은 2022~2026년에 출생한 모든 미국 아동이다."
+  },
+  {
+   "claim": "116.2달러",
+   "url": "https://view.asiae.co.kr/article/2026121213261968072",
+   "original": "최근 상장한 앤스로픽 주식의 전일 종가(116.2달러)를 기준으로 하면 기부 액수는 약 23억 2400만달러(약 3조 1000억원)에 달한다."
+  },
+  {
+   "claim": "3조 원 선물",
+   "url": "https://view.asiae.co.kr/article/2026121213261968072",
+   "original": "최근 상장한 앤스로픽 주식의 전일 종가(116.2달러)를 기준으로 하면 기부 액수는 약 23억 2400만달러(약 3조 1000억원)에 달한다."
+  },
+  {
+   "claim": "이 숫자는 하루치 종가",
+   "url": "https://view.asiae.co.kr/article/2026121213261968072",
+   "original": "최근 상장한 앤스로픽 주식의 전일 종가(116.2달러)를 기준으로 하면 기부 액수는 약 23억 2400만달러(약 3조 1000억원)에 달한다."
+  },
+  {
+   "claim": "우리는 인공지능(AI) 기술이 경제 성장을 촉진하고 질병을 치료하며 다음 세대에 새로운 문을 열어줄 잠재력이 있다고 믿는다",
+   "url": "https://view.asiae.co.kr/article/2026121213261968072",
+   "original": "브라운 CCO는 \"우리는 인공지능(AI) 기술이 경제 성장을 촉진하고 질병을 치료하며 다음 세대에 새로운 문을 열어줄 잠재력이 있다고 믿는다\"라며 \"모든 미국인이 이 기술의 혜택을 누려야 한다\"라고 이번 기부의 취지를 설명했다."
+  },
+  {
+   "claim": "모든 미국인이 이 기술의 혜택을 누려야 한다",
+   "url": "https://view.asiae.co.kr/article/2026121213261968072",
+   "original": "브라운 CCO는 \"우리는 인공지능(AI) 기술이 경제 성장을 촉진하고 질병을 치료하며 다음 세대에 새로운 문을 열어줄 잠재력이 있다고 믿는다\"라며 \"모든 미국인이 이 기술의 혜택을 누려야 한다\"라고 이번 기부의 취지를 설명했다."
+  },
+  {
+   "claim": "앞으로 몇 주 안에",
+   "url": "https://www.thestandard.com.hk/world/article/349189/Anthropics-Tom-Brown-plans-to-donate-to-Trumps-investment-accounts-for-kids-source-says",
+   "original": "US Treasury Secretary Scott Bessent separately said in an interview with CNBC on Friday that an Anthropic founder would donate to the program \"over the next few weeks,\" without naming Brown."
+  },
+  {
+   "claim": "2025년부터 2028년 사이",
+   "url": "https://www.thestandard.com.hk/world/article/349189/Anthropics-Tom-Brown-plans-to-donate-to-Trumps-investment-accounts-for-kids-source-says",
+   "original": "Trump Accounts provide government-funded investment accounts of $1,000 to US citizens born between 2025 and 2028."
+  },
+  {
+   "claim": "1,000달러를 넣어 주는",
+   "url": "https://www.thestandard.com.hk/world/article/349189/Anthropics-Tom-Brown-plans-to-donate-to-Trumps-investment-accounts-for-kids-source-says",
+   "original": "Trump Accounts provide government-funded investment accounts of $1,000 to US citizens born between 2025 and 2028."
+  },
+  {
+   "claim": "62.5억 달러",
+   "url": "https://www.nbcnews.com/business/business-news/dells-billions-donation-trump-accounts-rcna246946",
+   "original": "Tech billionaires Michael and Susan Dell announced Tuesday that they are pledging $6.25 billion to create some 25 million additional \"Trump Accounts\" for children across the country."
+  },
+  {
+   "claim": "약 2500만 명",
+   "url": "https://www.nbcnews.com/business/business-news/dells-billions-donation-trump-accounts-rcna246946",
+   "original": "Tech billionaires Michael and Susan Dell announced Tuesday that they are pledging $6.25 billion to create some 25 million additional \"Trump Accounts\" for children across the country."
+  },
+  {
+   "claim": "250달러씩",
+   "url": "https://www.nbcnews.com/business/business-news/dells-billions-donation-trump-accounts-rcna246946",
+   "original": "These accounts will be seeded with $250 each, and available for children who missed the eligibility cutoff for the $1,000 federally funded \"Trump Accounts\" for babies born after Jan. 1, 2025."
+  },
+  {
+   "claim": "정부 지원금 1,000달러를 받지 못한",
+   "url": "https://www.nbcnews.com/business/business-news/dells-billions-donation-trump-accounts-rcna246946",
+   "original": "These accounts will be seeded with $250 each, and available for children who missed the eligibility cutoff for the $1,000 federally funded \"Trump Accounts\" for babies born after Jan. 1, 2025."
+  },
+  {
+   "claim": "우리가 할 수 있는 가장 큰 투자는 아이들에 대한 투자입니다",
+   "url": "https://www.nbcnews.com/business/business-news/dells-billions-donation-trump-accounts-rcna246946",
+   "original": "\"The greatest investment that we could possibly make is in children,\" Susan Dell said alongside President Donald Trump at the White House."
+  },
+  {
+   "claim": "열여덟 살이 될 때까지 인출할 수 없습니다",
+   "url": "https://www.nbcnews.com/business/business-news/dells-billions-donation-trump-accounts-rcna246946",
+   "original": "Withdrawals from the accounts are not permitted until the children reach that age."
+  },
+  {
+   "claim": "5,000달러까지",
+   "url": "https://www.nbcnews.com/business/business-news/dells-billions-donation-trump-accounts-rcna246946",
+   "original": "Those accounts will also be eligible for additional contributions of up to $5,000 per year until the beneficiary child reaches age 18."
+  },
+  {
+   "claim": "S&P 500",
+   "url": "https://www.nbcnews.com/business/business-news/dells-billions-donation-trump-accounts-rcna246946",
+   "original": "Trump accounts can be invested only in low-cost index funds or ETFs that either mirror the S&P 500 or \"another American stock index,\" according to the White House Council of Economic Advisers."
+  }
+ ]
+}

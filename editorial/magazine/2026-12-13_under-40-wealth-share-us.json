@@ -1,0 +1,199 @@
+{
+ "kind": "feature",
+ "series": "매거진",
+ "group": "돈의 상식",
+ "date": "2026-12-13",
+ "slug": "under-40-wealth-share-us",
+ "radar_origin": "24/7 Wall St.: The Silent Generation Held 80.1% of U.S. Household Wealth in 1989. Now It Holds 10.7%",
+ "featured_photo": {
+  "url": "https://images.unsplash.com/flagged/photo-1564767609342-620cb19b2357?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDQzMzk2fDB8MXxzZWFyY2h8MXx8eW91bmclMjBhZHVsdCUyMGFwYXJ0bWVudCUyMGtleXN8ZW58MHwwfHx8MTc5NzA5NTQyOHww&ixlib=rb-4.1.0&q=80&w=1080",
+  "unsplash_id": "jJnZg7vBfMs",
+  "credit": "Unsplash / Maria Ziegler"
+ },
+ "sources": [
+  {
+   "name": "24/7 월스트리트",
+   "title": "Americans 55 to 69 Hold 41% of U.S. Household Wealth. Those Under 40 Hold 6.5%",
+   "url": "https://247wallst.com/personal-finance/2026/11/13/americans-55-to-69-hold-41-of-u-s-household-wealth-those-under-40-hold-6-5/"
+  },
+  {
+   "name": "퓨리서치센터",
+   "title": "Are Baby Boomers wealthier than previous generations of older adults?",
+   "url": "https://www.pewresearch.org/short-reads/2026/02/11/are-baby-boomers-wealthier-than-previous-generations-of-older-adults/"
+  }
+ ],
+ "tags": [
+  "세대별자산",
+  "미국가계자산",
+  "순자산",
+  "베이비붐세대"
+ ],
+ "ko": {
+  "title": "마흔 살 아래는 왜 미국 가계 자산의 6.5%뿐일까",
+  "search_phrase": "",
+  "title_candidates": [
+   "마흔 살 아래는 왜 미국 가계 자산의 6.5%뿐일까",
+   "미국 부의 41%는 55~69세 몫, 젊은 쪽은 왜 못 따라잡을까",
+   "자산 74.6%를 쥔 55세 이상, 젊은 세대의 몫은 어디로 갔나"
+  ],
+  "narrative": [
+   {
+    "heading": "",
+    "body": "미국에서 마흔 살 아래 가구가 가진 재산은 전체의 6.5%입니다. 55세에서 69세는 41%를 쥐고 있습니다.\n연방준비제도(Fed)의 분배 금융계정(DFA, Distributional Financial Accounts)을 인용한 24/7 월스트리트 보도입니다. 2026년 2분기 가계 순자산을 나이대별로 나눈 값입니다.\n젊으면 적게 갖는 게 당연하다고 넘기기 쉽습니다. 그런데 이 격차는 나이 때문일까요, 세대가 달라서일까요?"
+   },
+   {
+    "heading": "70세 이상의 몫은 계속 커져 왔습니다",
+    "body": "나이대별 몫을 줄 세우면 55~69세가 41%, 70세 이상이 33.6%, 40~54세가 19%, 마흔 살 아래가 6.5%입니다.\n70세 이상의 몫은 1년 사이 1.7%포인트 늘어 가장 크게 움직인 나이대였고, 1989년 3분기에는 18.9%였습니다.\n24/7 월스트리트는 그 대부분을 베이비붐 세대로 설명합니다. 가장 큰 세대가 69세를 넘어 가장 나이 많은 구간으로 재산을 가지고 올라갔다는 것입니다.\n55세 이상을 합치면 74.6%입니다. 젊은 쪽의 6.5%와 나란히 놓으면 격차가 한눈에 보입니다."
+   },
+   {
+    "heading": "마흔 살 아래는 빚이 순자산에서 먼저 빠집니다",
+    "body": "순자산은 가진 것에서 빚을 뺀 값입니다. 24/7 월스트리트는 마흔 살 아래 가구가 가진 것에 비해 빚이 가장 많다고 짚었습니다.\n40~54세는 집값을 갚아 가며 자녀 교육비도 내는 때이고, 55~69세는 30년 이상 주택담보대출을 갚고 은퇴 계좌에 쌓아 온 사람들이 많은 구간입니다.\n은퇴 계좌만 봐도 55~69세가 확정기여형 은퇴 자금과 연금의 49.5%를 갖고 있습니다.\n확정기여형은 401(k)처럼 월급에서 떼어 넣는 계좌입니다. 오랜 납입과 회사 지원금이 복리로 불어나 은퇴 직전 세대에 모입니다."
+   },
+   {
+    "heading": "같은 나이로 맞춰 보면 질문이 달라집니다",
+    "body": "나이 효과와 세대 효과를 가르려면 같은 나이를 시대별로 비교해야 합니다. 퓨리서치센터가 그렇게 했습니다.\n연방준비제도가 3년마다 내는 소비자금융조사(SCF)를 분석하니, 2022년 베이비붐 세대 가구의 순자산 중앙값은 432,200달러였습니다. 중앙값은 가구를 재산 순으로 세웠을 때 한가운데 가구의 값입니다.\n같은 58~76세로 맞춘 2001년 가구는 335,900달러, 1983년 가구는 185,300달러였습니다. 물가를 반영한 2024년 달러 기준입니다.\n같은 나이에 견주면 베이비붐 세대는 앞선 세대보다 부유합니다. 그런데 퓨리서치센터는 세대 안의 차이에 주목했습니다.\n2022년 베이비붐 세대 가구의 재산 합계는 77조 달러이고, 상위 10% 가구가 그중 71%를 가졌습니다.\n학사 이상 학력의 가구는 중앙값이 1,077,200달러였지만, 대학을 일부만 다닌 가구는 330,500달러로 2001년의 같은 학력 고령 가구(527,700달러)보다 낮았습니다.\n퓨리서치센터는 이렇게 정리했습니다.\n“베이비붐 세대는 수조 달러 차이로 역사상 가장 부유한 고령 미국인 세대이지만, 이는 대학을 나온 베이비붐 세대의 재산과 베이비붐 가구가 상대적으로 많다는 사실을 반영한다.”"
+   },
+   {
+    "heading": "나이만으로는 설명이 끝나지 않습니다",
+    "body": "이 숫자들이 말해 주는 것은 누가 얼마를 가졌는지이지, 왜 그런지가 아닙니다. 마흔 살 아래의 6.5%에는 빚, 집을 마련하는 시기, 은퇴 계좌에 쌓이는 시간이 한꺼번에 섞여 있습니다.\n읽을 수 있는 것은 두 가지입니다. 나이가 들수록 몫이 커지는 길이 있고, 같은 나이라도 세대와 학력에 따라 출발선이 달랐습니다.\n이 숫자는 미국 가계의 이야기입니다. 한국 가계의 나이대별 몫은 이 글에서 확인하지 못했습니다.\n부모님이 지금 내 나이였을 때의 재산과 내 재산을 같은 잣대로 견준다면, 어느 쪽 숫자가 먼저 궁금하십니까?"
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "claim": "6.5%",
+   "url": "https://247wallst.com/personal-finance/2026/11/13/americans-55-to-69-hold-41-of-u-s-household-wealth-those-under-40-hold-6-5/",
+   "original": "Under 40: 6.5%. Younger households carry the most debt compared with what they own, and debt gets subtracted straight out of net worth."
+  },
+  {
+   "claim": "41%",
+   "url": "https://247wallst.com/personal-finance/2026/11/13/americans-55-to-69-hold-41-of-u-s-household-wealth-those-under-40-hold-6-5/",
+   "original": "55 to 69: 41%. These are peak-earning and early-retirement years. Most people in this group have spent 30 years or more paying down a mortgage and adding to retirement accounts."
+  },
+  {
+   "claim": "2026년 2분기",
+   "url": "https://247wallst.com/personal-finance/2026/11/13/americans-55-to-69-hold-41-of-u-s-household-wealth-those-under-40-hold-6-5/",
+   "original": "as of the second quarter of 2026"
+  },
+  {
+   "claim": "33.6%",
+   "url": "https://247wallst.com/personal-finance/2026/11/13/americans-55-to-69-hold-41-of-u-s-household-wealth-those-under-40-hold-6-5/",
+   "original": "70 and older: 33.6%. This share rose 1.7 percentage points in a year, the biggest move of any group."
+  },
+  {
+   "claim": "19%",
+   "url": "https://247wallst.com/personal-finance/2026/11/13/americans-55-to-69-hold-41-of-u-s-household-wealth-those-under-40-hold-6-5/",
+   "original": "40 to 54: 19%. Mid-career households are still building equity, and many are also paying for kids and college."
+  },
+  {
+   "claim": "1.7%포인트",
+   "url": "https://247wallst.com/personal-finance/2026/11/13/americans-55-to-69-hold-41-of-u-s-household-wealth-those-under-40-hold-6-5/",
+   "original": "70 and older: 33.6%. This share rose 1.7 percentage points in a year, the biggest move of any group."
+  },
+  {
+   "claim": "18.9%",
+   "url": "https://247wallst.com/personal-finance/2026/11/13/americans-55-to-69-hold-41-of-u-s-household-wealth-those-under-40-hold-6-5/",
+   "original": "The 70-and-older share has climbed steadily, up from 18.9% in the third quarter of 1989. Baby boomers explain most of it."
+  },
+  {
+   "claim": "69세를 넘어",
+   "url": "https://247wallst.com/personal-finance/2026/11/13/americans-55-to-69-hold-41-of-u-s-household-wealth-those-under-40-hold-6-5/",
+   "original": "As the biggest generation ages past 69, it carries its wealth into the oldest bracket."
+  },
+  {
+   "claim": "24/7 월스트리트는 그 대부분을 베이비붐 세대로 설명합니다",
+   "url": "https://247wallst.com/personal-finance/2026/11/13/americans-55-to-69-hold-41-of-u-s-household-wealth-those-under-40-hold-6-5/",
+   "original": "Baby boomers explain most of it. As the biggest generation ages past 69, it carries its wealth into the oldest bracket."
+  },
+  {
+   "claim": "24/7 월스트리트는 마흔 살 아래 가구가 가진 것에 비해 빚이 가장 많다고 짚었습니다",
+   "url": "https://247wallst.com/personal-finance/2026/11/13/americans-55-to-69-hold-41-of-u-s-household-wealth-those-under-40-hold-6-5/",
+   "original": "Younger households carry the most debt compared with what they own, and debt gets subtracted straight out of net worth."
+  },
+  {
+   "claim": "분배 금융계정(DFA, Distributional Financial Accounts)을 인용한 24/7 월스트리트 보도",
+   "url": "https://247wallst.com/personal-finance/2026/11/13/americans-55-to-69-hold-41-of-u-s-household-wealth-those-under-40-hold-6-5/",
+   "original": "according to the Federal Reserve’s Distributional Financial Accounts"
+  },
+  {
+   "claim": "74.6%",
+   "url": "https://247wallst.com/personal-finance/2026/11/13/americans-55-to-69-hold-41-of-u-s-household-wealth-those-under-40-hold-6-5/",
+   "original": "Put the top two groups together and Americans 55 and older control 74.6% of household net worth."
+  },
+  {
+   "claim": "30년 이상",
+   "url": "https://247wallst.com/personal-finance/2026/11/13/americans-55-to-69-hold-41-of-u-s-household-wealth-those-under-40-hold-6-5/",
+   "original": "55 to 69: 41%. These are peak-earning and early-retirement years. Most people in this group have spent 30 years or more paying down a mortgage and adding to retirement accounts."
+  },
+  {
+   "claim": "49.5%",
+   "url": "https://247wallst.com/personal-finance/2026/11/13/americans-55-to-69-hold-41-of-u-s-household-wealth-those-under-40-hold-6-5/",
+   "original": "In retirement accounts, the 55-to-69 group holds 49.5% of all defined contribution retirement money and annuities."
+  },
+  {
+   "claim": "401(k)",
+   "url": "https://247wallst.com/personal-finance/2026/11/13/americans-55-to-69-hold-41-of-u-s-household-wealth-those-under-40-hold-6-5/",
+   "original": "Defined contribution covers plans like 401(k)s and 403(b)s, where workers pay in from each paycheck."
+  },
+  {
+   "claim": "432,200달러",
+   "url": "https://www.pewresearch.org/short-reads/2026/02/11/are-baby-boomers-wealthier-than-previous-generations-of-older-adults/",
+   "original": "In 2022, the typical (median) household headed by a Baby Boomer had a net worth of $432,200. That year, Baby Boomers were 58 to 76 years old. By comparison, the median wealth of 58- to 76-year-olds in 2001 (who were mostly members of the Silent Generation) was $335,900. In 1983, the typical wealth of households headed by someone in this age range (mostly members of the Greatest Generation) was $185,300."
+  },
+  {
+   "claim": "335,900달러",
+   "url": "https://www.pewresearch.org/short-reads/2026/02/11/are-baby-boomers-wealthier-than-previous-generations-of-older-adults/",
+   "original": "In 2022, the typical (median) household headed by a Baby Boomer had a net worth of $432,200. That year, Baby Boomers were 58 to 76 years old. By comparison, the median wealth of 58- to 76-year-olds in 2001 (who were mostly members of the Silent Generation) was $335,900. In 1983, the typical wealth of households headed by someone in this age range (mostly members of the Greatest Generation) was $185,300."
+  },
+  {
+   "claim": "185,300달러",
+   "url": "https://www.pewresearch.org/short-reads/2026/02/11/are-baby-boomers-wealthier-than-previous-generations-of-older-adults/",
+   "original": "In 2022, the typical (median) household headed by a Baby Boomer had a net worth of $432,200. That year, Baby Boomers were 58 to 76 years old. By comparison, the median wealth of 58- to 76-year-olds in 2001 (who were mostly members of the Silent Generation) was $335,900. In 1983, the typical wealth of households headed by someone in this age range (mostly members of the Greatest Generation) was $185,300."
+  },
+  {
+   "claim": "58~76세",
+   "url": "https://www.pewresearch.org/short-reads/2026/02/11/are-baby-boomers-wealthier-than-previous-generations-of-older-adults/",
+   "original": "That year, Baby Boomers were 58 to 76 years old. By comparison, the median wealth of 58- to 76-year-olds in 2001"
+  },
+  {
+   "claim": "2024년 달러",
+   "url": "https://www.pewresearch.org/short-reads/2026/02/11/are-baby-boomers-wealthier-than-previous-generations-of-older-adults/",
+   "original": "All numbers are in 2024 dollars."
+  },
+  {
+   "claim": "77조 달러",
+   "url": "https://www.pewresearch.org/short-reads/2026/02/11/are-baby-boomers-wealthier-than-previous-generations-of-older-adults/",
+   "original": "In 2022, all Boomer households combined owned $77 trillion in wealth. The top 10% of Boomer households held 71% of that total wealth."
+  },
+  {
+   "claim": "71%",
+   "url": "https://www.pewresearch.org/short-reads/2026/02/11/are-baby-boomers-wealthier-than-previous-generations-of-older-adults/",
+   "original": "In 2022, all Boomer households combined owned $77 trillion in wealth. The top 10% of Boomer households held 71% of that total wealth."
+  },
+  {
+   "claim": "1,077,200달러",
+   "url": "https://www.pewresearch.org/short-reads/2026/02/11/are-baby-boomers-wealthier-than-previous-generations-of-older-adults/",
+   "original": "In 2022, households headed by a Boomer with a bachelor’s degree or more education had a median wealth of $1,077,200."
+  },
+  {
+   "claim": "330,500달러",
+   "url": "https://www.pewresearch.org/short-reads/2026/02/11/are-baby-boomers-wealthier-than-previous-generations-of-older-adults/",
+   "original": "households headed by a Boomer with some college education had a median net worth of $330,500 in 2022. This is lower than the median wealth of similarly educated households headed by an older adult in 2001 ($527,700)."
+  },
+  {
+   "claim": "527,700달러",
+   "url": "https://www.pewresearch.org/short-reads/2026/02/11/are-baby-boomers-wealthier-than-previous-generations-of-older-adults/",
+   "original": "This is lower than the median wealth of similarly educated households headed by an older adult in 2001 ($527,700)."
+  },
+  {
+   "claim": "대학을 나온 베이비붐 세대의 재산과 베이비붐 가구가 상대적으로 많다는 사실을 반영한다",
+   "url": "https://www.pewresearch.org/short-reads/2026/02/11/are-baby-boomers-wealthier-than-previous-generations-of-older-adults/",
+   "original": "So, while Baby Boomers are the wealthiest generation of older Americans in history by trillions, this fact reflects the fortunes of college-educated Boomers and the relatively large number of Boomers and Boomer households."
+  },
+  {
+   "claim": "3년마다",
+   "url": "https://www.pewresearch.org/short-reads/2026/02/11/are-baby-boomers-wealthier-than-previous-generations-of-older-adults/",
+   "original": "The analysis uses the Survey of Consumer Finances (SCF) collected every three years by the Federal Reserve Board."
+  }
+ ]
+}
