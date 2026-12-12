@@ -1,10 +1,10 @@
 {
  "base": {
-  "달력: 한국거래소 #년 휴장일(계산값)을 거래소 공고와 대조하고 KRX_HOLIDAYS_CONFIRMED에 더하십시오": 10
- },
- "day": "2026-12-11",
- "issues": {
   "달력: 한국거래소 #년 휴장일(계산값)을 거래소 공고와 대조하고 KRX_HOLIDAYS_CONFIRMED에 더하십시오": 11,
   "작업 publish_check.yml (#): 실패": 1
+ },
+ "day": "2026-12-12",
+ "issues": {
+  "달력: 한국거래소 #년 휴장일(계산값)을 거래소 공고와 대조하고 KRX_HOLIDAYS_CONFIRMED에 더하십시오": 12
  }
 }
