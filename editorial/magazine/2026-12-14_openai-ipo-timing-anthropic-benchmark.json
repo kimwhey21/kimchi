@@ -1,0 +1,123 @@
+{
+ "kind": "feature",
+ "series": "매거진",
+ "group": "시장 읽기",
+ "date": "2026-12-14",
+ "slug": "openai-ipo-timing-anthropic-benchmark",
+ "radar_origin": "서울경제 (구글뉴스 경유 — RSS 404): 앤트로픽 흥행에 고무됐나...오픈AI, IPO 속도 낸다 - 서울경제",
+ "featured_photo": {
+  "url": "https://images.unsplash.com/photo-1761233138997-44d9b002a08f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDQzMzk2fDB8MXxzZWFyY2h8MXx8c3RvY2slMjBleGNoYW5nZSUyMHRyYWRpbmclMjBmbG9vcnxlbnwwfDB8fHwxNzk3MTgxODk4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "unsplash_id": "HpYTYo_jF2Y",
+  "credit": "Unsplash / Maxim Klimashin"
+ },
+ "sources": [
+  {
+   "name": "서울경제",
+   "title": "OpenAI Accelerates IPO Plans After Anthropic's Market Debut",
+   "url": "https://en.sedaily.com/world/2026/12/13/openai-accelerates-ipo-plans-after-anthropics-market-debut"
+  },
+  {
+   "name": "더넥스트웹",
+   "title": "OpenAI's CFO told staff it will go public in 2027, or sooner",
+   "url": "https://thenextweb.com/news/openai-ipo-2027-friar-all-hands-valuation"
+  }
+ ],
+ "tags": [
+  "오픈AI상장시기",
+  "오픈AI",
+  "앤트로픽",
+  "IPO"
+ ],
+ "ko": {
+  "title": "오픈AI 상장 시기, 필요 없다던 IPO를 왜 서두를까",
+  "search_phrase": "오픈AI 상장 시기",
+  "title_candidates": [
+   "오픈AI 상장 시기, 필요 없다던 IPO를 왜 서두를까",
+   "오픈AI 상장 시기: 내년 상반기 창이 열리기 전에 볼 것 셋",
+   "오픈AI 상장 시기를 앞당긴 건 돈일까 가격표일까"
+  ],
+  "narrative": [
+   {
+    "heading": "",
+    "body": "상장이 필요 없다던 회사가 상장을 서두르고 있습니다.\n오픈AI는 올해 안에 한다던 기업공개(IPO)를 내년으로 미뤘다가, 이제 내년 초를 겨냥한다고 합니다.\n급해진 쪽은 돈일까요, 경쟁사가 만든 가격표일까요?"
+   },
+   {
+    "heading": "재무책임자는 ‘끝이 아니다’라고 했습니다",
+    "body": "오픈AI의 재무책임자 사라 프라이어는 직원들에게 상장을 이렇게 설명했습니다.\n“IPO는 결승선이 아니라 이정표이고, 또 한 번의 자금 조달입니다.”\n그는 오픈AI가 3월에 1,220억 달러를 모았다며, 그래서 시기를 고를 여유가 있다고 말했습니다.\n더넥스트웹이 전한 이 말대로라면 오픈AI에는 상장 자금이 급하지 않습니다."
+   },
+   {
+    "heading": "한 달 먼저 나간 경쟁사가 기준을 만들었습니다",
+    "body": "서울경제는 지난달 상장한 앤트로픽이 공모가보다 50% 가까이 오른 채 거래됐고, 기업가치는 1조 5,000억 달러였다고 전했습니다.\n오픈AI는 앤트로픽의 시가총액을 자기 몸값의 비교 기준으로 삼겠다는 계획입니다.\n투자자 수요가 확인된 만큼, 창이 열려 있을 때 나가고 싶다는 계산으로 읽힙니다."
+   },
+   {
+    "heading": "그런데 숫자는 계획보다 느립니다",
+    "body": "같은 보도에는 불편한 숫자도 있습니다.\n월스트리트저널에 따르면 오픈AI의 11월 연환산 매출은 약 500억 달러로, 회사 자체 전망보다 20% 가량 낮았습니다.\n연환산 매출은 최근 몇 달의 실적을 1년으로 늘려 잡은 값이라, 실제로 장부에 찍힌 돈보다 크게 나올 수 있습니다.\n디 인포메이션은 올해 현금 소진이 450억 달러로, 애초 예상보다 80% 많다고 보도했습니다."
+   },
+   {
+    "heading": "내년 상반기 창이 정말 열려 있을까",
+    "body": "오픈AI는 최근 투자 라운드에서 1조 2,500억 달러로 평가받았습니다.\n상장에서 그보다 높은 값을 받아야 투자자 기대를 맞춘다는 것이 관측통의 말입니다.\n앤트로픽이 기업 고객 중심이라면 오픈AI는 일반 소비자 비중이 커 매출 증가를 예측하기 어렵다는 지적도 나옵니다.\n벤처투자자 샘 레신은 오픈AI가 이렇게 될 수도 있다고 했습니다.\n“아마 계속 비상장으로 남을 수 있을 것입니다.”"
+   },
+   {
+    "heading": "날짜보다 가격이 먼저입니다",
+    "body": "오픈AI가 비즈니스인사이더 보도대로 내년 상반기를 목표로 삼고 있다는 점은 확인됩니다.\n하지만 얼마를 조달하고 어떤 값을 받을지는 아직 정해지지 않았습니다.\n상장 날짜가 확정되지 않은 지금, 앤트로픽이 만든 기준과 오픈AI의 숫자 가운데 어느 쪽이 가격을 정하게 될까요?"
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "claim": "“IPO는 결승선이 아니라 이정표이고, 또 한 번의 자금 조달입니다.”",
+   "url": "https://thenextweb.com/news/openai-ipo-2027-friar-all-hands-valuation",
+   "original": "“The IPO is not a finish line, it is a milestone, another fundraise,” she said, according to CNBC."
+  },
+  {
+   "claim": "3월에 1,220억 달러를 모았다",
+   "url": "https://thenextweb.com/news/openai-ipo-2027-friar-all-hands-valuation",
+   "original": "She noted that OpenAI raised $122bn in March, which she said gives it flexibility on timing."
+  },
+  {
+   "claim": "지난달 상장한 앤트로픽이 공모가보다 50% 가까이 오른 채 거래됐고, 기업가치는 1조 5,000억 달러",
+   "url": "https://en.sedaily.com/world/2026/12/13/openai-accelerates-ipo-plans-after-anthropics-market-debut",
+   "original": "Anthropic made a successful market debut last month, with its shares rising nearly 50% from the offering price."
+  },
+  {
+   "claim": "1조 5,000억 달러",
+   "url": "https://en.sedaily.com/world/2026/12/13/openai-accelerates-ipo-plans-after-anthropics-market-debut",
+   "original": "The company appears to be speeding up its listing work after rival Anthropic made a successful stock market debut with a valuation of $1.5 trillion."
+  },
+  {
+   "claim": "월스트리트저널에 따르면 오픈AI의 11월 연환산 매출은 약 500억 달러로, 회사 자체 전망보다 20% 가량 낮았습니다",
+   "url": "https://en.sedaily.com/world/2026/12/13/openai-accelerates-ipo-plans-after-anthropics-market-debut",
+   "original": "According to The Wall Street Journal, OpenAI's annualized revenue as of November was about $50 billion, roughly 20% below the company's own forecast."
+  },
+  {
+   "claim": "올해 현금 소진이 450억 달러로, 애초 예상보다 80% 많다",
+   "url": "https://en.sedaily.com/world/2026/12/13/openai-accelerates-ipo-plans-after-anthropics-market-debut",
+   "original": "By contrast, The Information reported that the company's cash burn this year is projected to reach $45 billion, about 80% more than originally expected, adding to its funding pressure."
+  },
+  {
+   "claim": "1조 2,500억 달러로 평가받았습니다",
+   "url": "https://en.sedaily.com/world/2026/12/13/openai-accelerates-ipo-plans-after-anthropics-market-debut",
+   "original": "But because the company was valued at $1.25 trillion in a recent funding round, observers say it will need to secure a higher valuation in the listing to meet investor expectations."
+  },
+  {
+   "claim": "“아마 계속 비상장으로 남을 수 있을 것입니다.”",
+   "url": "https://thenextweb.com/news/openai-ipo-2027-friar-all-hands-valuation",
+   "original": "It “probably can stay private,” Sam Lessin of Slow Ventures told CNBC."
+  },
+  {
+   "claim": "내년 상반기를 목표",
+   "url": "https://en.sedaily.com/world/2026/12/13/openai-accelerates-ipo-plans-after-anthropics-market-debut",
+   "original": "OpenAI has told industry players it is optimistic it can complete an IPO during the first half of 2027."
+  },
+  {
+   "claim": "내년 초를 겨냥",
+   "url": "https://en.sedaily.com/world/2026/12/13/openai-accelerates-ipo-plans-after-anthropics-market-debut",
+   "original": "Privately, however, they have signaled an intention to wrap up the relevant procedures as quickly as possible, with a target of early next year."
+  },
+  {
+   "claim": "실제로 장부에 찍힌 돈보다 크게 나올 수 있습니다",
+   "url": "https://thenextweb.com/news/openai-ipo-2027-friar-all-hands-valuation",
+   "original": "A run rate is not the same as revenue. It takes recent performance and projects it forward over a year, so it can outpace the money a company has actually booked."
+  }
+ ]
+}

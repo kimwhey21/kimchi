@@ -1,0 +1,193 @@
+{
+ "kind": "feature",
+ "series": "매거진",
+ "group": "시장의 역사",
+ "date": "2026-12-14",
+ "slug": "munger-foreclosure-notices-bank-stocks",
+ "radar_origin": "24/7 Wall St.: Charlie Munger’s $20 Million Bet in the 2009 Bank Panic Is a Warning to Anyone Buying Bank",
+ "featured_photo": {
+  "url": "https://images.unsplash.com/photo-1503694978374-8a2fa686963a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDQzMzk2fDB8MXxzZWFyY2h8MXx8bmV3c3BhcGVyJTIwcHJpbnRpbmclMjBwcmVzc3xlbnwwfDB8fHwxNzk3MTgxOTA0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "unsplash_id": "Tzm3Oyu_6sk",
+  "credit": "Unsplash / Bank Phrom"
+ },
+ "sources": [
+  {
+   "name": "24/7 월스트리트",
+   "title": "Charlie Munger's $20 Million Bet in the 2009 Bank Panic Is a Warning to Anyone Buying Bank Stocks Now",
+   "url": "https://247wallst.com/investing/2026/12/13/charlie-mungers-20-million-bet-in-the-2009-bank-panic-is-a-warning-to-anyone-buying-bank-stocks-now-heres-his-rule-for-a-70-year-old-with-600000/"
+  },
+  {
+   "name": "블룸버그",
+   "title": "Berkshire Hathaway's Charlie Munger Shows a Golden Touch (2013-07-25)",
+   "url": "https://brp-prod-bcc.bloomberg.com/news/articles/2013-07-25/berkshire-hathaways-charlie-munger-shows-a-golden-touch"
+  }
+ ],
+ "tags": [
+  "찰리멍거",
+  "은행주",
+  "금융위기",
+  "데일리저널"
+ ],
+ "ko": {
+  "title": "압류 공고로 번 신문사는 왜 은행주를 샀을까",
+  "search_phrase": "",
+  "title_candidates": [
+   "압류 공고로 번 신문사는 왜 은행주를 샀을까",
+   "멍거의 은행주 매수: 2009년 3월에 확인한 두 조건",
+   "은행주가 흔들릴 때 멍거가 던진 말, 한 번뿐인 우연"
+  ],
+  "narrative": [
+   {
+    "heading": "",
+    "body": "법률 신문 한 곳이 금융위기의 한복판에서 은행주를 샀습니다.\n그 돈은 집을 잃는 사람들이 내야 했던 공고에서 나왔습니다.\n남들이 겁에 질려 팔던 때 신문사는 어떤 근거로 샀을까요, 그리고 은행주가 다시 흔들리는 지금 그 이야기는 무엇을 말해 줄까요?"
+   },
+   {
+    "heading": "압류 공고가 신문사를 먹여 살렸습니다",
+    "body": "주인공은 버크셔 해서웨이의 찰리 멍거가 회장을 맡았던 데일리 저널(Daily Journal)입니다. 로스앤젤레스에서 법률 신문을 내는 작은 회사입니다.\n집이 압류된다는 사실을 법에 따라 알리는 공고가 이 신문의 큰 사업이었습니다.\n멍거는 2016년 주주들에게 그 시절을 이렇게 돌아봤습니다.\n“압류 공고 사업의 80% 이상을 우리가 갖고 있었습니다. 전염병이 도는 해의 장의사가 된 기분이었죠.”\n그는 말을 이었습니다.\n“그 일이 우리에게 큰돈을 안겨 줬고, 우리는 그 돈으로 공황기에 싼값의 증권을 샀습니다.”"
+   },
+   {
+    "heading": "현금이 주식이 되는 데 3개월 걸렸습니다",
+    "body": "24/7 월스트리트가 회사 공시를 짚은 바로는, 2008년 12월 31일 데일리 저널은 재무부 채권 약 2,100만 달러를 쥐고 있었고 주식은 없었습니다.\n3월 31일에는 보통주에 1,550만 달러를 쓴 뒤였습니다.\n멍거는 훗날 종목과 값을 밝혔습니다.\n“우리는 웰스파고 주식을 8달러 얼마에 샀습니다.”\n이 은행 주가는 그 폭락장에서 9달러 아래로 마감한 날이 이틀뿐입니다. 2009년 3월 5일과 6일입니다.\n블룸버그는 2013년까지도 멍거가 무엇을 샀는지는 수수께끼라고 썼습니다. 회사 주주 스티브 체크는 이렇게 감탄했습니다.\n“80대 중반 노인이 십 년 동안 현금을 깔고 앉아 있다가 갑자기 바닥을 정확히 맞혔습니다.”"
+   },
+   {
+    "heading": "성적표는 좋았습니다",
+    "body": "그해 9월 30일 이 증권들에는 3,400만 달러의 평가이익이 쌓여 있었습니다.\n2021년 말에도 회사는 웰스파고 주식을 들고 있었고 그 값은 7,600만 달러였습니다.\n블룸버그에 따르면 이 투자가 데일리 저널 자신의 주가를 세 배로 끌어올리는 데 한몫했습니다.\n여기까지만 보면 공포 속에서 산 사람이 이긴 이야기입니다."
+   },
+   {
+    "heading": "멍거는 이 거래를 방법이라 부르지 않았습니다",
+    "body": "왜 2008년 10월이 아니라 2009년 3월에 샀느냐는 주주의 물음에 멍거는 짧게 답했습니다.\n“나중에는 돈이 있었고, 주가는 더 쌌으니까요.”\n24/7 월스트리트는 이것을 멍거의 두 조건으로 읽습니다. 다른 일이 없는 돈, 그리고 옛 값에서 한참 내려온 값입니다.\n멍거 자신은 이 거래를 되풀이될 방법으로 팔지 않았습니다. 2015년 주주총회에서는 이렇게 말했습니다.\n“그런 기회가 또 많이 오리라고 보지 않습니다. 저는 그것을 한 번뿐인 우연이라고 생각합니다.”"
+   },
+   {
+    "heading": "지금의 은행주는 어느 쪽에 가까울까",
+    "body": "24/7 월스트리트에 따르면 미국 대형 은행 10곳 가운데 8곳이 지난 금요일 최근 1년 고점보다 20% 이상 낮게 마감했습니다.\n은행주 상장지수펀드인 SPDR S&P 뱅크 ETF는 8월 고점보다 19% 아래에 있습니다.\n이 펀드가 52주 고점에서 이만큼 내려온 것은 2005년 상장 뒤 일곱 번째이고, 1년 뒤 값이 오른 경우는 다섯 번이었습니다.\n첫 번째였던 2007년 11월에 산 사람은 2009년 3월에 100,000달러가 20,000달러로 줄었고, 본전을 찾은 것은 2016년 11월이었습니다.\n멍거가 산 웰스파고는 80% 떨어진 뒤였고, 이 펀드는 지금 19% 아래입니다.\n이 글은 사라고도 사지 말라고도 하지 않습니다. 두 조건을 지금 숫자에 대 보는 데까지입니다.\n내 돈은 신문사의 공고료처럼 다른 일이 없는 돈일까요, 다음 달 생활비일까요?"
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "claim": "2008년 12월 31일 데일리 저널은 재무부 채권 약 2,100만 달러를 쥐고 있었고 주식은 없었습니다",
+   "url": "https://247wallst.com/investing/2026/12/13/charlie-mungers-20-million-bet-in-the-2009-bank-panic-is-a-warning-to-anyone-buying-bank-stocks-now-heres-his-rule-for-a-70-year-old-with-600000/",
+   "original": "On Dec. 31, 2008, it held about $21 million of Treasury notes and bills and no stocks."
+  },
+  {
+   "claim": "보통주에 1,550만 달러를 쓴 뒤였습니다",
+   "url": "https://247wallst.com/investing/2026/12/13/charlie-mungers-20-million-bet-in-the-2009-bank-panic-is-a-warning-to-anyone-buying-bank-stocks-now-heres-his-rule-for-a-70-year-old-with-600000/",
+   "original": "By March 31, 2009, it had spent $15.5 million on common stocks."
+  },
+  {
+   "claim": "“압류 공고 사업의 80% 이상을 우리가 갖고 있었습니다. 전염병이 도는 해의 장의사가 된 기분이었죠.”",
+   "url": "https://247wallst.com/investing/2026/12/13/charlie-mungers-20-million-bet-in-the-2009-bank-panic-is-a-warning-to-anyone-buying-bank-stocks-now-heres-his-rule-for-a-70-year-old-with-600000/",
+   "original": "“We had more than 80% of the foreclosure notice business, and it was like being an undertaker in a plague year,” Munger told the company’s shareholders in 2016."
+  },
+  {
+   "claim": "멍거는 2016년 주주들에게",
+   "url": "https://247wallst.com/investing/2026/12/13/charlie-mungers-20-million-bet-in-the-2009-bank-panic-is-a-warning-to-anyone-buying-bank-stocks-now-heres-his-rule-for-a-70-year-old-with-600000/",
+   "original": "“We had more than 80% of the foreclosure notice business, and it was like being an undertaker in a plague year,” Munger told the company’s shareholders in 2016."
+  },
+  {
+   "claim": "“그 일이 우리에게 큰돈을 안겨 줬고, 우리는 그 돈으로 공황기에 싼값의 증권을 샀습니다.”",
+   "url": "https://247wallst.com/investing/2026/12/13/charlie-mungers-20-million-bet-in-the-2009-bank-panic-is-a-warning-to-anyone-buying-bank-stocks-now-heres-his-rule-for-a-70-year-old-with-600000/",
+   "original": "“Well that gave us a lot of money and we used that money to buy securities at low prices during the panic.”"
+  },
+  {
+   "claim": "“우리는 웰스파고 주식을 8달러 얼마에 샀습니다.”",
+   "url": "https://247wallst.com/investing/2026/12/13/charlie-mungers-20-million-bet-in-the-2009-bank-panic-is-a-warning-to-anyone-buying-bank-stocks-now-heres-his-rule-for-a-70-year-old-with-600000/",
+   "original": "“We got an opportunity like that when we bought Wells Fargo stock at eight and change,” he said at the 2015 meeting."
+  },
+  {
+   "claim": "9달러 아래로 마감한 날이 이틀뿐입니다. 2009년 3월 5일과 6일입니다",
+   "url": "https://247wallst.com/investing/2026/12/13/charlie-mungers-20-million-bet-in-the-2009-bank-panic-is-a-warning-to-anyone-buying-bank-stocks-now-heres-his-rule-for-a-70-year-old-with-600000/",
+   "original": "Wells Fargo closed below $9 on only two days in that crash, March 5 and March 6, 2009."
+  },
+  {
+   "claim": "블룸버그는 2013년까지도",
+   "url": "https://brp-prod-bcc.bloomberg.com/news/articles/2013-07-25/berkshire-hathaways-charlie-munger-shows-a-golden-touch",
+   "original": "While Munger’s specific picks remain a mystery"
+  },
+  {
+   "claim": "“80대 중반 노인이 십 년 동안 현금을 깔고 앉아 있다가 갑자기 바닥을 정확히 맞혔습니다.”",
+   "url": "https://brp-prod-bcc.bloomberg.com/news/articles/2013-07-25/berkshire-hathaways-charlie-munger-shows-a-golden-touch",
+   "original": "“Here’s a guy who’s in his mid-80s at the time, sitting around with cash at the Daily Journal for a decade, and all of a sudden hits the bottom perfect,”"
+  },
+  {
+   "claim": "3,400만 달러의 평가이익",
+   "url": "https://247wallst.com/investing/2026/12/13/charlie-mungers-20-million-bet-in-the-2009-bank-panic-is-a-warning-to-anyone-buying-bank-stocks-now-heres-his-rule-for-a-70-year-old-with-600000/",
+   "original": "By Sept. 30, 2009, the company’s securities showed $34 million of paper gains."
+  },
+  {
+   "claim": "데일리 저널 자신의 주가를 세 배로",
+   "url": "https://brp-prod-bcc.bloomberg.com/news/articles/2013-07-25/berkshire-hathaways-charlie-munger-shows-a-golden-touch",
+   "original": "The investment gains, applauded by Buffett at Berkshire Hathaway’s annual meeting in May, have helped triple Daily Journal’s own share price."
+  },
+  {
+   "claim": "“나중에는 돈이 있었고, 주가는 더 쌌으니까요.”",
+   "url": "https://247wallst.com/investing/2026/12/13/charlie-mungers-20-million-bet-in-the-2009-bank-panic-is-a-warning-to-anyone-buying-bank-stocks-now-heres-his-rule-for-a-70-year-old-with-600000/",
+   "original": "“Well I had the money in the later period. And the stock was cheaper,” Munger said."
+  },
+  {
+   "claim": "“그런 기회가 또 많이 오리라고 보지 않습니다. 저는 그것을 한 번뿐인 우연이라고 생각합니다.”",
+   "url": "https://247wallst.com/investing/2026/12/13/charlie-mungers-20-million-bet-in-the-2009-bank-panic-is-a-warning-to-anyone-buying-bank-stocks-now-heres-his-rule-for-a-70-year-old-with-600000/",
+   "original": "“I don’t anticipate a lot of future opportunities like that one. I regard that as a one-time fluke,” he said in 2015."
+  },
+  {
+   "claim": "2015년 주주총회",
+   "url": "https://247wallst.com/investing/2026/12/13/charlie-mungers-20-million-bet-in-the-2009-bank-panic-is-a-warning-to-anyone-buying-bank-stocks-now-heres-his-rule-for-a-70-year-old-with-600000/",
+   "original": "“I don’t anticipate a lot of future opportunities like that one. I regard that as a one-time fluke,” he said in 2015."
+  },
+  {
+   "claim": "미국 대형 은행 10곳 가운데 8곳이 지난 금요일 최근 1년 고점보다 20% 이상 낮게 마감",
+   "url": "https://247wallst.com/investing/2026/12/13/charlie-mungers-20-million-bet-in-the-2009-bank-panic-is-a-warning-to-anyone-buying-bank-stocks-now-heres-his-rule-for-a-70-year-old-with-600000/",
+   "original": "Of 10 of the biggest U.S. banks, eight closed Friday 20% or more below their highs of the past year"
+  },
+  {
+   "claim": "8월 고점보다 19% 아래",
+   "url": "https://247wallst.com/investing/2026/12/13/charlie-mungers-20-million-bet-in-the-2009-bank-panic-is-a-warning-to-anyone-buying-bank-stocks-now-heres-his-rule-for-a-70-year-old-with-600000/",
+   "original": "The SPDR S&P Bank ETF, a fund of bank stocks, lost 6% in a week and sits 19% below its August high."
+  },
+  {
+   "claim": "2005년 상장 뒤 일곱 번째이고, 1년 뒤 값이 오른 경우는 다섯 번",
+   "url": "https://247wallst.com/investing/2026/12/13/charlie-mungers-20-million-bet-in-the-2009-bank-panic-is-a-warning-to-anyone-buying-bank-stocks-now-heres-his-rule-for-a-70-year-old-with-600000/",
+   "original": "That fund has dropped this far below a 52-week high seven times since it began trading in 2005. One year later it was higher five times and lower two."
+  },
+  {
+   "claim": "2007년 11월에 산 사람은 2009년 3월에 100,000달러가 20,000달러로 줄었고, 본전을 찾은 것은 2016년 11월",
+   "url": "https://247wallst.com/investing/2026/12/13/charlie-mungers-20-million-bet-in-the-2009-bank-panic-is-a-warning-to-anyone-buying-bank-stocks-now-heres-his-rule-for-a-70-year-old-with-600000/",
+   "original": "A buyer in November 2007 saw the same discount you see today. They had $20,000 left of every $100,000 by March 2009 and didn’t get back to even until November 2016, nine years later."
+  },
+  {
+   "claim": "웰스파고는 80% 떨어진 뒤였고, 이 펀드는 지금 19% 아래",
+   "url": "https://247wallst.com/investing/2026/12/13/charlie-mungers-20-million-bet-in-the-2009-bank-panic-is-a-warning-to-anyone-buying-bank-stocks-now-heres-his-rule-for-a-70-year-old-with-600000/",
+   "original": "Wells Fargo had fallen 80% when Munger bought. The bank fund she’s looking at is 19% below its high."
+  },
+  {
+   "claim": "80% 이상을 우리가 갖고",
+   "url": "https://247wallst.com/investing/2026/12/13/charlie-mungers-20-million-bet-in-the-2009-bank-panic-is-a-warning-to-anyone-buying-bank-stocks-now-heres-his-rule-for-a-70-year-old-with-600000/",
+   "original": "“We had more than 80% of the foreclosure notice business, and it was like being an undertaker in a plague year,” Munger told the company’s shareholders in 2016."
+  },
+  {
+   "claim": "그 값은 7,600만 달러",
+   "url": "https://247wallst.com/investing/2026/12/13/charlie-mungers-20-million-bet-in-the-2009-bank-panic-is-a-warning-to-anyone-buying-bank-stocks-now-heres-his-rule-for-a-70-year-old-with-600000/",
+   "original": "At the end of 2021 Daily Journal still held 1,591,800 Wells Fargo shares, worth $76 million."
+  },
+  {
+   "claim": "9달러 아래로 마감한 날이 이틀뿐입니다",
+   "url": "https://247wallst.com/investing/2026/12/13/charlie-mungers-20-million-bet-in-the-2009-bank-panic-is-a-warning-to-anyone-buying-bank-stocks-now-heres-his-rule-for-a-70-year-old-with-600000/",
+   "original": "Wells Fargo closed below $9 on only two days in that crash, March 5 and March 6, 2009."
+  },
+  {
+   "claim": "2009년 3월 5일과 6일입니다",
+   "url": "https://247wallst.com/investing/2026/12/13/charlie-mungers-20-million-bet-in-the-2009-bank-panic-is-a-warning-to-anyone-buying-bank-stocks-now-heres-his-rule-for-a-70-year-old-with-600000/",
+   "original": "Wells Fargo closed below $9 on only two days in that crash, March 5 and March 6, 2009."
+  },
+  {
+   "claim": "왜 2008년 10월이 아니라 2009년 3월에 샀느냐는 주주의 물음",
+   "url": "https://247wallst.com/investing/2026/12/13/charlie-mungers-20-million-bet-in-the-2009-bank-panic-is-a-warning-to-anyone-buying-bank-stocks-now-heres-his-rule-for-a-70-year-old-with-600000/",
+   "original": "At the 2019 meeting a shareholder asked why he bought Wells Fargo in March 2009 and not in October 2008."
+  },
+  {
+   "claim": "24/7 월스트리트는 이것을 멍거의 두 조건으로 읽습니다",
+   "url": "https://247wallst.com/investing/2026/12/13/charlie-mungers-20-million-bet-in-the-2009-bank-panic-is-a-warning-to-anyone-buying-bank-stocks-now-heres-his-rule-for-a-70-year-old-with-600000/",
+   "original": "Those are his two conditions: money with no other job, and a price far below the old one."
+  }
+ ]
+}

@@ -1,0 +1,213 @@
+{
+ "kind": "feature",
+ "series": "매거진",
+ "group": "기업과 기술",
+ "date": "2026-12-14",
+ "slug": "rebellions-samsung-stake-valuation",
+ "radar_origin": "연합인포맥스 증권: 삼성전자, 토종 AI반도체 '리벨리온'에 3천억 베팅…몸값 5조원 책정",
+ "featured_photo": {
+  "url": "https://images.unsplash.com/photo-1592659762303-90081d34b277?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDQzMzk2fDB8MXxzZWFyY2h8Mnx8c2VtaWNvbmR1Y3RvciUyMGNoaXB8ZW58MHwwfHx8MTc5NzE4MTg4OHww&ixlib=rb-4.1.0&q=80&w=1080",
+  "unsplash_id": "pfR18JNEMv8",
+  "credit": "Unsplash / Vishnu Mohanan"
+ },
+ "sources": [
+  {
+   "name": "디지털타임스",
+   "title": "[기획] 삼성, 리벨리온에 2억달러… 토종 AI칩 키운다",
+   "url": "https://www.dt.co.kr/article/12100397"
+  },
+  {
+   "name": "ZDNet코리아",
+   "title": "삼성전자, K-팹리스 리벨리온에 2억달러 지분 투자 검토",
+   "url": "https://zdnet.co.kr/view/?no=20261213201725"
+  },
+  {
+   "name": "아시아경제",
+   "title": "삼성전자, AI 반도체 팹리스 '리벨리온'에 3000억원 투자 검토",
+   "url": "https://view.asiae.co.kr/article/2026121318502116945"
+  },
+  {
+   "name": "서울경제 영문판",
+   "title": "AI Chip Startup Rebellions Raises 640 Billion Won at 3.4 Trillion Won Valuation",
+   "url": "https://en.sedaily.com/technology/2026/03/30/ai-chip-startup-rebellions-raises-640-billion-won-at-34"
+  },
+  {
+   "name": "더넥스트웹",
+   "title": "Rebellions closes $400M pre-IPO round at a $2.34B valuation",
+   "url": "https://thenextweb.com/news/rebellions-closes-400m-pre-ipo-round-at-a-2-34b-valuation"
+  }
+ ],
+ "tags": [
+  "리벨리온",
+  "삼성전자",
+  "AI반도체",
+  "기업가치"
+ ],
+ "ko": {
+  "title": "리벨리온에 삼성이 걸 2억 달러, 칩일까 공장일까",
+  "search_phrase": "리벨리온",
+  "title_candidates": [
+   "리벨리온에 삼성이 걸 2억 달러, 칩일까 공장일까",
+   "리벨리온 몸값 47% 오른 자리에 삼성이 서려는 까닭",
+   "리벨리온 5조 원 몸값, 삼성은 2억 달러로 무엇을 사려 할까"
+  ],
+  "narrative": [
+   {
+    "heading": "",
+    "body": "아직 증시에 올라가지도 않은 회사의 몸값이 아홉 달 만에 47% 오를 판입니다.\n값을 매기는 쪽은 개인 투자자가 아니라, 이 회사의 칩을 찍어 주는 삼성전자입니다.\n삼성전자는 리벨리온에 돈을 대는 걸까요, 단골 고객을 미리 붙들어 두는 걸까요?"
+   },
+   {
+    "heading": "거론되는 금액은 보도마다 다릅니다",
+    "body": "ZDNet코리아에 따르면 삼성전자는 리벨리온에 2억 달러 규모 지분 투자를 검토하고 있습니다.\n국내외 벤처캐피털이 따로 1억 달러를 계획하고 있어 이 회사가 받을 돈은 모두 3억 달러에 이릅니다.\n투자가 성사되면 기업가치는 5조 원으로, 지난 3월보다 약 47% 높아집니다.\n아시아경제는 같은 소식을 3,000억 원 안팎이라고 적으며 투자 방식과 규모는 아직 확정되지 않았다고 덧붙였습니다.\n달러 기준 2억과 원화 3,000억 안팎이 정확히 맞아떨어지지는 않으니, 최종 금액은 기다려 봐야 합니다."
+   },
+   {
+    "heading": "이미 같은 공장을 쓰는 사이입니다",
+    "body": "리벨리온은 AI 연산에 특화된 신경망처리장치(NPU, Neural Processing Unit)를 설계하는 ‘팹리스’, 곧 공장 없이 설계만 하는 반도체 회사입니다.\n설계한 칩은 삼성전자 파운드리, 즉 남의 설계도대로 반도체를 찍어 주는 위탁 생산 공장에서 만듭니다.\n디지털타임스가 전한 바로는 1세대 ‘아톰’과 2세대 ‘리벨100’이 모두 그렇고, 리벨100에는 삼성전자의 5세대 고대역폭메모리(HBM3E, AI 칩 옆에 붙는 고속 메모리)가 실립니다.\n삼성이 지분을 쥐면 공장 가동률과 차세대 메모리의 수요처를 한꺼번에 넓힐 수 있다는 것이 업계의 해석입니다.\n이종환 상명대 시스템반도체학과 교수의 평가는 이렇습니다.\n“강점인 반도체를 기반으로 사업을 확장하는 전략으로, 국내 유망 스타트업에 대한 지분 투자는 토종 AI 반도체 생태계 육성에도 큰 힘이 될 것”"
+   },
+   {
+    "heading": "3월의 3조 4,000억 원은 누구 돈이었나",
+    "body": "지난 3월 리벨리온은 6,400억 원 규모의 프리 IPO, 곧 상장 직전에 받는 마지막 사모 투자를 마쳤습니다. 기업가치는 3조 4,000억 원이었습니다.\n서울경제 영문판에 따르면 정책자금이 3,000억 원, 미래에셋그룹이 이끈 민간 투자가 3,000억 원이었습니다.\n그 정책자금은 국민성장펀드 2,500억 원과 산업은행 500억 원으로 이뤄졌습니다.\n같은 3,000억 원이라도 9개월 전에는 나라가 낸 돈이었고, 이번에 거론되는 돈은 제조 파트너가 낼 몫입니다.\n박성현 대표는 그때 조직부터 키우겠다고 밝혔습니다. 영문 번역 기사를 옮긴 것이라 표현은 원문과 다를 수 있습니다.\n“우리는 조직을 지금 규모의 두 배 넘게 키워 인재 밀도를 더 높이겠습니다.”"
+   },
+   {
+    "heading": "칩을 팔 곳은 한국이 아닙니다",
+    "body": "더넥스트웹(TNW)은 리벨리온이 메타와 xAI를 미국 고객으로 겨냥한다고 전했습니다.\n걸림돌은 메모리 공급입니다. 회사는 삼성전자와 SK하이닉스가 모두 투자자라서 공급 관계가 구조적으로 더 안전하다고 설명합니다.\n삼성이 지분까지 쥐면 그 논리는 더 단단해집니다."
+   },
+   {
+    "heading": "숫자는 어느 쪽 편일까",
+    "body": "3조 4,000억 원에서 5조 원까지, 47% 오른 근거로 공개된 숫자는 많지 않습니다.\n서울경제 영문판에서 확인되는 것은 2025년 매출이 2023년의 약 열 배로 늘었다는 사실 정도입니다.\n얼마를 벌고 있는지는 이 보도들에 없습니다.\n투자 절차는 이르면 내년 1분기에 끝나고, 삼성카탈리스트펀드의 첫 국내 투자가 됩니다.\n수조 원짜리 가격표가 붙은 회사가 상장 문을 두드릴 때, 그 값을 처음 받아 드는 사람은 누가 될까요?"
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "claim": "지난 3월보다 약 47% 높아집니다",
+   "url": "https://zdnet.co.kr/view/?no=20261213201725",
+   "original": "투자가 성사되면 리벨리온의 투자 후 기업가치는 5조원으로 지난 3월 프리 IPO 당시 3조 4000억원보다 약 47% 높아진다."
+  },
+  {
+   "claim": "아홉 달 만에 47%",
+   "url": "https://zdnet.co.kr/view/?no=20261213201725",
+   "original": "투자가 성사되면 리벨리온의 투자 후 기업가치는 5조원으로 지난 3월 프리 IPO 당시 3조 4000억원보다 약 47% 높아진다."
+  },
+  {
+   "claim": "2억 달러 규모 지분 투자를 검토",
+   "url": "https://zdnet.co.kr/view/?no=20261213201725",
+   "original": "삼성전자는 리벨리온에 2억 달러 규모 지분 투자를 검토하고 있는 것으로 알려졌다."
+  },
+  {
+   "claim": "따로 1억 달러를 계획",
+   "url": "https://zdnet.co.kr/view/?no=20261213201725",
+   "original": "국내외 벤처캐피털(VC)도 별도로 1억 달러(약 1327억원) 투자를 계획하고 있어 총 유치 규모는 3억 달러(약 3982억원)에 이를 전망이다."
+  },
+  {
+   "claim": "모두 3억 달러에 이릅니다",
+   "url": "https://zdnet.co.kr/view/?no=20261213201725",
+   "original": "국내외 벤처캐피털(VC)도 별도로 1억 달러(약 1327억원) 투자를 계획하고 있어 총 유치 규모는 3억 달러(약 3982억원)에 이를 전망이다."
+  },
+  {
+   "claim": "기업가치는 5조 원으로",
+   "url": "https://zdnet.co.kr/view/?no=20261213201725",
+   "original": "투자가 성사되면 리벨리온의 투자 후 기업가치는 5조원으로 지난 3월 프리 IPO 당시 3조 4000억원보다 약 47% 높아진다."
+  },
+  {
+   "claim": "3,000억 원 안팎이라고",
+   "url": "https://view.asiae.co.kr/article/2026121318502116945",
+   "original": "투자 규모는 3000억원 안팎으로 거론된다."
+  },
+  {
+   "claim": "최종 금액은 기다려 봐야 합니다",
+   "url": "https://view.asiae.co.kr/article/2026121318502116945",
+   "original": "다만 투자 방식과 규모 등 구체적인 조건은 아직 확정되지 않았다."
+  },
+  {
+   "claim": "달러 기준 2억과 원화 3,000억 안팎",
+   "url": "https://view.asiae.co.kr/article/2026121318502116945",
+   "original": "투자 규모는 3000억원 안팎으로 거론된다."
+  },
+  {
+   "claim": "1세대 ‘아톰’과 2세대 ‘리벨100’",
+   "url": "https://www.dt.co.kr/article/12100397",
+   "original": "리벨리온은 1세대 NPU ‘아톰’과 2세대 차세대 AI 가속기 ‘리벨100’을 삼성전자 파운드리 공정을 통해 생산하고 있으며, 이들 제품에 삼성전자의 5세대 고대역폭메모리(HBM3E)를 탑재하고 있다."
+  },
+  {
+   "claim": "5세대 고대역폭메모리(HBM3E)",
+   "url": "https://www.dt.co.kr/article/12100397",
+   "original": "리벨리온은 1세대 NPU ‘아톰’과 2세대 차세대 AI 가속기 ‘리벨100’을 삼성전자 파운드리 공정을 통해 생산하고 있으며, 이들 제품에 삼성전자의 5세대 고대역폭메모리(HBM3E)를 탑재하고 있다."
+  },
+  {
+   "claim": "강점인 반도체를 기반으로 사업을 확장하는 전략으로",
+   "url": "https://www.dt.co.kr/article/12100397",
+   "original": "강점인 반도체를 기반으로 사업을 확장하는 전략으로, 국내 유망 스타트업에 대한 지분 투자는 토종 AI 반도체 생태계 육성에도 큰 힘이 될 것"
+  },
+  {
+   "claim": "6,400억 원 규모의 프리 IPO",
+   "url": "https://en.sedaily.com/technology/2026/03/30/ai-chip-startup-rebellions-raises-640-billion-won-at-34",
+   "original": "Rebellions said Wednesday it has completed a 640 billion won ($450 million) pre-IPO funding round."
+  },
+  {
+   "claim": "기업가치는 3조 4,000억 원",
+   "url": "https://en.sedaily.com/technology/2026/03/30/ai-chip-startup-rebellions-raises-640-billion-won-at-34",
+   "original": "Rebellions was valued at 3.4 trillion won ($2.4 billion) in the latest round."
+  },
+  {
+   "claim": "정책자금이 3,000억 원",
+   "url": "https://en.sedaily.com/technology/2026/03/30/ai-chip-startup-rebellions-raises-640-billion-won-at-34",
+   "original": "On the public side, the National Growth Fund contributed 250 billion won and Korea Development Bank invested 50 billion won, bringing total policy funding to 300 billion won."
+  },
+  {
+   "claim": "민간 투자가 3,000억 원",
+   "url": "https://en.sedaily.com/technology/2026/03/30/ai-chip-startup-rebellions-raises-640-billion-won-at-34",
+   "original": "On the private side, Mirae Asset Group served as the anchor investor at the group level, leading 300 billion won in total private investment."
+  },
+  {
+   "claim": "국민성장펀드 2,500억 원과 산업은행 500억 원",
+   "url": "https://en.sedaily.com/technology/2026/03/30/ai-chip-startup-rebellions-raises-640-billion-won-at-34",
+   "original": "On the public side, the National Growth Fund contributed 250 billion won and Korea Development Bank invested 50 billion won, bringing total policy funding to 300 billion won."
+  },
+  {
+   "claim": "같은 3,000억 원이라도 9개월 전",
+   "url": "https://en.sedaily.com/technology/2026/03/30/ai-chip-startup-rebellions-raises-640-billion-won-at-34",
+   "original": "On the public side, the National Growth Fund contributed 250 billion won and Korea Development Bank invested 50 billion won, bringing total policy funding to 300 billion won."
+  },
+  {
+   "claim": "이번에 거론되는 돈은",
+   "url": "https://view.asiae.co.kr/article/2026121318502116945",
+   "original": "투자 규모는 3000억원 안팎으로 거론된다."
+  },
+  {
+   "claim": "조직을 지금 규모의 두 배 넘게 키워 인재 밀도를 더 높이겠습니다",
+   "url": "https://en.sedaily.com/technology/2026/03/30/ai-chip-startup-rebellions-raises-640-billion-won-at-34",
+   "original": "We will now grow our organization to more than double its current size with competitive talent, achieving an even higher level of talent density"
+  },
+  {
+   "claim": "메타와 xAI를 미국 고객으로 겨냥",
+   "url": "https://thenextweb.com/news/rebellions-closes-400m-pre-ipo-round-at-a-2-34b-valuation",
+   "original": "raises $650M in six months and targets Meta and xAI as US customers."
+  },
+  {
+   "claim": "삼성전자와 SK하이닉스가 모두 투자자라서",
+   "url": "https://thenextweb.com/news/rebellions-closes-400m-pre-ipo-round-at-a-2-34b-valuation",
+   "original": "Samsung and SK Hynix are both investors, making supply relationships more structurally secure."
+  },
+  {
+   "claim": "3조 4,000억 원에서 5조 원까지, 47%",
+   "url": "https://zdnet.co.kr/view/?no=20261213201725",
+   "original": "투자가 성사되면 리벨리온의 투자 후 기업가치는 5조원으로 지난 3월 프리 IPO 당시 3조 4000억원보다 약 47% 높아진다."
+  },
+  {
+   "claim": "2025년 매출이 2023년의 약 열 배",
+   "url": "https://en.sedaily.com/technology/2026/03/30/ai-chip-startup-rebellions-raises-640-billion-won-at-34",
+   "original": "The company's revenue last year grew approximately tenfold compared to 2023."
+  },
+  {
+   "claim": "이르면 내년 1분기에 끝나고",
+   "url": "https://zdnet.co.kr/view/?no=20261213201725",
+   "original": "양사 간 논의는 막바지 단계로 이르면 내년 1분기 중 투자 절차를 마무리할 예정이다."
+  },
+  {
+   "claim": "삼성카탈리스트펀드의 첫 국내 투자",
+   "url": "https://zdnet.co.kr/view/?no=20261213201725",
+   "original": "투자가 완료되면 SCF의 첫 국내 기업 투자가 된다."
+  }
+ ]
+}
