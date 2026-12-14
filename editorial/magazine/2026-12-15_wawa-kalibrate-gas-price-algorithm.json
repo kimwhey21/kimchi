@@ -1,0 +1,118 @@
+{
+ "kind": "feature",
+ "series": "매거진",
+ "group": "기업과 기술",
+ "date": "2026-12-15",
+ "slug": "wawa-kalibrate-gas-price-algorithm",
+ "radar_origin": "Fortune: Wawa, Speedway, and 4 other gas chains accused of using AI to raise prices by up to 19 cen",
+ "featured_photo": {
+  "url": "https://images.unsplash.com/photo-1695561324569-5e47c76dc0a3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDQzMzk2fDB8MXxzZWFyY2h8MXx8Z2FzJTIwc3RhdGlvbiUyMHB1bXB8ZW58MHwwfHx8MTc5NzI2ODIzOHww&ixlib=rb-4.1.0&q=80&w=1080",
+  "unsplash_id": "OnmOFmwTlP0",
+  "credit": "Unsplash / Hans Eiskonen"
+ },
+ "sources": [
+  {
+   "name": "폭스29",
+   "title": "Wawa among gas station chains accused of using AI to keep gas prices high: lawsuit",
+   "url": "https://www.fox29.com/news/wawa-among-gas-station-chains-accused-using-ai-keep-gas-prices-high-lawsuit"
+  },
+  {
+   "name": "노스이스트 타임스",
+   "title": "Wawa Among Six Gas Chains Accused in Federal Suit of Using AI to Keep Gas Prices High (2026-12-03)",
+   "url": "https://northeasttimes.com/2026/12/03/wawa-gas-prices-ai-kalibrate-lawsuit/"
+  },
+  {
+   "name": "저널 오브 폴리티컬 이코노미",
+   "title": "Algorithmic Pricing and Competition: Empirical Evidence from the German Retail Gasoline Market (2024)",
+   "url": "https://ideas.repec.org/a/ucp/jpolec/doi10.1086-726906.html"
+  }
+ ],
+ "tags": [
+  "주유소가격",
+  "알고리즘담합",
+  "칼리브레이트"
+ ],
+ "ko": {
+  "title": "와와 주유소 가격을 정하는 알고리즘, 소송까지 간 이유",
+  "search_phrase": "",
+  "title_candidates": [
+   "와와 주유소 가격을 정하는 알고리즘, 소송까지 간 이유",
+   "주유소 AI 가격표, 서로 안 깎는 것도 담합일까",
+   "주유소 알고리즘 소송, 값을 맞춘 것은 누구일까"
+  ],
+  "narrative": [
+   {
+    "heading": "",
+    "body": "길 건너 주유소끼리는 보통 서로 값을 몇 센트씩 깎아 손님을 끕니다.\n그런데 미국의 한 소송은 어떤 주유소들에서는 그 일이 일어나지 않는다고 주장합니다. 가격을 정해 주는 소프트웨어가 같기 때문이라는 것입니다.\n서로 말을 맞춘 적이 없는데 값이 같아진다면, 그것도 담합일까요?"
+   },
+   {
+    "heading": "소송은 체인 여섯 곳과 소프트웨어 회사를 겨눴습니다",
+    "body": "노스이스트 타임스에 따르면 집단소송은 11월 25일 미국 펜실베이니아 동부 연방지방법원에 제기됐습니다.\n원고는 와와(Wawa)에서 기름을 넣었다는 뉴저지 주민과 스피드웨이에서 넣었다는 오하이오 주민입니다.\n피고는 와와, 스피드웨이, 퀵체크, 콰이크 트립, 머피 USA, 터키 힐을 운영하는 EG 아메리카, 그리고 가격 소프트웨어를 만든 칼리브레이트(Kalibrate)입니다.\n소송은 미국 연방 반독점법인 셔먼법 위반을 주장합니다. 아직 어느 주장도 법정에서 입증되지 않았습니다."
+   },
+   {
+    "heading": "칼리브레이트는 무엇을 하는 프로그램일까",
+    "body": "소장은 이 프로그램이 주유기와 가격 표지판에 바로 연결돼, 주변 경쟁 주유소의 데이터를 바탕으로 가격을 정한다고 설명합니다.\n옆 주유소보다 값을 낮춰 손님을 끄는 대신 높은 값을 유지하게 한다는 것이 원고의 주장입니다.\n원고는 칼리브레이트가 고객에게 보낸 이런 문구를 근거로 듭니다. 알고리즘에 가격 결정을 맡긴 고객에게는 이런 일이 생긴다는 내용입니다.\n“가격 변동이 줄었고, 총마진은 크게 늘었으며, 이제는 더 예측하기 쉬워졌습니다”\n주유소 운영자가 소프트웨어의 결정을 직접 바꿀 수는 있습니다. 그래도 소장은 칼리브레이트가 가격 결정 대부분을 맡기도록 권한다고 적었습니다."
+   },
+   {
+    "heading": "‘최대 19센트’는 어디서 나온 숫자일까",
+    "body": "원고는 이 방식이 갤런당 평균 약 4센트, 이 소프트웨어를 쓰는 주유소가 많은 지역에서는 최대 19센트까지 값을 올렸다고 추정합니다.\n폭스29는 이 숫자가 피고의 실제 판매 자료에서 잰 값이 아니라고 짚었습니다. 독일 주유소를 연구한 결과를 최근 미국 가격에 적용한 추정이라는 것입니다.\n그 독일 연구는 저널 오브 폴리티컬 이코노미에 실린 논문입니다. 소프트웨어가 널리 쓰이기 시작한 2017년 이후 독일 주유소 시장을 분석했습니다.\n결과는 단순하지 않습니다. 소프트웨어를 도입하면 마진이 올랐지만 독점이 아닌 주유소에서만 그랬고, 경쟁자가 하나나 둘뿐인 시장에서는 모든 주유소가 도입했을 때만 올랐습니다."
+   },
+   {
+    "heading": "피고 쪽 답은 이렇습니다",
+    "body": "칼리브레이트의 최고경영자는 소장이 소매 연료 산업과 가격 기술이 어떻게 작동하는지에 대한 근본적인 오해를 보여 준다고 반박했습니다.\n다른 회사들도 연료 가격 소프트웨어를 만들고, 자신이 아는 한 경쟁하는 주유소 체인 사이에서 가격을 조율하는 소프트웨어는 없다고도 했습니다.\n와와는 주장에 근거가 없다는 입장입니다.\n소장에 따르면 와와는 2014년 이 시스템을 처음 샀고 2021년에도 칼리브레이트의 고객 목록에 있었습니다. 지금도 쓰는지는 분명하지 않습니다.\n캐나다 경쟁청은 2024년 2월 칼리브레이트에 대한 조사에 들어갔다고 소장은 적었습니다.\n주유소 이웃들이 같은 프로그램을 쓰고, 그래서 값이 비슷해졌다면 그 책임은 누구에게 있을까요?"
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "claim": "11월 25일",
+   "url": "https://northeasttimes.com/2026/12/03/wawa-gas-prices-ai-kalibrate-lawsuit/",
+   "original": "The proposed class action was filed Nov. 25 in the U.S. District Court for the Eastern District of Pennsylvania"
+  },
+  {
+   "claim": "가격 변동이 줄었고, 총마진은 크게 늘었으며, 이제는 더 예측하기 쉬워졌습니다",
+   "url": "https://northeasttimes.com/2026/12/03/wawa-gas-prices-ai-kalibrate-lawsuit/",
+   "original": "there is less fluctuation and gross margins have increased significantly and are now more predictable"
+  },
+  {
+   "claim": "갤런당 평균 약 4센트",
+   "url": "https://www.fox29.com/news/wawa-among-gas-station-chains-accused-using-ai-keep-gas-prices-high-lawsuit",
+   "original": "The plaintiffs estimate the alleged scheme added about 4 cents per gallon on average, and as much as 19 cents in areas where many stations use the software."
+  },
+  {
+   "claim": "최대 19센트",
+   "url": "https://www.fox29.com/news/wawa-among-gas-station-chains-accused-using-ai-keep-gas-prices-high-lawsuit",
+   "original": "The plaintiffs estimate the alleged scheme added about 4 cents per gallon on average, and as much as 19 cents in areas where many stations use the software."
+  },
+  {
+   "claim": "2017년 이후",
+   "url": "https://ideas.repec.org/a/ucp/jpolec/doi10.1086-726906.html",
+   "original": "where software became widely available in 2017"
+  },
+  {
+   "claim": "경쟁자가 하나나 둘뿐인 시장에서는 모든 주유소가 도입했을 때만 올랐습니다",
+   "url": "https://ideas.repec.org/a/ucp/jpolec/doi10.1086-726906.html",
+   "original": "In duopoly and triopoly markets, margins increase only if all stations adopt"
+  },
+  {
+   "claim": "피고의 실제 판매 자료에서 잰 값이 아니라고",
+   "url": "https://www.fox29.com/news/wawa-among-gas-station-chains-accused-using-ai-keep-gas-prices-high-lawsuit",
+   "original": "They are not measured from the defendants' own sales."
+  },
+  {
+   "claim": "2014년",
+   "url": "https://www.fox29.com/news/wawa-among-gas-station-chains-accused-using-ai-keep-gas-prices-high-lawsuit",
+   "original": "According to the lawsuit, Wawa first bought Kalibrate's pricing system in 2014."
+  },
+  {
+   "claim": "2021년에도",
+   "url": "https://www.fox29.com/news/wawa-among-gas-station-chains-accused-using-ai-keep-gas-prices-high-lawsuit",
+   "original": "The suit says Kalibrate still listed Wawa as a client in 2021"
+  },
+  {
+   "claim": "2024년 2월",
+   "url": "https://www.fox29.com/news/wawa-among-gas-station-chains-accused-using-ai-keep-gas-prices-high-lawsuit",
+   "original": "Canada's Competition Bureau opened an inquiry into Kalibrate in February 2024."
+  }
+ ]
+}
