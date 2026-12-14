@@ -7133,10 +7133,14 @@
 "web": ""
 },
 "0227D0": {
-"corp": null,
-"en": "",
-"name": "",
-"pref": false
+"corp": "02040710",
+"en": "Woori Investment No1 Special Purpose Acquisition Co., Ltd.",
+"founded": "2026",
+"industry": "Brokerage & asset management",
+"ksic": "661",
+"name": "Woori Investment No1 Special Purpose Acquisition",
+"pref": false,
+"web": ""
 },
 "023000": {
 "corp": "00191588",
