@@ -255,8 +255,8 @@
      - 시세 예가 있으면 `{"kind": "price_history", "section": 3, "price_file": "data/price_kr_<날짜>.json", "args": {"ticker": "KS11", "title": "..."}, "alt": "..."}`
    - 본문에 마크다운 볼드(`**`)를 쓰지 않습니다. 강조는 `<b>…</b>`. 포지션 화법("제가 매수") 금지.
 5. **관문.** `python -m src.feature_gate editorial/guides/ko_<slug>.json --graphics <그래픽 수>` — 통과 전에는
-   커밋하지 않습니다. → `WORDPRESS_URL= WORDPRESS_USERNAME= WORDPRESS_APP_PASSWORD= python -m src.publish_feature
-   editorial/guides/ko_<slug>.json --render-only` → `output/features/<slug>/`의 그래픽을 `Read`로 봅니다.
+   커밋하지 않습니다. → `python3 -m src.publish_feature editorial/guides/ko_<slug>.json --render-only`(명령 앞에 아무것도
+   붙이지 않습니다 — `--render-only`가 워드프레스 접속 정보를 스스로 비웁니다) → `output/features/<slug>/`의 그래픽을 `Read`로 봅니다.
 6. `python -m scripts.commit_push "가이드: <제목>" editorial/guides/ko_<slug>.json` — 거부·rebase·재시도까지 한 번에. push 뒤 워크플로를 기다리지도 조회하지도 않습니다(`sleep`·Actions 폴링 금지 — 2026-09-25 감사에서 턴만 쓰고 완료를 본 적이 없습니다).
 7. 휴대폰 알림 한 번(PushNotification): `가이드 커밋: <제목> — 몇 분 안에 https://fermata.it.kr/<slug>/ 로 공개되고,
    네이버에는 10분 안에 전문이 올라갑니다.` 건너뛰었거나 실패했을 때도 한 번, 이유와 함께.

@@ -775,6 +775,56 @@ class KrxPricesTest(unittest.TestCase):
         self.assertEqual(len(daum.failed), 7)
         self.assertTrue(daum.down)
 
+    def test_daum_is_asked_again_after_a_pause_and_resumes(self):
+        """2026-12-14 17:05: 러너에서 다음이 끊겼다가 17:50에는 정상 — 멈춘 뒤에도 DAUM_REPROBE초 뒤 다시 묻고, 돌아오면 이어서 받는다."""
+        from unittest import mock
+        body = {"data": [{"date": "2026-12-11 00:00:00", "tradePrice": 100.0, "prevClosingPrice": 99.0}]}
+        ok = mock.Mock(json=lambda: body)
+        answers = [sdb.StockDBError("timeout")] * sdb.DAUM_TRIP + [ok, ok]
+        clock = [1000.0]
+        daum = sdb.Daum(mock.Mock(), now=dt.datetime(2026, 12, 14, 17, 10, tzinfo=sdb.KST))
+        with mock.patch.object(sdb, "_get", side_effect=answers) as got, mock.patch.object(sdb.time, "sleep"), \
+                mock.patch.object(sdb.time, "monotonic", side_effect=lambda: clock[0]):
+            for code in ("1", "2", "3", "4", "5", "6"):
+                daum.days(code)
+            self.assertEqual(got.call_count, sdb.DAUM_TRIP)   # 6은 묻지 않았다(멈춘 직후)
+            clock[0] += sdb.DAUM_REPROBE
+            self.assertEqual(len(daum.days("7")), 1)           # 시간이 지나 다시 물었고 돌아왔다
+            self.assertIsNone(daum.down)
+            self.assertEqual(len(daum.days("8")), 1)
+        self.assertEqual(daum.outages, 1)
+
+    def test_recover_refetches_failed_codes_once_daum_is_back(self):
+        from unittest import mock
+        body = {"data": [{"date": "2026-12-11 00:00:00", "tradePrice": 100.0, "prevClosingPrice": 99.0}]}
+        ok = mock.Mock(json=lambda: body)
+        answers = [sdb.StockDBError("timeout")] * sdb.DAUM_TRIP + [sdb.StockDBError("timeout")] + [ok] * 7
+        daum = sdb.Daum(mock.Mock(), now=dt.datetime(2026, 12, 14, 17, 10, tzinfo=sdb.KST))
+        daily = {}
+        with mock.patch.object(sdb, "_get", side_effect=answers), mock.patch.object(sdb.time, "sleep"):
+            for code in ("1", "2", "3", "4", "5", "6", "7"):
+                daily[code] = daum.days(code)
+
+            def refetch(code):
+                daily[code] = daum.days(code)
+                return daily[code]
+            left = daum.recover(refetch)
+        self.assertEqual(left, [])
+        self.assertTrue(all(daily[c] for c in daily))   # 끊긴 동안 못 받은 일곱 종목을 모두 다시 받았다
+        self.assertIsNone(daum.down)
+
+    def test_recover_gives_up_after_the_wait_and_keeps_the_codes(self):
+        """끝까지 안 돌아오면 못 받은 종목을 그대로 돌려준다 — 그 종목은 사진·거래소·야후·네이버로 확인한다(기준은 그대로)."""
+        from unittest import mock
+        daum = sdb.Daum(mock.Mock())
+        with mock.patch.object(sdb, "_get", side_effect=sdb.StockDBError("timeout")) as got, mock.patch.object(sdb.time, "sleep"):
+            for code in ("1", "2", "3", "4", "5", "6"):
+                daum.days(code)
+            left = daum.recover(lambda code: daum.days(code), wait=sdb.DAUM_REPROBE * 3)
+        self.assertEqual(left, ["1", "2", "3", "4", "5", "6"])
+        self.assertTrue(daum.down)
+        self.assertEqual(got.call_count, sdb.DAUM_TRIP + 3)   # 다시 묻기 세 번, 그 뒤로는 묻지 않는다
+
     def test_holiday_is_not_a_session(self):
         self.assertFalse(sdb.in_krx_session(dt.datetime(2026, 10, 5, 10, 0, tzinfo=sdb.KST)))
         self.assertTrue(sdb.in_krx_session(dt.datetime(2026, 10, 6, 10, 0, tzinfo=sdb.KST)))

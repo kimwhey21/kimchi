@@ -255,6 +255,43 @@ class MacBeatsTest(unittest.TestCase):
         self.assertIn("!state/mac_beats.json", (ROOT / ".gitignore").read_text(encoding="utf-8"))
 
 
+class KrxCalendarTest(unittest.TestCase):
+    """거래소 휴장일 조회와 표를 매일 맞춘다(2026-12-14) — 사람이 공고를 보고 확인 표시를 하던 일을 대신한다."""
+
+    def table(self, year: str) -> dict:
+        return {d: "x" for d in daily_proof.KRX_HOLIDAYS if d.startswith(year)}
+
+    def test_matching_year_counts_as_confirmed(self) -> None:
+        issues, ok, note = daily_proof.krx_calendar_check(dt.date(2026, 12, 14), fetch=self.table)
+        self.assertEqual((issues, ok, note), ([], {"2026", "2027"}, ""))
+
+    def test_a_new_exchange_holiday_is_flagged(self) -> None:
+        """해 중간에 생긴 임시공휴일(2026-06-03 지방선거처럼) — 거래소가 올린 날 잡는다."""
+        def fetch(year):
+            out = self.table(year)
+            if year == "2027":
+                out["2027-04-07"] = "임시공휴일"
+            return out
+        issues, ok, _ = daily_proof.krx_calendar_check(dt.date(2027, 3, 2), fetch=fetch)
+        self.assertEqual(ok, set())
+        self.assertIn("거래소에만: 2027-04-07 임시공휴일", issues[0])
+
+    def test_not_yet_published_and_lookup_failure_fall_back_to_the_table_mark(self) -> None:
+        issues, ok, note = daily_proof.krx_calendar_check(dt.date(2027, 12, 2), fetch=lambda y: self.table(y) if y == "2027" else {})
+        self.assertEqual((issues, ok), ([], {"2027"}))
+        self.assertIn("2028년 거래소 미게시", note)
+        def broken(year):
+            raise RuntimeError("timeout")
+        issues, ok, note = daily_proof.krx_calendar_check(dt.date(2026, 12, 14), fetch=broken)
+        self.assertEqual((issues, ok), ([], set()))
+        self.assertIn("조회 못 함", note)
+
+    def test_calendar_warning_is_lifted_only_by_a_match(self) -> None:
+        with mock.patch.object(daily_proof, "KRX_HOLIDAYS_CONFIRMED", {"2026"}):
+            self.assertTrue(any("2027년 휴장일(계산값)" in i for i in daily_proof.calendar_issues(dt.date(2026, 12, 14))))
+            self.assertFalse(any("2027년 휴장일(계산값)" in i for i in daily_proof.calendar_issues(dt.date(2026, 12, 14), {"2027"})))
+
+
 class ScreenAndMessageTest(unittest.TestCase):
     def test_page_parse(self) -> None:
         html = '<div class="fs-price">₩1,841,000 <small>+8,000 ( +0.44% )</small></div><div class="fs-mute">At close: Oct 2, 2026 · KRW · Korea Exchange</div>'
@@ -295,6 +332,42 @@ class ScreenAndMessageTest(unittest.TestCase):
                 mock.patch.object(stock_db, "locked", return_value={"351330": [3455.0, 3475.0]}):
             issues, n, ok = daily_proof.screen_issues(session, ["351330"], dt.datetime(2026, 10, 8, 23, 30, tzinfo=daily_proof.KST))
         self.assertEqual((issues, n, ok), ([], 2, 2))
+
+    def test_screen_uses_snapshot_and_krx_when_daum_is_down(self) -> None:
+        """2026-12-13 23:30: 러너에서 다음이 시간 초과 — 남은 두 원천(사진·잠근 거래소)이 같은 값이면 맞춤, 다르면 '확인 못 함'.
+        날짜 기준은 가장 최근 사진 파일의 날. 원천이 하나뿐이면 맞춤으로 세지 않는다(기준을 낮추지 않는다)."""
+        pages = {"/": 'KOSPI · Dec 11 close</span><b>5,300.00</b>',
+                 "/stocks/000001/": '<div class="fs-price">₩1,000 <small></small></div>At close: Dec 11, 2026 ·',
+                 "/stocks/000002/": '<div class="fs-price">₩2,000 <small></small></div>At close: Dec 11, 2026 ·',
+                 "/stocks/000003/": '<div class="fs-price">₩3,000 <small></small></div>At close: Dec 10, 2026 ·',
+                 "/stocks/000004/": '<div class="fs-price">₩4,000 <small></small></div>At close: Dec 11, 2026 ·'}
+        session = mock.Mock()
+        session.get.side_effect = lambda url, **kw: mock.Mock(status_code=200, text=pages[url.replace(daily_proof.BASE, "")])
+        snap = {"000001": [1000, 990], "000002": [2000, 1990], "000003": [3000, 2990]}
+        krx = {"000001": [1000.0, 990.0], "000002": [2010.0, 1990.0], "000003": [3000.0, 2990.0]}
+        from src import stock_db
+        with mock.patch.object(daily_proof.fetch_kr, "_fetch_naver_index_daily", return_value=[("2026-12-11", 5300.0)]), \
+                mock.patch.object(daily_proof.fetch_kr, "_fetch_daum_days", side_effect=ValueError("다음 금융 시간 초과")), \
+                mock.patch.object(daily_proof, "latest_snapshot_day", return_value="2026-12-11"), \
+                mock.patch.object(stock_db, "snapshot_close", return_value=snap), mock.patch.object(stock_db, "locked", return_value=krx):
+            issues, n, ok = daily_proof.screen_issues(session, ["000001", "000002", "000003", "000004"],
+                                                      dt.datetime(2026, 12, 13, 23, 30, tzinfo=daily_proof.KST))
+        self.assertEqual((n, ok), (5, 2))   # 홈 + 000001
+        self.assertTrue(any(i.startswith("000002: 원천끼리 맞는 값이 없어") for i in issues))   # 사진·거래소가 다르다
+        self.assertTrue(any(i.startswith("000003: 화면 날짜 2026-12-10 / 사진 최신 2026-12-11") for i in issues))
+        self.assertTrue(any(i.startswith("000004: 원천끼리 맞는 값이 없어") for i in issues))   # 원천 없음 — 맞춤으로 세지 않는다
+        self.assertFalse(any("화면 대조 실패" in i for i in issues))
+
+    def test_latest_snapshot_day_is_the_last_trading_day(self) -> None:
+        import tempfile
+        from src import stock_db
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = Path(tmp)
+            for d in ("2026-12-10", "2026-12-11", "2026-12-14"):
+                (folder / f"{d}.json").write_text(json.dumps({"close": {"005930": [1, 1]}}), encoding="utf-8")
+            with mock.patch.object(stock_db, "SNAPSHOTS", folder):
+                self.assertEqual(daily_proof.latest_snapshot_day(dt.date(2026, 12, 13)), "2026-12-11")
+                self.assertEqual(daily_proof.latest_snapshot_day(dt.date(2026, 12, 14)), "2026-12-14")
 
     def test_compose(self) -> None:
         ok = daily_proof.compose(dt.date(2026, 10, 6), {"숫자": "2,800건", "작업": "9/9"}, [])
@@ -343,7 +416,9 @@ class CalendarTablesTest(unittest.TestCase):
         with mock.patch.object(daily_proof, "KRX_LATE_CLOSE_CONFIRMED", set()):
             self.assertTrue(any("수능일 장 시간" in x for x in c("2026-11-10")))   # 공고 확인 전에는 2주 전부터 알린다
         self.assertFalse(any("수능일 장 시간" in x for x in c("2026-11-10")))       # 2026-11-06 거래소 발표와 대조해 확인했다
-        self.assertTrue(any("2027년 휴장일(계산값)" in x for x in c("2026-12-01")))
+        with mock.patch.object(daily_proof, "KRX_HOLIDAYS_CONFIRMED", {"2026"}):
+            self.assertTrue(any("2027년 휴장일(계산값)" in x for x in c("2026-12-01")))
+        self.assertFalse(any("2027년 휴장일(계산값)" in x for x in c("2026-12-01")))   # 2026-12-14 거래소 조회와 대조해 확인했다
         late = c("2027-12-02")
         self.assertTrue(any("2028년 휴장일이 stock_db" in x for x in late))
         self.assertTrue(any("뉴욕증시 2028년" in x for x in late))

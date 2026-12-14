@@ -97,7 +97,31 @@ KRX_HOLIDAYS = {
 # 10:00~16:30, 시간외 16:40부터). 거래소가 수능 직전에 내는 공고로 다시 확인하고, 해마다 다음 수능일을 더한다.
 KRX_LATE_CLOSE = {"2026-11-19": (dt.time(10, 0), dt.time(16, 30))}
 # 거래소 공고와 대조를 마친 것(2026-10-05) — 밤 증명서(daily_proof.calendar_issues)가 비어 있는 해·날을 때맞춰 경고한다.
-KRX_HOLIDAYS_CONFIRMED = {"2026"}          # 2027은 계산값 — 12월 거래소 휴장일 공고와 대조한 뒤 더한다
+KRX_HOLIDAYS_CONFIRMED = {"2026", "2027"}  # 2027: 2026-12-14 거래소 휴장일 조회(open.krx.co.kr)와 16일 모두 일치 — 계산값이 맞았다
+# 밤 증명서가 이 표를 거래소 휴장일 조회와 매일 맞춘다(2026-12-14, daily_proof.krx_calendar_check) — 해마다 사람이 대조하던 일을
+# 기계가 하고, 해 중간에 생긴 임시공휴일(2026-06-03 지방선거처럼)도 거래소가 올리는 날 바로 잡는다.
+KRX_HOLIDAY_PAGE = "https://open.krx.co.kr/contents/MKD/01/0110/01100305/MKD01100305.jsp"
+
+
+def krx_official_holidays(year: str, session: requests.Session | None = None) -> dict[str, str]:
+    """거래소 휴장일 조회 {날짜: 이름}. 그해 것을 아직 안 올렸으면 {}. 못 받으면 StockDBError.
+    파이썬 기본 이름(python-requests)으로 물으면 빈 응답을 준다(2026-12-14 실측) — 이 프로그램 이름을 그대로 밝힌다."""
+    s = session or requests.Session()
+    headers = {"Referer": KRX_HOLIDAY_PAGE, "User-Agent": "market-brief/1.0"}
+    try:
+        otp = s.get("https://open.krx.co.kr/contents/COM/GenerateOTP.jspx",
+                    params={"bld": "MKD/01/0110/01100305/mkd01100305_01", "name": "form"}, headers=headers, timeout=20).text.strip()
+        if not otp:
+            raise StockDBError("거래소 휴장일 조회: 인증 문자열이 비었습니다")
+        body = s.post("https://open.krx.co.kr/contents/OPN/99/OPN99000001.jspx",
+                      data={"search_bas_yy": year, "gridTp": "KRX", "pagePath": KRX_HOLIDAY_PAGE.split("krx.co.kr")[1], "code": otp},
+                      headers=headers, timeout=20).json()
+    except (requests.RequestException, ValueError) as error:
+        raise StockDBError(f"거래소 휴장일 조회: {type(error).__name__}") from error
+    rows = body.get("block1") if isinstance(body, dict) else None
+    if rows is None:
+        raise StockDBError("거래소 휴장일 조회: 응답에 block1이 없습니다")
+    return {str(r["calnd_dd"]): str(r.get("holdy_nm") or "") for r in rows if str(r.get("calnd_dd") or "").startswith(year)}
 KRX_LATE_CLOSE_CONFIRMED: set[str] = {"2026-11-19"}   # 수능일 장 시간은 거래소가 수능 직전에 공고한다 — 확인한 날을 더한다(11/19: 2026-11-05 거래소 발표 10:00~16:30, 뉴스핌·아시아경제·파이낸셜뉴스)
 
 
@@ -328,6 +352,10 @@ DAUM = "https://finance.daum.net/api"
 SNAPSHOTS = ROOT / "data" / "krx_close"
 DAUM_PAUSE = 0.1
 DAUM_TRIP = 5           # 다음이 연달아 이만큼 실패하면 이번 실행에서는 더 묻지 않는다(종목마다 26초씩 기다리지 않게)
+# 멈춘 뒤에도 이만큼 지나면 한 번 다시 묻는다 — 러너에서 다음이 몇 분 끊겼다 돌아오는 일이 있었다(2026-12-09·12-14 17:05: 전 종목
+# 시간 초과, 같은 날 16:20·17:50에는 정상). 돌아오면 이어서 받고, 못 받은 종목은 끝에 한 번 더 묻는다(Daum.recover).
+DAUM_REPROBE = 90       # 초
+DAUM_WAIT = 600         # 끝에서 다음이 돌아오기를 기다리는 최대 시간(초) — 그 뒤에도 안 되면 사진·거래소·야후·네이버로 확인한다
 
 
 class Daum:
@@ -336,9 +364,11 @@ class Daum:
     def __init__(self, session: requests.Session, now: dt.datetime | None = None):
         self.session, self.streak, self.down, self.failed = session, 0, None, []
         self.now = now   # 시험용 — 없으면 지금(KST)
+        self.down_at = 0.0   # 멈춘(또는 마지막으로 다시 물은) 시각(time.monotonic)
+        self.outages = 0     # 이번 실행에서 멈춘 횟수 — 돌아왔어도 알림에 남긴다
 
     def get(self, path: str, code: str, params: dict | None = None) -> dict | None:
-        if self.down:
+        if self.down and time.monotonic() - self.down_at < DAUM_REPROBE:
             self.failed.append(code)
             return None
         try:
@@ -347,13 +377,41 @@ class Daum:
         except (StockDBError, ValueError) as error:
             self.failed.append(code)
             self.streak += 1
-            if self.streak >= DAUM_TRIP:
+            if self.down:
+                self.down_at = time.monotonic()   # 다시 물었는데도 안 된다 — 또 기다린다
+            elif self.streak >= DAUM_TRIP:
                 self.down = f"{DAUM_TRIP}번 연달아 실패 — 마지막: {error}"
-                print(f"[경고] 다음 금융이 {self.down}. 이번 실행은 사진만으로 확인합니다.", flush=True)
+                self.down_at = time.monotonic()
+                self.outages += 1
+                print(f"[경고] 다음 금융이 {self.down}. {DAUM_REPROBE}초마다 다시 묻습니다.", flush=True)
             return None
+        if self.down:
+            print(f"[안내] 다음 금융이 돌아왔습니다({code}) — 이어서 받습니다.", flush=True)
+            self.down = None
         self.streak = 0
         time.sleep(DAUM_PAUSE)
         return body
+
+    def recover(self, fetch, wait: float = DAUM_WAIT) -> list[str]:
+        """못 받은 종목을 끝에서 한 번 더 묻는다. 다음이 멈춘 채면 `wait`초까지 DAUM_REPROBE마다 다시 물어 본다.
+        `fetch(code)`가 빈 값을 돌려준 종목만 남겨 돌려준다(그 종목은 다른 원천으로 확인한다 — 품질 기준은 그대로)."""
+        codes = list(dict.fromkeys(self.failed))
+        if not codes:
+            return []
+        for _ in range(int(wait // DAUM_REPROBE) if self.down else 0):   # 횟수로 묶는다 — 시계가 멈춘(시험) 때도 끝난다
+            time.sleep(max(0.0, DAUM_REPROBE - (time.monotonic() - self.down_at)))
+            self.down_at -= DAUM_REPROBE   # 기다린 만큼 — 아래 fetch가 반드시 실제로 묻게
+            self.failed = []
+            if fetch(codes[0]):
+                codes = codes[1:]
+            if not self.down:
+                break
+        if self.down:
+            return codes
+        self.failed = []
+        left = [code for code in codes if not fetch(code)]
+        print(f"[안내] 다음 금융 다시 묻기: {len(codes)}종목 중 {len(codes) - len(left)}종목 받음", flush=True)
+        return left
 
     def days(self, code: str, rows: int = 1) -> list[dict]:
         """일별 시세, 오래된 것부터 [{d, c, base, o, h, l, v, val, shares}]. `base`는 거래소 기준가(배당락 등으로 전일 종가와 다를 수 있다)."""
@@ -1513,6 +1571,11 @@ def run(*, detail_all: bool, do_push: bool, out: Path | None, limit: int | None 
         daily[row["code"]] = daum.days(row["code"], HISTORY_DAYS if row["code"] in wanted else 2)   # 두 줄 — 기준가 다툼을 가릴 전일 종가(감사 F-176)
         if n % 500 == 0:
             print(f"  다음 일별 시세 {n}/{len(listing)} (실패 {len(daum.failed)})", flush=True)
+
+    def refetch(code: str) -> list[dict]:
+        daily[code] = daum.days(code, HISTORY_DAYS if code in wanted else 2)
+        return daily[code]
+    daum.recover(refetch)
     snap_days = sorted(p.stem for p in SNAPSHOTS.glob("20*.json")) if SNAPSHOTS.exists() else []
     fallback_day = next((d for d in reversed(snap_days) if snapshot_close(d)), "")
     needed = {rows[-1]["d"] for rows in daily.values() if rows} | ({fallback_day} if fallback_day else set())
@@ -1532,6 +1595,8 @@ def run(*, detail_all: bool, do_push: bool, out: Path | None, limit: int | None 
         notes.append(f"차트·52주 범위를 다음에서 못 받아 네이버 통합값이 남은 종목 {len(no_hist)}개: {', '.join(no_hist[:15])}")
     if daum.down:
         notes.append(f"다음 금융: {daum.down}")
+    elif daum.outages:
+        notes.append(RESOLVED + f"다음 금융이 이번 실행에서 {daum.outages}번 끊겼다가 돌아와 다시 받았습니다")
     quiet = [n for n in notes if n.startswith(RESOLVED)]
     loud = [n for n in notes if not n.startswith(RESOLVED)]
     if quiet:

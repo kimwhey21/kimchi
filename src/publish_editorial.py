@@ -826,6 +826,9 @@ def main() -> None:
         help="영어판만 올리고 한국어판은 건드리지 않습니다 (지난 영어 글 고치기용).",
     )
     args = parser.parse_args()
+    if args.render_only:
+        from src.publish_feature import blank_wordpress   # 그림만 — 접속 정보를 스스로 비운다(2026-12-14)
+        blank_wordpress()
 
     if args.paths:
         paths = [Path(p) for p in args.paths]

@@ -48,6 +48,11 @@ jobs:
           # 시각이 지난 작업(종가 사진 등)은 스크립트가 스스로 '창 밖'으로 끝낸다.
           since=$(date -u -d '60 minutes ago' +%Y-%m-%dT%H:%M:%SZ)
           window="최근 60분"
+          if [ "$RETRY" = "true" ]; then
+            # 재시도는 두 번이다(종목 DB 17:50·18:40 KST, 2026-12-14) — 18:40은 17:05 실행까지 봐야 하므로 120분을 본다
+            since=$(date -u -d '120 minutes ago' +%Y-%m-%dT%H:%M:%SZ)
+            window="최근 120분"
+          fi
           if [ -n "$CRON" ]; then
             set -f; set -- $CRON; set +f
             sched=$(date -u -d "$(date -u +%F) $(printf '%02d:%02d' "$2" "$1")" +%s) || go true "예약 시각을 못 읽어 그대로 돕니다"

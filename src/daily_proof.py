@@ -87,15 +87,45 @@ PAUSED_ARTIFACTS = ({"미국장 프리뷰", "주말 Checkpoint", "주간 결산"
 MAC_WEEKLY = {"threads_refresh": (6, "21:30"), "search_snapshot": (6, "22:00")}   # 월요일 네이버 전수 점검은 10/8 내렸다   # (weekday, 시각)
 
 
-def calendar_issues(today: dt.date) -> list[str]:
+def krx_calendar_check(today: dt.date, fetch=None) -> tuple[list[str], set[str], str]:
+    """한국거래소 휴장일 표(stock_db.KRX_HOLIDAYS)를 거래소 휴장일 조회와 맞춘다(2026-12-14) — (경고, 맞은 해, 안내).
+
+    올해와(12월에는) 다음 해를 본다. 거래소가 그해 것을 올렸는데 표와 하루라도 다르면 경고한다(해 중간에 생긴 임시공휴일 포함).
+    날짜가 모두 같으면 그해는 '맞은 해'다 — 사람이 하던 공고 대조를 대신한다. 조회를 못 하면 경고 없이 안내만 남기고
+    표의 확인 표시(KRX_HOLIDAYS_CONFIRMED)로 돌아간다 — 전보다 느슨해지지 않는다."""
+    from src import stock_db
+    fetch = fetch or stock_db.krx_official_holidays
+    issues, ok, notes = [], set(), []
+    for year in [str(today.year)] + ([str(today.year + 1)] if today.month == 12 else []):
+        try:
+            official = fetch(year)
+        except Exception as exc:  # noqa: BLE001 — 조회 실패는 안내로 남기고 표 확인 표시로 돌아간다
+            return issues, ok, f"거래소 휴장일 조회 못 함({str(exc)[:60]})"
+        if not official:
+            notes.append(f"{year}년 거래소 미게시")
+            continue
+        ours = {d for d in KRX_HOLIDAYS if d.startswith(year)}
+        only_krx, only_ours = sorted(set(official) - ours), sorted(ours - set(official))
+        if only_krx or only_ours:
+            detail = " / ".join(part for part in (
+                ("거래소에만: " + ", ".join(f"{d} {official[d]}" for d in only_krx)) if only_krx else "",
+                ("표에만: " + ", ".join(only_ours)) if only_ours else "") if part)
+            issues.append(f"달력: 한국거래소 {year}년 휴장일이 거래소 조회와 다릅니다 — {detail} (stock_db.KRX_HOLIDAYS를 고치십시오)")
+        else:
+            ok.add(year)
+    return issues, ok, " · ".join(notes)
+
+
+def calendar_issues(today: dt.date, krx_matched: set[str] | frozenset[str] = frozenset()) -> list[str]:
     """해마다 사람이 채워야 하는 표가 비었으면 때맞춰 경고한다(2026-10-05) — 고칠 때까지 매일 뜬다.
-    한국·미국 휴장일은 12월 1일부터 다음 해, 수능일은 7월 1일부터 그해, 수능 장 시간은 그 2주 전부터 거래소 공고 확인."""
+    한국·미국 휴장일은 12월 1일부터 다음 해, 수능일은 7월 1일부터 그해, 수능 장 시간은 그 2주 전부터 거래소 공고 확인.
+    `krx_matched`: 그날 밤 거래소 휴장일 조회와 날짜가 모두 맞은 해(krx_calendar_check) — 확인 표시와 같게 본다."""
     out = []
     nxt = str(today.year + 1)
     if today.month == 12:
         if not any(d.startswith(nxt) for d in KRX_HOLIDAYS):
             out.append(f"달력: 한국거래소 {nxt}년 휴장일이 stock_db.KRX_HOLIDAYS에 없습니다 — 거래소 공고로 넣으십시오")
-        elif nxt not in KRX_HOLIDAYS_CONFIRMED:
+        elif nxt not in KRX_HOLIDAYS_CONFIRMED and nxt not in krx_matched:
             out.append(f"달력: 한국거래소 {nxt}년 휴장일(계산값)을 거래소 공고와 대조하고 KRX_HOLIDAYS_CONFIRMED에 더하십시오")
         if not any(d.startswith(nxt) for d in US_HOLIDAYS):
             out.append(f"달력: 뉴욕증시 {nxt}년 휴장일이 daily_proof.US_HOLIDAYS에 없습니다")
@@ -361,6 +391,7 @@ def screen_issues(session: requests.Session, codes: list[str], now: dt.datetime)
             ok += 1
     except (requests.RequestException, ValueError) as exc:
         issues.append(f"홈 코스피 대조 실패: {exc}")
+    daum_down = None
     for code in codes:
         try:
             r = session.get(f"{BASE}/stocks/{code}/", headers=UA, timeout=60)
@@ -368,23 +399,30 @@ def screen_issues(session: requests.Session, codes: list[str], now: dt.datetime)
                 issues.append(f"본진 종목 페이지 HTTP {r.status_code}: {BLOCKED}")
                 break
             close, day = page_quote(r.text)
-            daum = fetch_kr._fetch_daum_days(code, rows=1)
         except (requests.RequestException, ValueError) as exc:
             issues.append(f"{code}: 화면 대조 실패 — {exc}")
             continue
+        try:
+            daum = fetch_kr._fetch_daum_days(code, rows=1)
+        except (requests.RequestException, ValueError) as exc:
+            # 다음이 끊긴 밤(2026-12-13 23:30 러너에서 시간 초과)은 남은 두 원천(15시 반 사진·15:53에 잠근 거래소 값)으로 맞춘다 —
+            # 둘이 같은 값일 때만 맞춤으로 센다(기준은 그대로 '원천 둘 이상'). 최신 날짜는 가장 최근 사진 파일의 날이다.
+            daum_down = daum_down or str(exc)
+            daum = None
         n += 1
-        if not daum:
+        if daum is not None and not daum:
             issues.append(f"{code}: 다음 일별 시세 없음")
             continue
         if close is None or day is None:
             issues.append(f"{code}: 페이지에서 가격·날짜를 못 읽었습니다(HTTP {r.status_code})")
             continue
-        if day != daum[-1][0]:
-            issues.append(f"{code}: 화면 날짜 {day} / 다음 최신 {daum[-1][0]} — 페이지가 갱신되지 않았습니다")
+        latest = daum[-1][0] if daum else latest_snapshot_day(now.date())
+        if day != latest:
+            issues.append(f"{code}: 화면 날짜 {day} / {'다음' if daum else '사진'} 최신 {latest} — 페이지가 갱신되지 않았습니다")
             continue
         # 원천 둘 이상이 같은 값과 맞춘다(2026-10-10: 10/8 351330은 다음만 ₩3,440이고 사진·잠근 거래소·야후는 ₩3,455 — 화면이 맞았는데
         # 다음 하나와만 맞춰 '틀림'이 떴다). 원천: 다음 · 15시 반 사진 · 15:53에 잠근 거래소 공식 값.
-        votes = {"다음": daum[-1][1]}
+        votes = {"다음": daum[-1][1]} if daum else {}
         snap = (stock_db.snapshot_close(day) or {}).get(code)
         if snap:
             votes["사진"] = float(snap[0])
@@ -392,7 +430,7 @@ def screen_issues(session: requests.Session, codes: list[str], now: dt.datetime)
         if krx:
             votes["거래소"] = float(krx[0])
         agreed = next((v for v in votes.values() if sum(abs(v - w) < 0.5 for w in votes.values()) >= 2), None)
-        if agreed is None and len(votes) == 1:
+        if agreed is None and len(votes) == 1 and "다음" in votes:
             agreed = votes["다음"]   # 사진도 잠근 값도 없는 날(옛날)은 다음 하나와 맞춘다
         detail = " · ".join(f"{k} ₩{v:,.0f}" for k, v in votes.items())
         if agreed is None:
@@ -401,7 +439,16 @@ def screen_issues(session: requests.Session, codes: list[str], now: dt.datetime)
             issues.append(f"{code}: 화면 {day} ₩{close:,.0f} / 원천 둘 이상이 맞는 값 ₩{agreed:,.0f}({detail})")
         else:
             ok += 1
+    if daum_down:
+        print(f"[안내] 화면 대조: 다음 금융이 끊겨 사진·거래소 두 원천으로 맞췄습니다 — {daum_down[:160]}")
     return issues, n, ok
+
+
+def latest_snapshot_day(today: dt.date) -> str:
+    """오늘까지 가장 최근 15시 반 사진의 날 — 사진은 거래일에만 생기므로 '마지막 거래일'이다(다음이 끊긴 밤의 기준 날짜)."""
+    from src import stock_db
+    days = sorted(p.stem for p in stock_db.SNAPSHOTS.glob("20*.json") if p.stem <= today.isoformat())
+    return next((d for d in reversed(days) if stock_db.snapshot_close(d)), "")
 
 
 def sample_codes(k: int = SCREEN_SAMPLE, root: Path = ROOT, seed: int | None = None) -> list[str]:
@@ -499,7 +546,10 @@ def build(day: dt.date, now: dt.datetime, *, session: requests.Session | None = 
     issues += mac_bad
     parts["맥"] = f"{mac_ok}/{mac_n}"
 
-    issues += calendar_issues(day)
+    krx_issues, krx_matched, krx_note = krx_calendar_check(day)
+    issues += krx_issues + calendar_issues(day, krx_matched)
+    if krx_note:
+        parts["거래소 달력"] = krx_note
 
     # 2. 숫자
     n_numbers = 0

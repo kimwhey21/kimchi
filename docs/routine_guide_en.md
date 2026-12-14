@@ -239,7 +239,7 @@ KEPCO 기사가 난 날에 쓴다고 더 오르지 않습니다.
      `source` 필수) 또는 `checklist`. 한글은 어디에도 넣지 않습니다(관문이 막습니다).
    - 본문에 한글·마크다운 볼드 금지. 강조는 `<b>…</b>`. "watchlist" 같은 내부 용어 금지.
 5. **관문.** `python -m src.feature_gate editorial/guides/en_<slug>.json --graphics <수>` → 통과 후
-   `WORDPRESS_URL= WORDPRESS_USERNAME= WORDPRESS_APP_PASSWORD= python -m src.publish_feature editorial/guides/en_<slug>.json --render-only`
+   `python3 -m src.publish_feature editorial/guides/en_<slug>.json --render-only`(앞에 아무것도 붙이지 않습니다 — 접속 정보는 스스로 비웁니다)
    → 그래픽을 `Read`로 봅니다(영어 글자가 잘리지 않는지).
 6. `python -m scripts.commit_push "Guide: <title>" editorial/guides/en_<slug>.json` — 거부·rebase·재시도까지 한 번에.
 7. 휴대폰 알림 한 번(PushNotification): `영어 가이드 커밋: <title> — 몇 분 안에 https://fermata.it.kr/<slug>/ 로 공개됩니다.`

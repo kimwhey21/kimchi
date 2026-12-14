@@ -14,10 +14,13 @@ on:
     # 17:50 KST — 17:05 실행의 재시도. 앞 실행이 성공했거나 아직 도는 중이면 건너뛴다(retry 입력 + skip_guard active).
     # 한 번 실패하면 다음 날 07:50까지 홈 시장 판이 전 거래일 값으로 남았다 — 러너에서 다음 금융이 한때 전부 시간 초과로 끊긴 날.
     - cron: "50 8 * * 1-5"
+    # 18:40 KST — 두 번째 재시도(2026-12-14). 18:30부터는 네이버 기본 시세가 시간외 값이 아니라 그날 종가라(stock_db.settled),
+    # 다음 금융이 저녁 내내 끊겨도 거래정지 종목까지 두 원천(거래소·네이버)으로 확인된다 — 17:05·17:50에는 그 길이 없어 멈췄다(12/9·12/14).
+    - cron: "40 9 * * 1-5"
   workflow_dispatch:
     inputs:
       retry:
-        description: "재시도 — 최근 60분 안에 성공했거나 도는 실행이 있으면 건너뜀 (Cloudflare 17:50 누름용)"
+        description: "재시도 — 최근 120분 안에 본 작업이 성공했거나 도는 실행이 있으면 건너뜀 (Cloudflare 17:50·18:40 누름용)"
         required: false
         default: "false"
 
@@ -104,9 +107,12 @@ jobs:
         if: failure()
         run: |
           [ -n "$TELEGRAM_BOT_TOKEN" ] && [ -n "$TELEGRAM_ADMIN_CHAT_ID" ] || exit 0
+          # 재시도가 남았으면 ❌를 미룬다 — 마지막 시도가 실패했을 때만 보낸다(2026-12-14, scripts/last_attempt.py). 판단을 못 하면 보낸다.
+          state=$(python3 -m scripts.last_attempt stock_db.yml 2>/dev/null || echo last)
+          case "$state" in more*) echo "다음 시도(${state#more } UTC)가 남아 알림을 미룹니다"; exit 0 ;; esac
           curl -s -X POST "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" \
             -d chat_id="${TELEGRAM_ADMIN_CHAT_ID}" -d disable_web_page_preview=true \
-            --data-urlencode text="❌ ${{ github.workflow }} 실패 (${{ github.event_name }}) — ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" >/dev/null || true
+            --data-urlencode text="❌ ${{ github.workflow }} 실패 — 남은 재시도 없음 (${{ github.event_name }}) — ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" >/dev/null || true
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_ADMIN_CHAT_ID: ${{ vars.TELEGRAM_ADMIN_CHAT_ID }}

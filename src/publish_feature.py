@@ -458,6 +458,17 @@ def publish(path: Path, *, upload: bool = True, live: bool = False) -> dict:
     return result
 
 
+WORDPRESS_KEYS = ("WORDPRESS_URL", "WORDPRESS_USERNAME", "WORDPRESS_APP_PASSWORD")
+
+
+def blank_wordpress() -> None:
+    """그림만 만들 때(--render-only) 워드프레스 접속 정보를 스스로 비운다(2026-12-14) — 전에는 명령 앞에 `WORDPRESS_URL= …`를
+    붙이게 했는데, 맥 가이드 작업의 허용 목록(Bash(python3:*))에 맞지 않아 12/14 가이드가 렌더 단계에서 멈췄다.
+    빈 값을 넣어 둔다(지우면 load_dotenv가 .env에서 다시 채운다)."""
+    for key in WORDPRESS_KEYS:
+        os.environ[key] = ""
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("path", type=Path)
@@ -465,6 +476,8 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--publish", action="store_true",
                         help="공개 상태로 발행. 사용자가 '발행'이라고 한 뒤에만 쓴다(기본은 임시저장).")
     args = parser.parse_args(argv)
+    if args.render_only:
+        blank_wordpress()
     result = publish(args.path, upload=not args.render_only, live=args.publish)
     print(result)
     return 0
