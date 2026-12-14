@@ -37,7 +37,8 @@ jobs:
     secrets: inherit
     with:
       mode: active
-      retry: ${{ github.event.inputs.retry == 'true' }}
+      # 깃허브 예비 예약(17:50·18:40)도 재시도로 본다 — 늦게 와도 그날 17:05 본 작업이 성공했으면 건너뛴다(2026-12-14)
+      retry: ${{ github.event.inputs.retry == 'true' || github.event.schedule == '50 8 * * 1-5' || github.event.schedule == '40 9 * * 1-5' }}
 
   run:
     needs: guard

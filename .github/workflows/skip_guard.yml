@@ -61,6 +61,8 @@ jobs:
             late=$(( (now - sched) / 60 ))
             if [ "$late" -gt 120 ]; then
               since=$(date -u -d "@$((sched - 600))" +%Y-%m-%dT%H:%M:%SZ)
+              # 재시도 예약은 앞 본 실행(17:05)까지 봐야 한다 — 예약 시각 120분 전부터(2026-12-14)
+              [ "$RETRY" = "true" ] && since=$(date -u -d "@$((sched - 7200))" +%Y-%m-%dT%H:%M:%SZ)
               window="예약 시각($CRON) 이후"
               echo "예약 시각보다 ${late}분 늦게 왔습니다 — 그 뒤에 같은 작업이 돈 적이 있는지 봅니다"
             else

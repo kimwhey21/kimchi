@@ -82,11 +82,14 @@ class BackupCronTest(unittest.TestCase):
         self.assertEqual(job["inputs"], {"retry": "true"})
         self.assertIn("09:40", job["utc"])   # 18:40 KST — 18:30 뒤라 네이버 기본 시세로 두 원천 확인이 된다(2026-12-14)
         stock = (ROOT / ".github" / "workflows" / "stock_db.yml").read_text(encoding="utf-8")
-        self.assertIn("retry: ${{ github.event.inputs.retry == 'true' }}", stock)
+        self.assertIn("retry: ${{ github.event.inputs.retry == 'true' || github.event.schedule == '50 8 * * 1-5' || github.event.schedule == '40 9 * * 1-5' }}", stock)
+        for cron in ("50 8 * * 1-5", "40 9 * * 1-5"):
+            self.assertIn(f'cron: "{cron}"', stock)   # 재시도로 보는 예약이 실제 cron과 같은 글자여야 한다
         guard = (ROOT / ".github" / "workflows" / "skip_guard.yml").read_text(encoding="utf-8")
         self.assertIn('[ "$RETRY" = "true" ] || [ "$EVENT" = "schedule" ] || go true', guard)
         self.assertIn('select(.name == "run")', guard)
         self.assertIn("since=$(date -u -d '120 minutes ago'", guard)   # 18:40 재시도가 17:05 실행까지 보게
+        self.assertIn('[ "$RETRY" = "true" ] && since=$(date -u -d "@$((sched - 7200))"', guard)   # 늦게 온 재시도 예약도
 
     def test_krx_commit_survives_missing_folder(self):
         text = (ROOT / ".github" / "workflows" / "krx_close.yml").read_text(encoding="utf-8")
