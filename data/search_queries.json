@@ -1,15 +1,15 @@
 {
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "window": "3개월",
  "total_clicks": 22,
- "total_impressions": 3330,
+ "total_impressions": 3290,
  "queries": [
   {
    "query": "kospi vs kosdaq",
    "clicks": 1,
-   "impressions": 26,
-   "ctr": 3.8,
-   "position": 5.6
+   "impressions": 24,
+   "ctr": 4.2,
+   "position": 5.4
   },
   {
    "query": "kosdaq vs kospi",
@@ -334,13 +334,6 @@
    "position": 6.0
   },
   {
-   "query": "kospi kosdaq meaning",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0.0,
-   "position": 6.0
-  },
-  {
    "query": "msci south korea emerging market classification 2026 official",
    "clicks": 0,
    "impressions": 1,
@@ -472,13 +465,6 @@
    "impressions": 1,
    "ctr": 0.0,
    "position": 15.0
-  },
-  {
-   "query": "korea dart",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0.0,
-   "position": 19.0
   },
   {
    "query": "삼성 생명 주가",
