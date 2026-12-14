@@ -1,6 +1,6 @@
 """맥 작업 신호를 저장소에 커밋한다 — launchd `kr.it.fermata.macbeats`, 매일 23:22 KST (2026-10-05).
 
-    python -m scripts.mac_beats            # ~/.market-brief-state/beats/* + 네이버·블로그스팟 오늘 게시 수 → state/mac_beats.json 커밋·푸시
+    python -m scripts.mac_beats            # ~/.market-brief-state/beats/* + 네이버·블로그스팟 오늘 게시 수 + 거래소 휴장일 → state/mac_beats.json 커밋·푸시
     python -m scripts.mac_beats --dry-run  # 파일만 만들고 커밋하지 않는다
 
 밤 11시 반 증명서(src/daily_proof.py)가 이 파일로 맥 작업이 돌았는지, 네이버·블로그스팟에 오늘 몇 편이 올라갔는지 본다.
@@ -68,6 +68,22 @@ def build(now: dt.datetime | None = None, beats: dict[str, str] | None = None,
                        "fermata49_paused": _paused(pause)}}
 
 
+def krx_holidays(now: dt.datetime | None = None, fetch=None) -> dict:
+    """거래소 휴장일 조회를 이 맥에서 받아 둔다(2026-12-15) — 밤 증명서(daily_proof.krx_calendar_check)가 표와 맞춘다.
+
+    깃허브 러너에서는 같은 조회가 빈 응답을 준다(2026-12-14 밤). 한국 인터넷인 이 맥에서는 된다 — 우회가 아니라 같은 조회를
+    다른 자리에서 한다. 올해와 다음 해를 받는다(다음 해를 아직 안 올렸으면 빈 표). 못 받으면 error를 적는다(조용히 비우지 않는다)."""
+    from src import stock_db
+    now = now or dt.datetime.now(KST)
+    fetch = fetch or stock_db.krx_official_holidays
+    out: dict = {"checked": now.isoformat(timespec="seconds")}
+    try:
+        out["years"] = {str(y): fetch(str(y)) for y in (now.year, now.year + 1)}
+    except Exception as exc:  # noqa: BLE001 — 이유를 적어 증명서가 안내로 남긴다
+        out["error"] = f"{type(exc).__name__}: {str(exc)[:80]}"
+    return out
+
+
 TOKEN = Path.home() / ".github_dispatch_token"
 
 
@@ -132,6 +148,9 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--dry-run", action="store_true")
     args = parser.parse_args(argv)
     doc = build()
+    doc["krx_holidays"] = krx_holidays()
+    if doc["krx_holidays"].get("error"):
+        print(f"[경고] 거래소 휴장일 조회 못 함: {doc['krx_holidays']['error']}")
     worker = check_worker()
     doc["worker_ok"] = worker is None
     if worker:

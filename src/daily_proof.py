@@ -87,20 +87,53 @@ PAUSED_ARTIFACTS = ({"미국장 프리뷰", "주말 Checkpoint", "주간 결산"
 MAC_WEEKLY = {"threads_refresh": (6, "21:30"), "search_snapshot": (6, "22:00")}   # 월요일 네이버 전수 점검은 10/8 내렸다   # (weekday, 시각)
 
 
-def krx_calendar_check(today: dt.date, fetch=None) -> tuple[list[str], set[str], str]:
+def mac_krx_lookup(snapshot: dict | None, today: dt.date):
+    """맥이 그날 23:22에 받아 둔 거래소 휴장일(state/mac_beats.json의 krx_holidays) → fetch(year). 오늘 것이 아니면 None.
+
+    깃허브 러너에서는 거래소 휴장일 조회가 빈 응답을 준다(2026-12-14 밤 JSONDecodeError — 해외 주소로 보인다, 추측).
+    한국 인터넷인 맥은 같은 조회가 된다(우회가 아니라 같은 조회를 다른 자리에서 한다)."""
+    if not isinstance(snapshot, dict) or str(snapshot.get("checked") or "")[:10] != today.isoformat():
+        return None
+    if snapshot.get("error"):
+        return None
+    years = snapshot.get("years") or {}
+
+    def fetch(year: str) -> dict[str, str]:
+        if year not in years:
+            raise KeyError(f"맥 조회에 {year}년이 없습니다")
+        return dict(years[year])
+    return fetch
+
+
+def krx_calendar_check(today: dt.date, fetch=None, mac_snapshot: dict | None = None) -> tuple[list[str], set[str], str]:
     """한국거래소 휴장일 표(stock_db.KRX_HOLIDAYS)를 거래소 휴장일 조회와 맞춘다(2026-12-14) — (경고, 맞은 해, 안내).
 
     올해와(12월에는) 다음 해를 본다. 거래소가 그해 것을 올렸는데 표와 하루라도 다르면 경고한다(해 중간에 생긴 임시공휴일 포함).
-    날짜가 모두 같으면 그해는 '맞은 해'다 — 사람이 하던 공고 대조를 대신한다. 조회를 못 하면 경고 없이 안내만 남기고
-    표의 확인 표시(KRX_HOLIDAYS_CONFIRMED)로 돌아간다 — 전보다 느슨해지지 않는다."""
+    날짜가 모두 같으면 그해는 '맞은 해'다 — 사람이 하던 공고 대조를 대신한다. 원천은 맥이 그날 받아 둔 조회(mac_snapshot)가
+    먼저고, 없으면 이 자리에서 직접 묻는다(2026-12-15). 둘 다 못 하면 경고 없이 안내만 남기고 표의 확인 표시
+    (KRX_HOLIDAYS_CONFIRMED)로 돌아간다 — 전보다 느슨해지지 않는다."""
     from src import stock_db
-    fetch = fetch or stock_db.krx_official_holidays
-    issues, ok, notes = [], set(), []
-    for year in [str(today.year)] + ([str(today.year + 1)] if today.month == 12 else []):
+    mac_fetch = mac_krx_lookup(mac_snapshot, today)
+    sources = ([("맥 조회", mac_fetch)] if mac_fetch else []) + [("직접 조회", fetch or stock_db.krx_official_holidays)]
+    years = [str(today.year)] + ([str(today.year + 1)] if today.month == 12 else [])
+    failed = []
+    for label, source in sources:
         try:
-            official = fetch(year)
-        except Exception as exc:  # noqa: BLE001 — 조회 실패는 안내로 남기고 표 확인 표시로 돌아간다
-            return issues, ok, f"거래소 휴장일 조회 못 함({str(exc)[:60]})"
+            tables = {year: source(year) for year in years}
+        except Exception as exc:  # noqa: BLE001 — 이 원천이 안 되면 다음 원천, 다 안 되면 안내로 남기고 표 확인 표시로 돌아간다
+            failed.append(f"{label}: {str(exc)[:60]}")
+            continue
+        issues, ok, note = _krx_compare(tables)
+        return issues, ok, " · ".join(x for x in (note, f"{label}로 대조" if failed else "") if x)
+    if not mac_fetch:
+        why = (mac_snapshot or {}).get("error") if isinstance(mac_snapshot, dict) else None
+        failed.insert(0, f"맥 조회: {str(why)[:60] if why else '오늘 것 없음'}")
+    return [], set(), f"거래소 휴장일 조회 못 함({' / '.join(failed)})"
+
+
+def _krx_compare(tables: dict[str, dict[str, str]]) -> tuple[list[str], set[str], str]:
+    issues, ok, notes = [], set(), []
+    for year, official in tables.items():
         if not official:
             notes.append(f"{year}년 거래소 미게시")
             continue
@@ -546,7 +579,7 @@ def build(day: dt.date, now: dt.datetime, *, session: requests.Session | None = 
     issues += mac_bad
     parts["맥"] = f"{mac_ok}/{mac_n}"
 
-    krx_issues, krx_matched, krx_note = krx_calendar_check(day)
+    krx_issues, krx_matched, krx_note = krx_calendar_check(day, mac_snapshot=(beats or {}).get("krx_holidays"))
     issues += krx_issues + calendar_issues(day, krx_matched)
     if krx_note:
         parts["거래소 달력"] = krx_note

@@ -286,6 +286,42 @@ class KrxCalendarTest(unittest.TestCase):
         self.assertEqual((issues, ok), ([], set()))
         self.assertIn("조회 못 함", note)
 
+    def test_mac_lookup_is_used_when_the_runner_cannot_reach_the_exchange(self) -> None:
+        """깃허브 러너는 거래소 조회가 빈 응답(2026-12-14) — 맥이 그날 받아 둔 조회로 맞춘다(2026-12-15)."""
+        def broken(year):
+            raise RuntimeError("JSONDecodeError")
+        snap = {"checked": "2026-12-15T23:22:05+09:00", "years": {y: self.table(y) for y in ("2026", "2027")}}
+        issues, ok, note = daily_proof.krx_calendar_check(dt.date(2026, 12, 15), fetch=broken, mac_snapshot=snap)
+        self.assertEqual((issues, ok, note), ([], {"2026", "2027"}, ""))
+        snap["years"]["2027"]["2027-04-07"] = "임시공휴일"
+        issues, ok, _ = daily_proof.krx_calendar_check(dt.date(2026, 12, 15), fetch=broken, mac_snapshot=snap)
+        self.assertIn("거래소에만: 2027-04-07 임시공휴일", issues[0])
+
+    def test_stale_or_failed_mac_lookup_is_not_trusted(self) -> None:
+        def broken(year):
+            raise RuntimeError("JSONDecodeError")
+        old = {"checked": "2026-12-14T23:22:05+09:00", "years": {y: self.table(y) for y in ("2026", "2027")}}
+        issues, ok, note = daily_proof.krx_calendar_check(dt.date(2026, 12, 15), fetch=broken, mac_snapshot=old)
+        self.assertEqual((issues, ok), ([], set()))
+        self.assertIn("맥 조회: 오늘 것 없음", note)
+        failed = {"checked": "2026-12-15T23:22:05+09:00", "error": "StockDBError: 인증 문자열이 비었습니다"}
+        _, ok, note = daily_proof.krx_calendar_check(dt.date(2026, 12, 15), fetch=broken, mac_snapshot=failed)
+        self.assertEqual(ok, set())
+        self.assertIn("인증 문자열이 비었습니다", note)
+        # 맥 조회가 없어도 직접 조회가 되면 그걸로 맞춘다
+        _, ok, note = daily_proof.krx_calendar_check(dt.date(2026, 12, 15), fetch=self.table, mac_snapshot=old)
+        self.assertEqual((ok, note), ({"2026", "2027"}, ""))
+
+    def test_mac_beats_records_the_lookup_or_the_reason(self) -> None:
+        from scripts import mac_beats
+        now = dt.datetime(2026, 12, 15, 23, 22, tzinfo=daily_proof.KST)
+        doc = mac_beats.krx_holidays(now, fetch=self.table)
+        self.assertEqual(sorted(doc["years"]), ["2026", "2027"])
+        self.assertTrue(doc["checked"].startswith("2026-12-15"))
+        def broken(year):
+            raise RuntimeError("timeout")
+        self.assertIn("timeout", mac_beats.krx_holidays(now, fetch=broken)["error"])
+
     def test_calendar_warning_is_lifted_only_by_a_match(self) -> None:
         with mock.patch.object(daily_proof, "KRX_HOLIDAYS_CONFIRMED", {"2026"}):
             self.assertTrue(any("2027년 휴장일(계산값)" in i for i in daily_proof.calendar_issues(dt.date(2026, 12, 14))))
