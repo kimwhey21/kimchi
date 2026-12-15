@@ -1,8 +1,8 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "window": "3개월",
- "total_clicks": 22,
- "total_impressions": 3290,
+ "total_clicks": 21,
+ "total_impressions": 3210,
  "queries": [
   {
    "query": "kospi vs kosdaq",
@@ -14,9 +14,9 @@
   {
    "query": "kosdaq vs kospi",
    "clicks": 0,
-   "impressions": 17,
+   "impressions": 15,
    "ctr": 0.0,
-   "position": 6.9
+   "position": 6.3
   },
   {
    "query": "kospi trading hours",
@@ -54,27 +54,6 @@
    "position": 3.8
   },
   {
-   "query": "how to buy korean stocks in canada",
-   "clicks": 0,
-   "impressions": 5,
-   "ctr": 0.0,
-   "position": 37.2
-  },
-  {
-   "query": "how to buy korean stocks in us",
-   "clicks": 0,
-   "impressions": 4,
-   "ctr": 0.0,
-   "position": 40.0
-  },
-  {
-   "query": "how to buy korean stocks",
-   "clicks": 0,
-   "impressions": 4,
-   "ctr": 0.0,
-   "position": 42.2
-  },
-  {
    "query": "difference between kospi and kosdaq",
    "clicks": 0,
    "impressions": 3,
@@ -94,13 +73,6 @@
    "impressions": 3,
    "ctr": 0.0,
    "position": 5.7
-  },
-  {
-   "query": "dart korean",
-   "clicks": 0,
-   "impressions": 3,
-   "ctr": 0.0,
-   "position": 9.7
   },
   {
    "query": "what is kosdaq",
@@ -132,6 +104,13 @@
   },
   {
    "query": "dart filing",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0.0,
+   "position": 6.5
+  },
+  {
+   "query": "dart korean",
    "clicks": 0,
    "impressions": 2,
    "ctr": 0.0,
@@ -187,11 +166,11 @@
    "position": 12.5
   },
   {
-   "query": "how to buy korean stock in us",
+   "query": "how to buy korean stocks in us",
    "clicks": 0,
    "impressions": 2,
    "ctr": 0.0,
-   "position": 39.5
+   "position": 40.0
   },
   {
    "query": "kospi elliott wave analysis 2026",
@@ -488,18 +467,18 @@
    "position": 40.0
   },
   {
+   "query": "how to buy korean stocks",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0.0,
+   "position": 42.0
+  },
+  {
    "query": "flkr vs ewy",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0.0,
    "position": 45.0
-  },
-  {
-   "query": "how to buy stocks in korea",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0.0,
-   "position": 46.0
   },
   {
    "query": "미국 주식 양도세",
@@ -521,13 +500,6 @@
    "impressions": 1,
    "ctr": 0.0,
    "position": 54.0
-  },
-  {
-   "query": "korea exchange regular trading hours 09:00 15:30",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0.0,
-   "position": 55.0
   },
   {
    "query": "etf kospi",
