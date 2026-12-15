@@ -1,11 +1,9 @@
 {
  "base": {
-  "# 화면 대조 실패 — # 다음 금융 quote/A#days를 받지 못했습니다 — HTTPSConnectionPool(host='finance.daum.net', port=#): Max retries exceeded with url: /api/quot": 1,
-  "# 화면 대조 실패 — # 이번 실행에서 다음 금융이 이미 실패했습니다 — quote/A#days: HTTPSConnectionPool(host='finance.daum.net', port=#): Max retries exceeded with url:": 1,
-  "달력: 한국거래소 #년 휴장일(계산값)을 거래소 공고와 대조하고 KRX_HOLIDAYS_CONFIRMED에 더하십시오": 13
- },
- "day": "2026-12-14",
- "issues": {
   "글 없음: 한국어 가이드 (editorial/guides/ko_* 오늘 커밋)": 1
+ },
+ "day": "2026-12-15",
+ "issues": {
+  "작업 story_material.yml (#): 없음": 1
  }
 }
