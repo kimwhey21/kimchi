@@ -143,6 +143,19 @@ _FILL_IF_EMPTY = ("foreign_net", "institution_net", "foreign_ratio")
 _VERIFY_TAGS = {"close_sources", "data_source", "history_source", "prev_close_krx", "base_adjusted", "prev_close", "series", "history"}
 
 
+def _complete_kr_file_today(now: dt.datetime | None = None) -> Path | None:
+    """오늘(KST) 거래일의 한국장 시세 파일이 이미 커밋돼 있고 읽히면 그 경로 — 재시도의 보강 실패를 수집 실패와 가른다."""
+    now = now or dt.datetime.now(dt.timezone(dt.timedelta(hours=9)))
+    path = DATA_DIR / f"price_kr_{now.date().isoformat()}.json"
+    try:
+        doc = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return None
+    if str(doc.get("trading_date")) != now.date().isoformat() or not doc.get("watchlist") or doc.get("missing"):
+        return None
+    return path
+
+
 def _merge_price_file(existing: dict, fresh: dict) -> dict:
     """같은 거래일 파일이 이미 있으면 가격은 그대로 두고 빈 칸만 채운다.
 
@@ -275,7 +288,17 @@ def run(
             return None
 
     print(f"[1/4] {market} 시세 수집 중...")
-    price_data = _fetch_price_data(fetcher, market)
+    try:
+        price_data = _fetch_price_data(fetcher, market)
+    except Exception as exc:
+        kept = _complete_kr_file_today() if (market == "kr" and fetch_only) else None
+        if kept is None:
+            raise
+        # 오늘 파일은 이미 두 원천 확인을 거쳐 커밋됐다 — 재시도의 다시 받기는 빈 칸(같은 날 수급은 원래 비고 다음 날 아침
+        # fill_kr_flows가 채운다)·새 편입 종목만 보탠다. 그 보강을 못 했다고 수집 실패(❌)로 치지 않는다(2026-12-15:
+        # 16:20 파일 커밋 뒤 16:34 재시도가 다음 금융 시간 초과로 멈춰 ❌). 파일은 한 글자도 바꾸지 않는다.
+        print(f"[안내] {kept.name}는 이미 있어 그대로 둡니다 — 보강용 다시 받기는 실패했습니다: {str(exc)[:300]}")
+        return kept
     trading_date = price_data.get("trading_date")
     date_str = trading_date or dt.date.today().isoformat()
 
