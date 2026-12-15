@@ -122,24 +122,37 @@ _PRICE_LIMIT = 0.30   # 거래소 가격제한폭 ±30% — 이보다 크게 움
 
 
 _daum_down: list[str] = []   # 이번 실행에서 다음이 재시도 끝에 실패했으면 이유를 담는다 — 그 뒤로는 묻지 않는다(종목마다 43초씩 기다리지 않게)
+_daum_down_at: list[float] = []   # 멈춘(또는 마지막으로 다시 물은) 시각(time.monotonic)
+_DAUM_REPROBE = 90   # 초 — 멈춘 뒤에도 이만큼 지나면 한 번 다시 묻는다(종목 DB의 stock_db.DAUM_REPROBE와 같은 값; 12/9·12/14·12/15 몇 분 끊겼다 돌아왔다)
 
 
 def _daum_get(path: str, code: str, params: dict | None = None) -> dict:
-    """다음 금융 API(비공식). Referer가 없으면 막힌다. 실패하면 세 번(3·10·30초 뒤) 더 묻고, 그래도 안 되면 예외."""
+    """다음 금융 API(비공식). Referer가 없으면 막힌다. 실패하면 세 번(3·10·30초 뒤) 더 묻고, 그래도 안 되면 예외.
+    한 번 멈추면 그 뒤 종목은 묻지 않다가 _DAUM_REPROBE초가 지나면 한 번만 다시 묻는다 — 돌아왔으면 이어서 쓴다(2026-12-15)."""
+    delays = (0,) + _DAUM_RETRY_DELAYS
     if _daum_down:
-        raise ValueError(f"{code}: 이번 실행에서 다음 금융이 이미 실패했습니다 — {_daum_down[0]}")
+        if _daum_down_at and time.monotonic() - _daum_down_at[-1] < _DAUM_REPROBE:
+            raise ValueError(f"{code}: 이번 실행에서 다음 금융이 이미 실패했습니다 — {_daum_down[0]}")
+        delays = (0,)   # 다시 묻기는 한 번만
     headers = {**_NAVER_HEADERS, "Referer": f"https://finance.daum.net/quotes/A{code}"}
-    for attempt, delay in enumerate((0,) + _DAUM_RETRY_DELAYS):
+    for attempt, delay in enumerate(delays):
         if delay:
             time.sleep(delay)
         try:
             response = requests.get(f"{_DAUM}/{path}", params=params, headers=headers, timeout=_NAVER_TIMEOUT_SECONDS)
             response.raise_for_status()
-            return response.json()
+            body = response.json()
         except (requests.RequestException, ValueError) as exc:
             last = exc
-            print(f"[안내] 다음 {path} 재시도 {attempt + 1}/{len(_DAUM_RETRY_DELAYS) + 1}: {exc}")
-    _daum_down.append(f"{path}: {last}")
+            print(f"[안내] 다음 {path} 재시도 {attempt + 1}/{len(delays)}: {exc}")
+            continue
+        if _daum_down:
+            print(f"[안내] 다음 금융이 돌아왔습니다({code}) — 이어서 받습니다.")
+            _daum_down.clear()
+        return body
+    if not _daum_down:
+        _daum_down.append(f"{path}: {last}")
+    _daum_down_at.append(time.monotonic())
     raise ValueError(f"{code}: 다음 금융 {path}를 받지 못했습니다 — {last}")
 
 
@@ -203,10 +216,15 @@ def _fetch_stock(ticker: str, name: str, name_en: str = "", lookback: int = 7, u
         # 다음이 막힌 날에도 종목을 빼지 않는다 — 이력은 야후의 조정하지 않은 일별 종가(KRX 정규장 값)로 받는다(2026-10-06).
         # 전에는 FinanceDataReader(넥스트레이드 합산)로 채워 이력이 KRX 값이 아니게 됐다(감사 F-019). 야후도 안 되면 멈춘다.
         rows = _fetch_yahoo_days(str(ticker))
-        if len(rows) < 2:
-            raise ValueError(f"{ticker}: 다음 일별 시세도 야후 일별 종가도 받지 못했습니다 — {exc}") from exc
-        print(f"[경고] {ticker}: 다음 일별 시세를 못 받아 이력을 야후 일별 종가(KRX 정규장)로 받습니다 — {exc}")
         source = "Yahoo daily close (KRX regular session; Daum unavailable)"
+        if len(rows) < 2:
+            # 셋째: 우리가 이미 커밋한 KRX 종가(전 거래일까지의 시세 파일 이력 + 그 뒤 날의 15:53 거래소 종가 기록, 2026-12-15).
+            # 12/15 16:34 재시도에서 다음이 끊기고 야후가 소급 조정 값만 줘 코어 3종목에서 멈췄다. 빈 날이 하나라도 있으면 쓰지 않는다.
+            rows = _committed_history(str(ticker))
+            source = "Committed KRX closes (our price files + 15:53 exchange closes; Daum and Yahoo unavailable)"
+        if len(rows) < 2:
+            raise ValueError(f"{ticker}: 다음 일별 시세도 야후 일별 종가도 우리 기록도 쓸 수 없습니다 — {exc}") from exc
+        print(f"[경고] {ticker}: 다음 일별 시세를 못 받아 이력을 다른 원천으로 받습니다({source}) — {exc}")
     else:
         source = None
     closes = [c for _, c in rows]
@@ -222,6 +240,47 @@ def _fetch_stock(ticker: str, name: str, name_en: str = "", lookback: int = 7, u
         "trading_date": rows[-1][0],
         **({"history_source": source} if source else {}),
     }
+
+
+def _krx_days_between(after: str, before: str) -> list[str]:
+    """after 다음 날부터 before 전날까지의 거래소 거래일(주말·stock_db.KRX_HOLIDAYS 제외)."""
+    from src.stock_db import KRX_HOLIDAYS
+    day, end, out = dt.date.fromisoformat(after) + dt.timedelta(days=1), dt.date.fromisoformat(before), []
+    while day < end:
+        if day.weekday() < 5 and day.isoformat() not in KRX_HOLIDAYS:
+            out.append(day.isoformat())
+        day += dt.timedelta(days=1)
+    return out
+
+
+def _committed_history(code: str, today: str | None = None, data_dir: Path | None = None) -> list[tuple[str, float]]:
+    """오늘 전까지의 KRX 정규장 종가 이력을 우리가 커밋한 것에서만 만든다(2026-12-15) — 오래된 것부터, 못 만들면 [].
+
+    밑바탕은 그 종목이 든 가장 최근 시세 파일(price_kr_<날짜>.json, 오늘 이전)의 이력이다 — 그날그날 다음 일별 시세와 두 원천으로
+    확인한 종가로 쌓은 값이다. 그 파일 뒤로 빈 거래일이 있으면 data/krx_close/<날짜>.json의 `krx`(15:53에 잠근 거래소 공식 종가)로
+    잇는다. 하루라도 그 값이 없으면 []다 — 빈 날이 있는 이력은 내지 않는다. 오늘 종가는 부른 쪽(_apply_krx_closes)이 두 원천으로 덧붙인다."""
+    folder = data_dir or DATA_DIR
+    today = today or _kst_today().isoformat()
+    for path in sorted((p for p in folder.glob("price_kr_*.json") if p.stem.split("_")[-1] < today), reverse=True):
+        try:
+            entry = (json.loads(path.read_text(encoding="utf-8")).get("watchlist") or {}).get(code)
+        except (OSError, ValueError):
+            continue
+        hist = (entry or {}).get("history") or {}
+        rows = [(str(d), float(c)) for d, c in zip(hist.get("dates") or [], hist.get("close") or []) if c is not None]
+        if len(rows) < 2:
+            continue
+        for day in _krx_days_between(rows[-1][0], today):
+            try:
+                close = (json.loads((folder / "krx_close" / f"{day}.json").read_text(encoding="utf-8")).get("krx") or {}).get(code)
+            except (OSError, ValueError):
+                close = None
+            if not close:
+                print(f"[안내] {code}: 우리 기록으로 이력을 잇지 못했습니다 — {day} 거래소 종가 기록이 없습니다")
+                return []
+            rows.append((day, float(close[0])))
+        return rows[-price_history.DAYS:]
+    return []
 
 
 def _fetch_yahoo_days(code: str) -> list[tuple[str, float]]:
@@ -875,6 +934,7 @@ def fetch_all() -> dict:
     """
     config = yaml.safe_load(CONFIG_PATH.read_text(encoding="utf-8"))
     _daum_down.clear()
+    _daum_down_at.clear()
     index_quotes = _fetch_naver_index_quotes()
     macro: dict[str, dict] = {}
     missing: list[str] = []

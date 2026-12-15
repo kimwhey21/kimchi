@@ -1,4 +1,5 @@
 import unittest
+from pathlib import Path
 from unittest import mock
 from unittest.mock import MagicMock, patch
 
@@ -577,10 +578,73 @@ class DaumSourceTest(unittest.TestCase):
             self.assertEqual(get.call_count, 4)                     # 첫 종목에서만 네 번 묻고, 그 뒤로는 묻지 않는다
             self.assertIn("Yahoo", a["history_source"]); self.assertIn("Daum unavailable", b["history_source"])
             self.assertEqual((a["price"], a["trading_date"]), (286500.0, "2026-10-06"))
-            with patch.object(fetch_kr, "_fetch_yahoo_days", return_value=[]), self.assertRaises(ValueError):
+            with patch.object(fetch_kr, "_fetch_yahoo_days", return_value=[]), \
+                    patch.object(fetch_kr, "_committed_history", return_value=[]), self.assertRaises(ValueError):
                 fetch_kr._fetch_stock("005930", "삼성전자")
         finally:
             fetch_kr._daum_down.clear()
+            fetch_kr._daum_down_at.clear()
+
+    def test_daum_is_asked_again_after_the_reprobe_wait(self) -> None:
+        """12/15 16:34: 첫 종목에서 다음이 끊기면 그 실행 내내 묻지 않았다 — 이제 90초 뒤 한 번 다시 묻고, 돌아왔으면 이어서 쓴다."""
+        fetch_kr._daum_down.clear(); fetch_kr._daum_down_at.clear()
+        ok = MagicMock(status_code=200); ok.json.return_value = {"data": []}; ok.raise_for_status.return_value = None
+        clock = [1000.0]
+        try:
+            with patch.object(fetch_kr.time, "sleep"), patch.object(fetch_kr.time, "monotonic", side_effect=lambda: clock[0]), \
+                    patch("builtins.print"):
+                with patch.object(fetch_kr.requests, "get", side_effect=fetch_kr.requests.ConnectionError("down")):
+                    with self.assertRaises(ValueError):
+                        fetch_kr._daum_get("quote/A005930/days", "005930")
+                with patch.object(fetch_kr.requests, "get", return_value=ok) as get:
+                    clock[0] += 30
+                    with self.assertRaises(ValueError):                    # 90초 전에는 묻지 않는다
+                        fetch_kr._daum_get("quote/A000660/days", "000660")
+                    self.assertEqual(get.call_count, 0)
+                    clock[0] += 61
+                    self.assertEqual(fetch_kr._daum_get("quote/A000660/days", "000660"), {"data": []})
+                    self.assertEqual(get.call_count, 1)                    # 다시 묻기는 한 번
+                    self.assertEqual(fetch_kr._daum_down, [])              # 돌아왔다 — 이어서 쓴다
+        finally:
+            fetch_kr._daum_down.clear(); fetch_kr._daum_down_at.clear()
+
+
+class CommittedHistoryTest(unittest.TestCase):
+    """다음·야후가 다 안 될 때 이력은 우리가 커밋한 KRX 종가로(2026-12-15) — 빈 날이 있으면 쓰지 않는다."""
+
+    def _setup(self, tmp: Path, with_snapshot: bool = True) -> None:
+        import json
+        hist = {"dates": ["2026-12-10", "2026-12-11"], "close": [100.0, 110.0]}
+        (tmp / "price_kr_2026-12-11.json").write_text(json.dumps({"watchlist": {"247540": {"history": hist}}}), encoding="utf-8")
+        (tmp / "price_kr_2026-12-15.json").write_text(json.dumps({"watchlist": {"247540": {"history": {"dates": ["x", "y"], "close": [1, 2]}}}}), encoding="utf-8")
+        (tmp / "krx_close").mkdir()
+        if with_snapshot:
+            (tmp / "krx_close" / "2026-12-14.json").write_text(json.dumps({"krx": {"247540": [120.0, 110.0]}}), encoding="utf-8")
+
+    def test_prior_file_plus_exchange_closes(self) -> None:
+        import tempfile
+        with tempfile.TemporaryDirectory() as tmp:
+            self._setup(Path(tmp))
+            rows = fetch_kr._committed_history("247540", today="2026-12-15", data_dir=Path(tmp))
+        # 오늘 파일은 쓰지 않고(오늘 종가는 두 원천으로 따로 덧붙인다), 12/12·13 주말을 건너 12/14 거래소 종가로 잇는다
+        self.assertEqual(rows, [("2026-12-10", 100.0), ("2026-12-11", 110.0), ("2026-12-14", 120.0)])
+
+    def test_a_missing_exchange_day_means_no_history(self) -> None:
+        import tempfile
+        with tempfile.TemporaryDirectory() as tmp:
+            self._setup(Path(tmp), with_snapshot=False)
+            with patch("builtins.print"):
+                self.assertEqual(fetch_kr._committed_history("247540", today="2026-12-15", data_dir=Path(tmp)), [])
+            self.assertEqual(fetch_kr._committed_history("999999", today="2026-12-15", data_dir=Path(tmp)), [])
+
+    def test_fetch_stock_uses_it_when_daum_and_yahoo_fail(self) -> None:
+        rows = [("2026-12-11", 110.0), ("2026-12-14", 120.0)]
+        with patch.object(fetch_kr, "_fetch_daum_days", side_effect=ValueError("daum down")), \
+                patch.object(fetch_kr, "_fetch_yahoo_days", return_value=[]), \
+                patch.object(fetch_kr, "_committed_history", return_value=rows), patch("builtins.print"):
+            got = fetch_kr._fetch_stock("247540", "에코프로비엠")
+        self.assertEqual((got["price"], got["trading_date"]), (120.0, "2026-12-14"))
+        self.assertIn("Committed KRX closes", got["history_source"])
 
 
 class IndexGapFillTest(unittest.TestCase):
