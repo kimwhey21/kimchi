@@ -1,0 +1,137 @@
+{
+ "kind": "feature",
+ "series": "매거진",
+ "group": "기업과 기술",
+ "date": "2026-12-16",
+ "slug": "hasbro-magic-card-engine",
+ "radar_origin": "MarketWatch: How ‘Magic: The Gathering’ went from a niche card game to a $600 million franchise",
+ "featured_photo": {
+  "url": "https://images.unsplash.com/photo-1676651471150-0e3a5f8de05e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDQzMzk2fDB8MXxzZWFyY2h8MXx8Ym9hcmQlMjBnYW1lJTIwdGFibGV0b3B8ZW58MHwwfHx8MTc5NzM1NDYwNXww&ixlib=rb-4.1.0&q=80&w=1080",
+  "unsplash_id": "43AGGcjA5tA",
+  "credit": "Unsplash / 2H Media"
+ },
+ "sources": [
+  {
+   "name": "ICv2",
+   "title": "'Magic' Sales Over $600 Million in Q3 (2026-10-21)",
+   "url": "https://icv2.com/articles/news/view/63678/magic-sales-over-600-million-q3"
+  },
+  {
+   "name": "야후파이낸스",
+   "title": "Hasbro Q1 2026 earnings beat on Magic: The Gathering strength",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/hasbro-q1-2026-earnings-beat-130150672.html"
+  }
+ ],
+ "tags": [
+  "해즈브로",
+  "매직더개더링",
+  "카드게임"
+ ],
+ "ko": {
+  "title": "해즈브로 투자자가 이번 분기 카드 게임에서 확인할 것",
+  "search_phrase": "",
+  "title_candidates": [
+   "해즈브로 투자자가 이번 분기 카드 게임에서 확인할 것",
+   "해즈브로의 장난감 부문은 카드 게임 하나보다 왜 덜 벌까",
+   "해즈브로 실적: 장난감 부문 대신 카드 게임이 이끈 이유"
+  ],
+  "narrative": [
+   {
+    "heading": "",
+    "body": "장난감 회사 해즈브로에서 가장 돈을 잘 버는 상품은 장난감이 아니라 카드입니다.\n올해 1분기 카드 게임 ‘매직 더 개더링’은 4억 6,960만 달러를 벌어, 소비자제품(장난감) 부문의 3억 9,790만 달러보다 많았습니다.\n카드 한 종류가 어떻게 장난감 회사의 맏형이 됐을까요, 그 쏠림은 얼마나 위험할까요?"
+   },
+   {
+    "heading": "6억 달러를 처음 넘은 분기",
+    "body": "ICv2에 따르면 매직의 3분기 매출은 6억 1,610만 달러로, 1년 전 4억 5,940만 달러보다 34% 늘어 분기 기록을 새로 썼습니다.\n호빗 세트가 이끌었습니다. 다른 인기 작품의 세계관을 빌려 만드는 ‘유니버시스 비욘드(Universes Beyond)’ 시리즈 가운데 하나입니다.\n호빗은 이미 매직 역사상 네 번째로 많이 팔린 세트가 됐습니다."
+   },
+   {
+    "heading": "이익은 매출보다 더 빨리 늘었습니다",
+    "body": "카드 게임과 디지털 게임을 맡은 위저즈오브더코스트 부문의 3분기 영업이익은 3억 6,700만 달러였습니다.\n1년 전 2억 5,200만 달러보다 46% 늘어, 매출 증가율 34%를 웃돌았습니다.\n1분기에는 이 부문 영업이익률, 곧 매출 가운데 영업이익이 차지하는 비율이 51.2%에 이르렀습니다.\n해즈브로 최고경영자 크리스 콕스는 실적 발표문에서 이렇게 말했습니다.\n“위저즈는 계속 기록을 깨고 있고, 그 바탕에는 선수가 늘고 판매처가 넓어지는 매직의 선순환이 있다.”"
+   },
+   {
+    "heading": "옛 카드가 새 손님을 붙잡습니다",
+    "body": "콕스는 콘퍼런스콜에서 새 카드보다 이미 나온 카드의 매출이 더 빨리 늘었다고 설명했습니다.\n새 시리즈가 들여온 손님이 떠나지 않고 옛 카드를 사서 덱을 채운다는 증거라는 해석입니다.\n판매처도 넓어지고 있습니다. 대형 유통 채널의 매장이 4만 곳에 가까워졌고, 공식 대회를 여는 매장은 38% 늘어 1만 3,000곳이 됐습니다."
+   },
+   {
+    "heading": "한 상품에 쏠린 숫자는 어떻게 읽을까",
+    "body": "야후파이낸스가 정리한 1분기 해즈브로 총매출은 10억 달러를 처음 넘겼습니다.\n그 가운데 매직이 4억 6,960만 달러였으니, 회사 매출의 절반 가까이를 카드 한 종류가 만든 셈입니다.\n같은 분기 소비자제품 부문은 매출이 거의 늘지 않았고 4,750만 달러의 영업손실을 냈습니다.\n돈을 버는 곳과 돈이 새는 곳이 이렇게 나뉘면, 회사의 이익을 읽는 방식도 달라집니다."
+   },
+   {
+    "heading": "다음 분기에 확인할 것",
+    "body": "해즈브로의 이익을 보려면 이제 장난감 판매량보다 카드 판매량을 먼저 봐야 합니다.\n다음 실적에서 확인할 것은 새 시리즈의 흥행일까요, 옛 카드가 계속 팔리는 힘일까요?"
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "claim": "4억 6,960만 달러를 벌어",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/hasbro-q1-2026-earnings-beat-130150672.html",
+   "original": "The card game brought in $469.6 million, a 36% year-over-year gain"
+  },
+  {
+   "claim": "3억 9,790만 달러보다 많았습니다",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/hasbro-q1-2026-earnings-beat-130150672.html",
+   "original": "Hasbro's Consumer Products segment posted essentially flat revenue of $397.9 million, compared with $398.3 million a year earlier."
+  },
+  {
+   "claim": "6억 1,610만 달러로, 1년 전 4억 5,940만 달러보다 34% 늘어",
+   "url": "https://icv2.com/articles/news/view/63678/magic-sales-over-600-million-q3",
+   "original": "Sales of the brand were up 34% to $616.1 million from $459.4 million in the same quarter last year"
+  },
+  {
+   "claim": "네 번째로 많이 팔린 세트",
+   "url": "https://icv2.com/articles/news/view/63678/magic-sales-over-600-million-q3",
+   "original": "The Hobbit, which is already the fourth bestselling Magic set in history"
+  },
+  {
+   "claim": "3억 6,700만 달러였습니다",
+   "url": "https://icv2.com/articles/news/view/63678/magic-sales-over-600-million-q3",
+   "original": "segment reported operating profit of $367 million, up 46%"
+  },
+  {
+   "claim": "콘퍼런스콜에서 새 카드보다 이미 나온 카드의 매출이 더 빨리 늘었다고",
+   "url": "https://icv2.com/articles/news/view/63678/magic-sales-over-600-million-q3",
+   "original": "backlist sales growing faster than new release sales"
+  },
+  {
+   "claim": "1년 전 2억 5,200만 달러보다 46% 늘어",
+   "url": "https://icv2.com/articles/news/view/63678/magic-sales-over-600-million-q3",
+   "original": "up 46% (or even more than sales) over $252 million in the year ago period"
+  },
+  {
+   "claim": "영업이익이 차지하는 비율이 51.2%",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/hasbro-q1-2026-earnings-beat-130150672.html",
+   "original": "Operating profit for the segment reached $297.7 million, a 51.2% operating margin, the company said."
+  },
+  {
+   "claim": "위저즈는 계속 기록을 깨고 있고, 그 바탕에는 선수가 늘고 판매처가 넓어지는 매직의 선순환이 있다.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/hasbro-q1-2026-earnings-beat-130150672.html",
+   "original": "Wizards continues to break records, supported by Magic: The Gathering's flywheel of player growth and expanded distribution"
+  },
+  {
+   "claim": "대형 유통 채널의 매장이 4만 곳에 가까워졌고",
+   "url": "https://icv2.com/articles/news/view/63678/magic-sales-over-600-million-q3",
+   "original": "Distribution continues to expand, with Magic now in nearly 40,000 doors via mass channels, and WPN stores up 38% to 13,000 worldwide."
+  },
+  {
+   "claim": "공식 대회를 여는 매장은 38% 늘어 1만 3,000곳이",
+   "url": "https://icv2.com/articles/news/view/63678/magic-sales-over-600-million-q3",
+   "original": "Distribution continues to expand, with Magic now in nearly 40,000 doors via mass channels, and WPN stores up 38% to 13,000 worldwide."
+  },
+  {
+   "claim": "1분기 해즈브로 총매출은 10억 달러를 처음 넘겼습니다",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/hasbro-q1-2026-earnings-beat-130150672.html",
+   "original": "surging demand for Magic: The Gathering card sets pushed total revenue above $1 billion for the first time in a quarter."
+  },
+  {
+   "claim": "그 가운데 매직이 4억 6,960만 달러",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/hasbro-q1-2026-earnings-beat-130150672.html",
+   "original": "The card game brought in $469.6 million, a 36% year-over-year gain"
+  },
+  {
+   "claim": "4,750만 달러의 영업손실",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/hasbro-q1-2026-earnings-beat-130150672.html",
+   "original": "The segment reported an operating loss of $47.5 million, widened from a loss of $43.9 million in the prior-year period"
+  }
+ ]
+}

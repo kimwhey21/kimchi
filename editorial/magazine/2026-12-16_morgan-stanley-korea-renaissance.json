@@ -1,0 +1,122 @@
+{
+ "kind": "feature",
+ "series": "매거진",
+ "group": "시장 읽기",
+ "date": "2026-12-16",
+ "slug": "morgan-stanley-korea-renaissance",
+ "radar_origin": "서울경제: 코스피 1만 실화냐?! 모건스탠리가 선언한 '코리아 르네상스'",
+ "featured_photo": {
+  "url": "https://images.unsplash.com/photo-1723174391648-9e73f8865a12?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDQzMzk2fDB8MXxzZWFyY2h8Mnx8c2VvdWwlMjBza3lsaW5lfGVufDB8MHx8fDE3OTczNTQ1OTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "unsplash_id": "r9sbgJTJLoE",
+  "credit": "Unsplash / Ethan Yoo"
+ },
+ "sources": [
+  {
+   "name": "모건스탠리 리서치",
+   "title": "The Upcoming Korean Renaissance",
+   "url": "https://www.morganstanley.com/insights/articles/south-korea-market-outlook-kospi-growth"
+  },
+  {
+   "name": "중앙데일리",
+   "title": "Morgan Stanley cuts Kospi target, stays bullish",
+   "url": "https://www.koreajoongangdaily.com/korea/morgan-stanley-cuts-kospi-target-stays-bullish/12999210"
+  }
+ ],
+ "tags": [
+  "모건스탠리코리아르네상스",
+  "코스피전망",
+  "주주환원"
+ ],
+ "ko": {
+  "title": "모건스탠리 코리아 르네상스는 5,000선에서도 유효할까",
+  "search_phrase": "모건스탠리 코리아 르네상스",
+  "title_candidates": [
+   "모건스탠리 코리아 르네상스, 1만과 7,000은 왜 함께 나왔나",
+   "모건스탠리 코리아 르네상스에 걸린 조건, ROE 14%는 가능할까",
+   "모건스탠리 코리아 르네상스는 5,000선에서도 유효할까"
+  ],
+  "narrative": [
+   {
+    "heading": "",
+    "body": "모건스탠리 코리아 르네상스 보고서는 코스피가 3~5년 안에 1만 포인트를 넘을 수 있다고 했습니다.\n그런데 같은 은행이 얼마 뒤 내놓은 연간 전망의 2027년 말 목표는 7,000이었습니다.\n두 숫자는 서로 부딪히는 걸까요, 서로 다른 시간표일까요?"
+   },
+   {
+    "heading": "르네상스 보고서가 건 조건",
+    "body": "모건스탠리 리서치는 이 보고서에서 한국 기업의 자기자본이익률(ROE)이 2030년까지 14% 안팎으로 오를 수 있다고 봤습니다. 역사적 평균은 8%입니다.\n주주에게 돌려주는 몫(총주주환원율)도 최근 35~40%에서 2030년 50~60%로 높아질 수 있다고 했습니다.\n이 모든 변화가 이뤄지면 주가순자산비율(PBR)이 2025년 1.0에서 1.5~1.6으로 오른다는 계산입니다."
+   },
+   {
+    "heading": "1만은 조건부 숫자였습니다",
+    "body": "보고서는 당시 5,300 안팎이던 코스피가 기업 이익 증가와 지배구조 개혁을 해낸다면 3~5년 안에 1만을 지속적으로 넘을 수 있다고 썼습니다.\n한국 전략을 총괄하는 조 석(Joon Seok)은 이렇게 설명했습니다.\n“한국 르네상스의 가능성은 AI가 이끄는 성장, 되살아난 산업 수요, 정부가 추진할 것으로 보이는 자본시장 개혁에 달려 있다.”\n핵심은 ‘만약’이 붙어 있다는 점입니다."
+   },
+   {
+    "heading": "그 뒤 목표는 오히려 낮아졌습니다",
+    "body": "중앙데일리에 따르면 모건스탠리는 2027년 말 코스피 목표를 9,000에서 7,000으로 낮추면서도 투자의견 비중확대는 유지했습니다.\n7,000은 당시 종가 5,221.17에서 약 34% 오르는 수준입니다.\n낙관 시나리오는 9,000, 비관 시나리오는 4,000이고, 앞으로 3개월에서 6개월은 4,000~6,500 범위로 봤습니다."
+   },
+   {
+    "heading": "두 숫자는 같은 이야기일까",
+    "body": "두 숫자는 기간이 다릅니다. 하나는 몇 해 뒤의 가능성이고 다른 하나는 내년 말의 목표입니다.\n그래도 같은 은행이 짧은 기간의 눈높이를 낮췄다는 사실은 남습니다.\n중앙데일리는 조정이 한국 주식을 상당히 싸게 만들었다는 것이 모건스탠리의 설명이라고 전합니다.\n결국 큰 숫자는 전망이라기보다 ROE와 주주환원이 실제로 올라야 성립하는 조건부 숫자입니다."
+   },
+   {
+    "heading": "앞으로 확인할 지표",
+    "body": "독자가 직접 따라가 볼 수 있는 지표는 이 보고서에 이미 적혀 있습니다.\n상장사의 ROE가 역사적 평균에서 올라가는지, 총주주환원율이 높아지는지, PBR이 장부가치 언저리에서 벗어나는지입니다.\n코스피가 크게 흔들리는 지금, 이 보고서는 목표 지수일까요, 확인해 나갈 체크리스트일까요?"
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "claim": "3~5년 안에 1만 포인트를 넘을 수 있다고",
+   "url": "https://www.morganstanley.com/insights/articles/south-korea-market-outlook-kospi-growth",
+   "original": "the benchmark KOSPI index, currently around 5,300, could sustainably surpass 10,000 over the next three to five years."
+  },
+  {
+   "claim": "2027년 말 목표는 7,000",
+   "url": "https://www.koreajoongangdaily.com/korea/morgan-stanley-cuts-kospi-target-stays-bullish/12999210",
+   "original": "Morgan Stanley has slashed its year-end 2027 target for the Korean bourse Kospi to 7,000 from 9,000 but retained its “overweight” rating on Korean equities."
+  },
+  {
+   "claim": "2030년까지 14% 안팎으로 오를 수 있다고",
+   "url": "https://www.morganstanley.com/insights/articles/south-korea-market-outlook-kospi-growth",
+   "original": "Korea’s corporate-sector return on equity (ROE) could rise toward around 14% by 2030, versus 8% historically."
+  },
+  {
+   "claim": "역사적 평균은 8%입니다",
+   "url": "https://www.morganstanley.com/insights/articles/south-korea-market-outlook-kospi-growth",
+   "original": "Korea’s corporate-sector return on equity (ROE) could rise toward around 14% by 2030, versus 8% historically."
+  },
+  {
+   "claim": "최근 35~40%에서 2030년 50~60%로",
+   "url": "https://www.morganstanley.com/insights/articles/south-korea-market-outlook-kospi-growth",
+   "original": "Higher dividends and increased stock buybacks could boost the total payout ratio for Korean equities to 50%–60% by 2030, from recent levels of around 35%–40%."
+  },
+  {
+   "claim": "2025년 1.0에서 1.5~1.6으로",
+   "url": "https://www.morganstanley.com/insights/articles/south-korea-market-outlook-kospi-growth",
+   "original": "with the market’s price-to-book ratio rising 50%-60%, from 1.0 in 2025 to 1.5–1.6 in Morgan Stanley Research’s mid-to-long-term base case."
+  },
+  {
+   "claim": "당시 5,300 안팎이던 코스피가",
+   "url": "https://www.morganstanley.com/insights/articles/south-korea-market-outlook-kospi-growth",
+   "original": "the benchmark KOSPI index, currently around 5,300, could sustainably surpass 10,000 over the next three to five years."
+  },
+  {
+   "claim": "한국 르네상스의 가능성은 AI가 이끄는 성장, 되살아난 산업 수요, 정부가 추진할 것으로 보이는 자본시장 개혁에 달려 있다.",
+   "url": "https://www.morganstanley.com/insights/articles/south-korea-market-outlook-kospi-growth",
+   "original": "The potential for a Korean renaissance rests on AI-led growth, renewed industrial demand and capital market reforms that the government appears committed to pursuing,"
+  },
+  {
+   "claim": "9,000에서 7,000으로 낮추면서도",
+   "url": "https://www.koreajoongangdaily.com/korea/morgan-stanley-cuts-kospi-target-stays-bullish/12999210",
+   "original": "Morgan Stanley has slashed its year-end 2027 target for the Korean bourse Kospi to 7,000 from 9,000 but retained its “overweight” rating on Korean equities."
+  },
+  {
+   "claim": "종가 5,221.17에서 약 34% 오르는 수준",
+   "url": "https://www.koreajoongangdaily.com/korea/morgan-stanley-cuts-kospi-target-stays-bullish/12999210",
+   "original": "Morgan Stanley’s year-end 2027 target of 7,000 from its outlook report published Sunday implies an upside of about 34 percent from Monday’s closing level of 5,221.17."
+  },
+  {
+   "claim": "낙관 시나리오는 9,000, 비관 시나리오는 4,000이고, 앞으로 3개월에서 6개월은 4,000~6,500 범위로",
+   "url": "https://www.koreajoongangdaily.com/korea/morgan-stanley-cuts-kospi-target-stays-bullish/12999210",
+   "original": "Under its bull case, the Kospi could climb to 9,000, while its bear case puts the index as low as 4,000. The bank expects the Kospi to trade between 4,000 and 6,500 over the next three to six months."
+  }
+ ]
+}
