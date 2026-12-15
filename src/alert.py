@@ -16,6 +16,7 @@ from __future__ import annotations
 import argparse
 import os
 import sys
+import time
 
 import requests
 from dotenv import load_dotenv
@@ -23,6 +24,8 @@ from dotenv import load_dotenv
 load_dotenv()
 
 TIMEOUT = 20
+RETRY_DELAYS = (2, 5)   # 초 — 연결이 끊기거나 텔레그램이 잠깐 거절(429·5xx)하면 다시 보낸다(2026-12-15: 맥 기록에 'Connection reset by peer'로
+                        # 사라진 알림이 있었다). 같은 알림이 두 번 갈 수는 있어도 빠지지는 않게 — 운영 알림은 빠지는 쪽이 더 나쁘다.
 ICON = {"ok": "✅", "warn": "⚠️", "fail": "❌", "info": "ℹ️"}
 
 
@@ -39,16 +42,25 @@ def send(message: str, level: str = "info") -> bool:
         return False
     api = f"https://api.telegram.org/bot{os.environ['TELEGRAM_BOT_TOKEN']}"
     text = f"{ICON.get(level, '')} {message}".strip()
-    try:
-        r = requests.post(f"{api}/sendMessage", timeout=TIMEOUT,
-                          json={"chat_id": os.environ["TELEGRAM_ADMIN_CHAT_ID"], "text": text[:4000], "disable_web_page_preview": True})
-        ok = bool(r.json().get("ok"))
-        if not ok:
-            print(f"[알림 실패] {r.text[:200]}")
-        return ok
-    except Exception as error:   # noqa: BLE001
-        print(f"[알림 실패] {error}")
-        return False
+    payload = {"chat_id": os.environ["TELEGRAM_ADMIN_CHAT_ID"], "text": text[:4000], "disable_web_page_preview": True}
+    for attempt, delay in enumerate((0,) + RETRY_DELAYS):
+        if delay:
+            time.sleep(delay)
+        try:
+            r = requests.post(f"{api}/sendMessage", timeout=TIMEOUT, json=payload)
+        except requests.RequestException as error:   # 연결이 끊겼다 — 다시 보낸다
+            print(f"[알림 실패] {error} ({attempt + 1}/{len(RETRY_DELAYS) + 1})")
+            continue
+        try:
+            ok = bool(r.json().get("ok"))
+        except ValueError:
+            ok = False
+        if ok:
+            return True
+        print(f"[알림 실패] {r.text[:200]} ({attempt + 1}/{len(RETRY_DELAYS) + 1})")
+        if r.status_code != 429 and r.status_code < 500:
+            return False   # 잘못된 열쇠·대화방 같은 거절은 다시 보내도 같다
+    return False
 
 
 def whoami() -> list[dict]:
