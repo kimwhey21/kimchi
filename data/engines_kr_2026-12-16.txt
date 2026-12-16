@@ -55,29 +55,38 @@ See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace 
 /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/yfinance/base.py:716: Pandas4Warning: The inplace keyword in DataFrame.rename is deprecated and will be removed in a future version (PDEP-8).
 See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
   df.rename(columns={'Surprise (%)': 'Surprise(%)'}, inplace=True)
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/yfinance/utils.py:568: Pandas4Warning: The inplace keyword in DataFrame.sort_index is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  quotes.sort_index(inplace=True)
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/yfinance/utils.py:514: Pandas4Warning: The inplace keyword in DataFrame.drop is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.drop(
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/yfinance/utils.py:518: Pandas4Warning: The inplace keyword in DataFrame.rename is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  df.rename(columns={
 [밸류에이션] KR · 2026-12-16 · FWD PER 중앙값 12.5
   (목표가까지 = 목표주가가 지금 주가보다 몇 % 높은가 · 주가 위치 = 지금 주가가 목표주가보다 몇 % 낮은가 — 둘은 다른 숫자)
   (FWD PER·목표가는 야후 — 기준 연도가 달라 한국 증권 앱과 다르다. 글에는 오른쪽 네이버 추정PER(올해 예상 이익)·네이버 컨센서스 목표가를 쓰고 출처를 '네이버 금융 컨센서스'로 밝힌다)
   종목            FWD PER      목표가까지      주가 위치     52주고점 대비    애널 네이버추정PER   네이버목표가까지
   SK하이닉스            2.2    +132.0%     -56.9%       -60.6%    39      3.3    +148.4%
-  삼성전자              2.3    +143.6%     -58.9%       -53.5%    36      3.8    +164.4%
+  삼성전자              2.3    +143.6%     -58.9%       -53.5%    36      3.9    +164.4%
   기아                5.1     +58.7%     -37.0%       -54.8%    30      5.4     +61.0%
   신한지주              6.1     +60.8%     -37.8%       -30.5%    22      6.6     +64.9%
-  현대차               6.7     +81.1%     -44.8%       -66.0%    32      8.1     +77.9%
-  KB금융              6.7     +58.4%     -36.9%       -30.2%    22      7.3     +61.7%
-  HD현대중공업           7.8    +131.4%     -56.8%       -65.5%    22      9.9    +113.1%
+  현대차               6.7     +78.7%     -44.0%       -66.0%    32      8.1     +77.9%
+  KB금융              6.7     +58.4%     -36.9%       -30.2%    22      7.4     +61.7%
+  HD현대중공업           7.8    +131.4%     -56.8%       -65.5%    22     10.0    +113.1%
   삼성생명              8.8     +50.6%     -33.6%       -52.5%    17     12.1     +44.1%
-  네이버              11.3     +82.9%     -45.3%       -51.4%    29     12.8     +97.7%
-  한화에어로스페이스        12.5     +89.5%     -47.2%       -60.4%    21     21.2     +81.5%
+  네이버              11.3     +82.9%     -45.3%       -51.4%    29     12.9     +97.7%
+  한화에어로스페이스        12.5     +89.5%     -47.2%       -60.4%    21     21.3     +81.5%
   에이피알             14.4     +57.0%     -36.3%       -37.5%    26     20.6     +54.1%
-  카카오              16.5     +48.6%     -32.7%       -54.3%    26     25.5     +47.2%
-  삼성전기             18.5    +143.4%     -58.9%       -60.9%    27     41.9    +121.4%
-  셀트리온             26.6     +34.7%     -25.8%       -11.1%    22     35.8     +40.0%
-  삼성바이오로직스         30.2     +32.7%     -24.6%       -29.5%    28     35.6     +38.9%
+  카카오              16.5     +48.6%     -32.7%       -54.3%    26     25.6     +47.2%
+  삼성전기             18.5    +143.4%     -58.9%       -60.9%    27     42.4    +121.4%
+  셀트리온             26.6     +34.7%     -25.8%       -11.1%    22     35.7     +40.0%
+  삼성바이오로직스         30.2     +32.7%     -24.6%       -29.5%    28     35.8     +38.9%
   알테오젠             32.1     +90.6%     -47.5%       -56.5%     8     45.0    +121.3%
   한미반도체            37.7     +32.6%     -24.6%       -59.8%     7        -     +40.1%
-  두산에너빌리티          50.7    +118.8%     -54.3%       -65.3%    22    112.5    +106.3%
-  LG에너지솔루션         52.6     +32.0%     -24.2%       -27.7%    29    -72.5     +41.2%
+  두산에너빌리티          51.4    +117.7%     -54.1%       -65.3%    22    113.4    +106.3%
+  LG에너지솔루션         52.6     +32.0%     -24.2%       -27.7%    29    -72.4     +41.2%
   (추정치 없음: 에코프로비엠, 레인보우로보틱스)
 
 [의견 변경] KR · 최근 7일 · 상향 0 하향 0 (의견 유지 0건은 뺐습니다)
@@ -86,45 +95,27 @@ See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace 
 [실적 일정] KR · 앞으로 21일
   해당 기간에 예정된 코어 종목 실적이 없습니다.
 
-[한국 내부자 매수] 최근 7일 · 공시 15건을 열어 장내매수 40건
-  ※ 목록에서 15건만 나왔습니다(요청 40건) — 그 기간 공시가 그만큼이거나 목록 형식이 바뀐 것입니다.
-  변동 2026-12-09 (공시 2026-12-16) 애드바이오텍       506,105,382,642원  비케이파트너스투자조합1호 (53,866주 @ 9,395,637)
-  변동 2026-12-16 (공시 2026-12-16) CG인바이츠          674,589,034원  인바이츠지노믹스 (678,661주 @ 994)
-  변동 2026-12-16 (공시 2026-12-16) CG인바이츠          407,791,800원  인바이츠지노믹스 (408,200주 @ 999)
-  변동 2026-12-16 (공시 2026-12-16) SIMPAC          277,120,834원  최민찬 (47,501주 @ 5,834)
-  변동 2026-12-16 (공시 2026-12-16) CG인바이츠          258,422,400원  인바이츠지노믹스 (259,200주 @ 997)
-  변동 2026-12-16 (공시 2026-12-16) CG인바이츠          151,604,648원  뉴레이크인바이츠투자 (153,446주 @ 988)
-  변동 2026-12-16 (공시 2026-12-16) CG인바이츠          146,042,811원  인바이츠지노믹스 (146,189주 @ 999)
-  변동 2026-12-16 (공시 2026-12-16) CG인바이츠          103,728,600원  인바이츠지노믹스 (102,600주 @ 1,011)
-  변동 2026-12-16 (공시 2026-12-16) CG인바이츠           61,755,009원  인바이츠지노믹스 (62,823주 @ 983)
-  변동 2026-12-16 (공시 2026-12-16) CG인바이츠           57,726,300원  인바이츠지노믹스 (57,900주 @ 997)
-  변동 2026-12-16 (공시 2026-12-16) CG인바이츠           54,536,400원  인바이츠지노믹스 (60,596주 @ 900)
-  변동 2026-12-16 (공시 2026-12-16) CG인바이츠           50,399,000원  인바이츠지노믹스 (50,500주 @ 998)
-  변동 2026-12-16 (공시 2026-12-16) CG인바이츠           34,069,200원  인바이츠지노믹스 (35,600주 @ 957)
-  변동 2026-12-16 (공시 2026-12-16) CG인바이츠           33,499,500원  인바이츠지노믹스 (34,500주 @ 971)
-  변동 2026-12-16 (공시 2026-12-16) CG인바이츠           26,937,600원  인바이츠지노믹스 (27,600주 @ 976)
-  ★ = 우리 코어 워치리스트 종목
-  장내매수만 담았습니다. 상속·증여·대여주식상환·스톡옵션 행사는 본인이 값을 치르고 산 것이 아니라 신호가 되지 않습니다.
+[kr_insiders] 공시 목록을 받지 못했습니다: HTTPSConnectionPool(host='dart.fss.or.kr', port=443): Max retries exceeded with url: /dsab007/detailSearch.ax (Caused by ConnectTimeoutError(<HTTPSConnection(host='dart.fss.or.kr', port=443) at 0x7fdc6a327290>, 'Connection to dart.fss.or.kr timed out. (connect timeout=25)'))
 
 [업종 등락] 2026-12-16 · 업종 79개
   오른 쪽
-    전자장비와기기          +2.52%  104종목 중 상승  47 / 하락  51
-    화학               +1.98%  121종목 중 상승  59 / 하락  53
-    창업투자             +1.95%   86종목 중 상승  31 / 하락  40
-    전기제품             +1.91%   67종목 중 상승  31 / 하락  27
-    전기장비             +1.91%   37종목 중 상승  19 / 하락  13
-    반도체와반도체장비        +1.72%  180종목 중 상승 133 / 하락  43
-    손해보험             +1.72%   12종목 중 상승   8 / 하락   4
-    생명보험             +1.06%    3종목 중 상승   3 / 하락   0
+    전자장비와기기          +3.52%  104종목 중 상승  50 / 하락  47
+    전기장비             +2.87%   37종목 중 상승  26 / 하락   6
+    창업투자             +2.43%   86종목 중 상승  40 / 하락  32
+    화학               +2.25%  121종목 중 상승  65 / 하락  47
+    반도체와반도체장비        +2.10%  180종목 중 상승 134 / 하락  41
+    전기제품             +2.04%   67종목 중 상승  35 / 하락  24
+    손해보험             +1.76%   12종목 중 상승   8 / 하락   3
+    생명보험             +1.64%    3종목 중 상승   3 / 하락   0
   내린 쪽
-    무역회사와판매업체        -6.75%    8종목 중 상승   0 / 하락   7
-    소프트웨어            -6.29%   79종목 중 상승  22 / 하락  47
-    양방향미디어와서비스       -5.14%   15종목 중 상승   4 / 하락  11
-    IT서비스            -4.14%  120종목 중 상승  34 / 하락  76
-    방송과엔터테인먼트        -3.89%   59종목 중 상승  18 / 하락  32
-    인터넷과카탈로그소매       -3.87%    6종목 중 상승   2 / 하락   4
-    생물공학             -2.97%   62종목 중 상승  16 / 하락  43
-    게임엔터테인먼트         -2.93%   34종목 중 상승   7 / 하락  24
+    무역회사와판매업체        -6.42%    8종목 중 상승   1 / 하락   5
+    소프트웨어            -6.22%   79종목 중 상승  24 / 하락  43
+    양방향미디어와서비스       -4.63%   15종목 중 상승   3 / 하락  12
+    IT서비스            -4.14%  120종목 중 상승  31 / 하락  78
+    방송과엔터테인먼트        -3.81%   59종목 중 상승  19 / 하락  32
+    인터넷과카탈로그소매       -3.77%    6종목 중 상승   4 / 하락   2
+    게임엔터테인먼트         -3.45%   34종목 중 상승   6 / 하락  25
+    생물공학             -2.84%   62종목 중 상승  18 / 하락  41
   업종 등락률만 보지 말고 그 안에서 몇 종목이 올랐는지 함께 보십시오. 한 종목이 끌어올린 업종과 여럿이 함께 오른 업종은 다릅니다.
 
 [미 거시] 최근 90일
@@ -135,29 +126,20 @@ See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace 
   미 소비자물가지수           337.20  [2026-11-01 기준]  (+0.90) 기간 최저 336.30(2026-09-01) 최고 337.48(2026-10-01)
 
 [한국은행 ECOS] 시장금리(일별) (817Y002, 주기 D)
-  20261215  CD(91일)                          3.42 연%  (+0.0)
+  20261216  CD(91일)                          3.42 연%  (+0.0)
   20261215  CMA(수시형)                         2.68 연%  (+0.0)
-  20261215  CP(91일)                          3.97 연%  (+0.0)
-  20261214  KOFR(공시RFR)                     3.312 연%  (-0.023)
+  20261216  CP(91일)                          3.97 연%  (+0.0)
+  20261215  KOFR(공시RFR)                     3.301 연%  (-0.011)
   20261216  KORIBOR(12개월)                    3.91 연%  (-0.02)
   20261216  KORIBOR(3개월)                      3.7 연%  (+0.0)
   20261216  KORIBOR(6개월)                     3.94 연%  (-0.01)
   20261215  MMF(7일)                          3.57 연%  (+0.0)
-  20261215  국고채(10년)                        3.588 연%  (-0.035)
-  20261215  국고채(1년)                         3.651 연%  (-0.01)
-  20261215  국고채(20년)                          3.8 연%  (-0.019)/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/yfinance/utils.py:568: Pandas4Warning: The inplace keyword in DataFrame.sort_index is deprecated and will be removed in a future version (PDEP-8).
-See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
-  quotes.sort_index(inplace=True)
-/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/yfinance/utils.py:514: Pandas4Warning: The inplace keyword in DataFrame.drop is deprecated and will be removed in a future version (PDEP-8).
-See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
-  df.drop(
-/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/yfinance/utils.py:518: Pandas4Warning: The inplace keyword in DataFrame.rename is deprecated and will be removed in a future version (PDEP-8).
-See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
-  df.rename(columns={
-
-  20261215  국고채(2년)                         3.651 연%  (-0.011)
-  20261215  국고채(30년)                        3.778 연%  (-0.004)
-  20261215  국고채(3년)                         3.531 연%  (-0.027)
+  20261216  국고채(10년)                        3.573 연%  (-0.015)
+  20261216  국고채(1년)                         3.638 연%  (-0.013)
+  20261216  국고채(20년)                        3.814 연%  (+0.014)
+  20261216  국고채(2년)                         3.596 연%  (-0.055)
+  20261216  국고채(30년)                        3.799 연%  (+0.021)
+  20261216  국고채(3년)                         3.475 연%  (-0.056)
 
 [수급 엇갈림] 2026-12-16 · 반대 0종목 / 같은 방향 0종목
 
