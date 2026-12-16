@@ -1,0 +1,152 @@
+{
+ "kind": "feature",
+ "series": "매거진",
+ "group": "시장의 역사",
+ "date": "2026-12-17",
+ "slug": "us-23-hour-trading",
+ "radar_origin": "Reuters (구글뉴스 경유): Round-the-clock US stock trading starts slow, but American market rumbles across Asia - Reuters",
+ "featured_photo": {
+  "url": "https://images.unsplash.com/photo-1664353655151-9d94a9170eb0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDQzMzk2fDB8MXxzZWFyY2h8MXx8bmV3JTIweW9yayUyMGNpdHklMjBuaWdodCUyMHNreWxpbmV8ZW58MHwwfHx8MTc5NzQ0MDk5NHww&ixlib=rb-4.1.0&q=80&w=1080",
+  "unsplash_id": "EZ_SHxykcgw",
+  "credit": "Unsplash / Diane Picchiottino"
+ },
+ "sources": [
+  {
+   "name": "쿼츠",
+   "title": "Nasdaq and four U.S. exchanges now trade stocks 23 hours a day",
+   "url": "https://qz.com/how-wall-street-trading-day-stretched-to-23-hours-in-a-timeline"
+  },
+  {
+   "name": "로이터",
+   "title": "Analysis-Round-the-clock US stock trading starts slow, but American market rumbles across Asia (2026-12-16)",
+   "url": "https://whbl.com/2026/12/16/analysis-round-the-clock-us-stock-trading-starts-slow-but-american-market-rumbles-across-asia/"
+  },
+  {
+   "name": "ABC뉴스",
+   "title": "What to know about the new stock market trading hours",
+   "url": "https://abcnews.com/Business/new-stock-market-trading-hours/story?id=138719562"
+  }
+ ],
+ "tags": [
+  "미국주식야간거래",
+  "23시간거래",
+  "서학개미"
+ ],
+ "ko": {
+  "title": "밤에 열리는 미국 증시, 호가 차이가 벌어지는 이유",
+  "search_phrase": "",
+  "title_candidates": [
+   "하루 두 번 경매하던 월가는 왜 밤을 열었을까",
+   "미국 주식 23시간 거래, 한국 시간으로는 대낮입니다",
+   "밤에 열리는 미국 증시, 호가 차이가 벌어지는 이유"
+  ],
+  "narrative": [
+   {
+    "heading": "",
+    "body": "18세기 말 뉴욕증권거래소에서 주식은 하루에 두 번, 경매로만 거래됐습니다.\n그로부터 두 세기 남짓 뒤인 지난 6일, 나스닥을 비롯한 미국 거래소 다섯 곳이 하루 23시간 거래를 시작했습니다.\n하루 두 번에서 스물세 시간으로 늘어난 시장은 투자자에게 무엇을 더 준 걸까요?"
+   },
+   {
+    "heading": "경매로 열던 시장이 밤까지 왔습니다",
+    "body": "쿼츠가 정리한 역사에서 초기 거래소의 중개인들은 하루에 두 번 모여 종목을 하나씩 호명했습니다.\n사려는 값과 팔려는 값이 맞을 때만 거래가 이뤄지는 방식이었습니다.\n지금은 정반대입니다. 6일 일요일 밤 9시(미국 동부 시간)에 나스닥, NYSE 아카, Cboe EDGX, MEMX, 24X가 주 5일 하루 23시간 거래를 열었습니다.\n거래소들은 이 시간표를 23/5 거래라고 부릅니다.\n왜 밤인지에 대한 거래소 쪽 답은 아시아였습니다. 24X는 2024년 거래소 계획을 발표하며 아시아태평양 지역의 야간 거래 수요부터 키우겠다고 밝혔습니다.\nABC뉴스에 따르면 매일 밤 8시부터 9시까지는 점검을 위해 한 시간 문을 닫습니다."
+   },
+   {
+    "heading": "한국 시간으로는 대낮입니다",
+    "body": "새로 생긴 야간 거래는 미국 동부 기준 밤 9시부터 새벽 4시까지입니다.\n시차로 옮기면 겨울철 미국 동부는 한국보다 열네 시간 늦어서, 한국에서는 오전 열한 시부터 오후 여섯 시까지에 해당합니다.\n정규장은 그대로 미국 동부 오전 9시 30분에 열어 오후 4시에 닫습니다.\n한국 투자자가 퇴근 뒤 밤을 새우지 않고도 미국 주식을 사고팔 수 있는 시간이 생긴 셈입니다."
+   },
+   {
+    "heading": "첫 주는 작았지만 아시아에서는 컸습니다",
+    "body": "로이터 분석을 보면 출발은 조용했습니다.\n시장 분석업체 사피노버(Sapinover)에 따르면 첫 주 거래액은 약 406억 달러였고, 낮 정규장 거래액의 0.83%에 그쳤습니다.\n기관투자가의 비중도 야간 거래액의 7%뿐이었습니다.\n그래도 아시아의 눈으로 보면 작지 않습니다.\n첫 주 거래액이 호주 시장 한 주 거래액인 약 570억 호주달러, 365억 달러를 넘어섰습니다."
+   },
+   {
+    "heading": "호가가 벌어지는 밤이 있습니다",
+    "body": "밤 거래에는 값이 있습니다. 호가 차이, 즉 사려는 값과 팔려는 값의 간격이 낮보다 벌어지는 곳이 있기 때문입니다.\n로이터가 인용한 사피노버 분석에서 일부 거래 장소는 낮의 가장 활발한 시간만큼 간격이 좁았지만, 다른 곳은 몇 배씩 넓었습니다.\n많게는 수백 베이시스포인트(1베이시스포인트는 0.01%)까지 벌어진 경우도 있었습니다.\n거래하는 사람이 적은 밤에는 이 간격이 넓어지기 쉽습니다.\n취리히의 투자 자문가 타리크 데니슨은 이렇게 말했습니다.\n“두 시간만 기다리면 0.01달러에 거래할 수 있는데, 지금 0.50달러의 호가 차이를 감수할 이유가 없습니다.”"
+   },
+   {
+    "heading": "다음은 주말 거래입니다",
+    "body": "장외 거래소 브루스 마켓은 지난 금요일 거래를 멈추지 않고 주말 거래 시험을 시작했습니다.\n24X도 내년 1월부터 같은 방향으로 시간을 늘릴 준비를 한다고 합니다.\n시장이 열려 있다는 것과 지금 사야 한다는 것은 같은 말일까요?"
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "claim": "18세기 말 뉴욕증권거래소에서 주식은 하루에 두 번, 경매로만 거래됐습니다",
+   "url": "https://qz.com/how-wall-street-trading-day-stretched-to-23-hours-in-a-timeline",
+   "original": "Brokers met twice a day for call auctions, in which each listed stock was announced in turn and a trade happened only when bids and offers matched."
+  },
+  {
+   "claim": "23/5 거래",
+   "url": "https://qz.com/how-wall-street-trading-day-stretched-to-23-hours-in-a-timeline",
+   "original": "The exchanges call the new schedule \"23/5\" trading."
+  },
+  {
+   "claim": "하루 23시간 거래를 시작했습니다",
+   "url": "https://qz.com/how-wall-street-trading-day-stretched-to-23-hours-in-a-timeline",
+   "original": "began trading U.S. stocks 23 hours a day, five days a week"
+  },
+  {
+   "claim": "2024년 거래소 계획을 발표하며 아시아태평양 지역의 야간 거래 수요부터 키우겠다고 밝혔습니다",
+   "url": "https://qz.com/how-wall-street-trading-day-stretched-to-23-hours-in-a-timeline",
+   "original": "24X said it would first focus on growing demand for overnight liquidity in U.S. equities in the Asia Pacific region."
+  },
+  {
+   "claim": "하루에 두 번 모여 종목을 하나씩 호명했습니다",
+   "url": "https://qz.com/how-wall-street-trading-day-stretched-to-23-hours-in-a-timeline",
+   "original": "Brokers met twice a day for call auctions, in which each listed stock was announced in turn"
+  },
+  {
+   "claim": "6일 일요일 밤 9시(미국 동부 시간)에 나스닥, NYSE 아카, Cboe EDGX, MEMX, 24X가 주 5일 하루 23시간 거래를 열었습니다",
+   "url": "https://qz.com/how-wall-street-trading-day-stretched-to-23-hours-in-a-timeline",
+   "original": "began trading U.S. stocks 23 hours a day, five days a week"
+  },
+  {
+   "claim": "밤 8시부터 9시까지는 점검을 위해 한 시간 문을 닫습니다",
+   "url": "https://abcnews.com/Business/new-stock-market-trading-hours/story?id=138719562",
+   "original": "A daily, one-hour maintenance break will keep the exchanges closed between 8 p.m. to 9 p.m. Eastern time."
+  },
+  {
+   "claim": "미국 동부 기준 밤 9시부터 새벽 4시까지입니다",
+   "url": "https://qz.com/how-wall-street-trading-day-stretched-to-23-hours-in-a-timeline",
+   "original": "The change adds an overnight session running from 9 p.m. until 4 a.m. ET"
+  },
+  {
+   "claim": "미국 동부 오전 9시 30분에 열어 오후 4시에 닫습니다",
+   "url": "https://qz.com/how-wall-street-trading-day-stretched-to-23-hours-in-a-timeline",
+   "original": "The main session still opens at 9:30 a.m. ET and closes at 4 p.m. ET."
+  },
+  {
+   "claim": "첫 주 거래액은 약 406억 달러",
+   "url": "https://whbl.com/2026/12/16/analysis-round-the-clock-us-stock-trading-starts-slow-but-american-market-rumbles-across-asia/",
+   "original": "volumes stood at about $40.6 billion in the first week"
+  },
+  {
+   "claim": "낮 정규장 거래액의 0.83%",
+   "url": "https://whbl.com/2026/12/16/analysis-round-the-clock-us-stock-trading-starts-slow-but-american-market-rumbles-across-asia/",
+   "original": "at 0.83% of the roughly trillion-dollar-a-day cash equity turnover in the daytime"
+  },
+  {
+   "claim": "야간 거래액의 7%",
+   "url": "https://whbl.com/2026/12/16/analysis-round-the-clock-us-stock-trading-starts-slow-but-american-market-rumbles-across-asia/",
+   "original": "Sapinover finding only 7% of overnight turnover coming from institutional firms"
+  },
+  {
+   "claim": "약 570억 호주달러, 365억 달러",
+   "url": "https://whbl.com/2026/12/16/analysis-round-the-clock-us-stock-trading-starts-slow-but-american-market-rumbles-across-asia/",
+   "original": "exceeded the roughly A$57 billion ($36.5 billion) traded on Australia"
+  },
+  {
+   "claim": "많게는 수백 베이시스포인트(1베이시스포인트는 0.01%)까지",
+   "url": "https://whbl.com/2026/12/16/analysis-round-the-clock-us-stock-trading-starts-slow-but-american-market-rumbles-across-asia/",
+   "original": "in some cases up to hundreds of basis points"
+  },
+  {
+   "claim": "두 시간만 기다리면 0.01달러에 거래할 수 있는데, 지금 0.50달러의 호가 차이를 감수할 이유가 없습니다",
+   "url": "https://whbl.com/2026/12/16/analysis-round-the-clock-us-stock-trading-starts-slow-but-american-market-rumbles-across-asia/",
+   "original": "There’s no point crossing a $0.50 spread to trade now if you can wait two hours and trade for $0.01."
+  },
+  {
+   "claim": "내년 1월부터",
+   "url": "https://whbl.com/2026/12/16/analysis-round-the-clock-us-stock-trading-starts-slow-but-american-market-rumbles-across-asia/",
+   "original": "it is also preparing to do the same from January"
+  }
+ ]
+}
