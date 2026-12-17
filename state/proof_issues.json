@@ -1,9 +1,9 @@
 {
  "base": {
-  "작업 story_material.yml (#): 없음": 1
- },
- "day": "2026-12-16",
- "issues": {
   "글 없음: 한국어 가이드 (editorial/guides/ko_* 오늘 커밋)": 1
+ },
+ "day": "2026-12-17",
+ "issues": {
+  "원천 하나로만 확인한 값 #개 (price_kr_#json)": 1
  }
 }
