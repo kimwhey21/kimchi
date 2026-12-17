@@ -4,17 +4,19 @@ name: Artifact Watch
 # 마감(daily_proof.ARTIFACT_DUE) 10분 뒤마다 Cloudflare가 누르고(jobs.json direct) 이 cron은 예비다. 마감이 30분 안으로 지난 것만 본다.
 on:
   schedule:
-    - cron: "40 18 * * 0-6"   # 03:40 KST (옛 잡지 마감 — 2026-12-18부터 잡지는 20:45, 21:10 누름이 덮는다)
+    - cron: "50 22 * * 0-6"   # 07:50 KST 잡지 아침 편
     - cron: "10 23 * * 0-6"   # 08:10 KST 미국장 시세
     - cron: "10 0 * * 0-6"    # 09:10 KST 미국장 시황
     - cron: "40 0 * * 0-6"    # 09:40 KST 주간 점검
     - cron: "10 1 * * 0-6"    # 10:10 KST 주말 Checkpoint
     - cron: "10 2 * * 0-6"    # 11:10 KST 주간 결산
     - cron: "10 3 * * 0-6"    # 12:10 KST 영어 가이드
+    - cron: "50 3 * * 0-6"    # 12:50 KST 잡지 점심 편
     - cron: "10 5 * * 0-6"    # 14:10 KST 한국어 가이드
     - cron: "15 7 * * 0-6"    # 16:15 KST 종가 사진
     - cron: "55 7 * * 0-6"    # 16:55 KST 한국장 시세
     - cron: "50 8 * * 0-6"    # 17:50 KST 한국장 시황
+    - cron: "50 10 * * 0-6"   # 19:50 KST 잡지 저녁 편
     - cron: "10 12 * * 0-6"   # 21:10 KST 다음 주 일정
     - cron: "40 13 * * 0-6"   # 22:40 KST 미국장 프리뷰
   workflow_dispatch:

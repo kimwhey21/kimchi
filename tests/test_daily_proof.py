@@ -143,17 +143,18 @@ class ExpectedArtifactsTest(unittest.TestCase):
         arts = daily_proof.expected_artifacts(dt.date(2026, 10, 6), {"editorial/guides/ko_x.json"}, root)
         got = {name: ok for name, ok, _ in arts}
         self.assertEqual(got, {"한국장 시세": False, "종가 사진": False, "한국장 시황": True, "미국장 시황": False,
-                               "미국장 프리뷰": True, "잡지 3편": False, "한국어 가이드": True, "영어 가이드": False})
+                               "미국장 프리뷰": True, "잡지 아침": True, "잡지 점심": True, "잡지 저녁": False,
+                               "한국어 가이드": True, "영어 가이드": False})
 
     def test_not_yet_due_artifacts_are_not_missing(self) -> None:
         """13:17에 손으로 돌리면 프리뷰(22:30 뒤)·한국어 가이드(14:00 뒤)는 아직 없다고 하지 않는다."""
         root = self._root(["data/price_us_2026-10-05.json"])
         noon = dt.datetime(2026, 10, 6, 13, 17, tzinfo=daily_proof.KST)
         names = [n for n, _, _ in daily_proof.expected_artifacts(dt.date(2026, 10, 6), set(), root, noon)]
-        self.assertEqual(names, ["미국장 시황", "영어 가이드"])   # 잡지는 하루 세 번 쓰니 셋째 편 뒤(20:45)에 센다(2026-12-18)
+        self.assertEqual(names, ["미국장 시황", "잡지 아침", "잡지 점심", "영어 가이드"])   # 잡지는 창마다 센다 — 저녁 편(19:40)은 아직(2026-12-17)
         night = dt.datetime(2026, 10, 6, 23, 30, tzinfo=daily_proof.KST)
-        self.assertEqual(len(daily_proof.expected_artifacts(dt.date(2026, 10, 6), set(), root, night)), 8)
-        self.assertEqual(len(daily_proof.expected_artifacts(dt.date(2026, 10, 6), set(), root, None)), 8)   # 다른 날짜 지정은 전부
+        self.assertEqual(len(daily_proof.expected_artifacts(dt.date(2026, 10, 6), set(), root, night)), 10)
+        self.assertEqual(len(daily_proof.expected_artifacts(dt.date(2026, 10, 6), set(), root, None)), 10)   # 다른 날짜 지정은 전부
 
     def test_skipped_or_noop_runs_are_not_success(self) -> None:
         """2026-10-06(감사 F-036·F-037): 건너뛴 예약 실행도 결론은 success다 — 본 작업이 실제로 돈 실행이 있어야 ok."""
@@ -175,7 +176,7 @@ class ExpectedArtifactsTest(unittest.TestCase):
         root = self._root([])
         sat = [n for n, _, _ in daily_proof.expected_artifacts(dt.date(2026, 10, 10), set(), root)]
         self.assertNotIn("주말 Checkpoint", sat); self.assertNotIn("주간 결산", sat); self.assertIn("한국어 가이드", sat)   # 10/14부터 그만둠(10/10은 아직)
-        self.assertIn("영어 가이드", sat); self.assertIn("잡지 3편", sat)
+        self.assertIn("영어 가이드", sat); self.assertIn("잡지 저녁", sat)
         wed = [n for n, _, _ in daily_proof.expected_artifacts(dt.date(2026, 10, 21), set(), root)]
         self.assertNotIn("미국장 프리뷰", wed); self.assertNotIn("한국어 가이드", wed)   # 10/21 — 연장된 쉬는 기간, 가이드는 그만둔 뒤
         still = [n for n, _, _ in daily_proof.expected_artifacts(dt.date(2026, 11, 11), set(), root)]

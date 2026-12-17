@@ -278,11 +278,14 @@ def changed_today(day: dt.date, root: Path = ROOT) -> set[str]:
 
 
 # 원고마다 "이 시각(KST)이 지나야 없다고 말한다" — 낮에 손으로 돌려도 아직 쓸 때가 안 된 글을 빠졌다고 하지 않게(2026-10-05 13:17 시험 실행).
-# 잡지는 2026-12-18부터 하루 세 번(07:00·12:00·19:00 KST) 그 순간 가장 뜨는 화제로 한 편씩 쓴다 — 셋째 편이 19:30 창 전에 커밋되므로
-# 마감은 20:45(21:10 예비 누름이 덮는다). 전에는 02:00에 세 편을 한꺼번에 써서 03:30이었다.
-ARTIFACT_DUE = {"한국장 시세": "16:45", "종가 사진": "16:05", "한국장 시황": "17:40", "미국장 시황": "09:00", "미국장 시세": "08:00", "미국장 프리뷰": "22:30", "잡지 3편": "20:45",
+# 잡지는 2026-12-18부터 하루 세 번(07:00·12:00·19:00 KST) 그 순간 가장 뜨는 화제로 한 편씩 쓴다 — 편마다 게시 창(07:30·12:30·19:30)
+# 10분 뒤가 마감이고(MAGAZINE_DUE) 그 10분 뒤 Cloudflare가 누른다. 아침 편이 빠진 것을 저녁에야 알면 그 창은 이미 지나 있다.
+# 전에는 02:00에 세 편을 한꺼번에 써서 03:30 한 번이었다.
+MAGAZINE_DUE = (("잡지 아침", 1, "07:40"), ("잡지 점심", 2, "12:40"), ("잡지 저녁", 3, "19:40"))
+ARTIFACT_DUE = {"한국장 시세": "16:45", "종가 사진": "16:05", "한국장 시황": "17:40", "미국장 시황": "09:00", "미국장 시세": "08:00", "미국장 프리뷰": "22:30",
                 "한국어 가이드": "14:00", "영어 가이드": "12:00", "주말 Checkpoint": "10:00", "주간 결산": "11:00",
-                "다음 주 일정": "21:00", "주간 점검": "09:30", "오늘의 칼럼": "21:00"}
+                "다음 주 일정": "21:00", "주간 점검": "09:30", "오늘의 칼럼": "21:00",
+                **{name: due for name, _, due in MAGAZINE_DUE}}
 
 
 def expected_artifacts(day: dt.date, changed: set[str], root: Path = ROOT,
@@ -318,7 +321,8 @@ def expected_artifacts(day: dt.date, changed: set[str], root: Path = ROOT,
         n_col = len(list((root / "editorial" / "columns").glob(f"{d}_*.json")))
         out.append(("오늘의 칼럼", n_col >= 1, f"editorial/columns/{d}_* {n_col}편"))
     n_mag = len(list((root / "editorial" / "magazine").glob(f"{d}_*.json")))
-    out.append(("잡지 3편", n_mag >= 3, f"editorial/magazine/{d}_* {n_mag}편"))
+    for name, need, _ in MAGAZINE_DUE:   # 창마다 그때까지 쌓였어야 할 편수
+        out.append((name, n_mag >= need, f"editorial/magazine/{d}_* {n_mag}편({need}편이어야)"))
     out.append(("한국어 가이드", touched("editorial/guides/ko_", ".json"), "editorial/guides/ko_* 오늘 커밋"))
     if day < EN_GUIDE_TWICE_FROM or wd in EN_GUIDE_DAYS:
         out.append(("영어 가이드", touched("editorial/guides/en_", ".json"), "editorial/guides/en_* 오늘 커밋"))

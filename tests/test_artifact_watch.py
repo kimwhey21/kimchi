@@ -2,7 +2,9 @@
 from __future__ import annotations
 
 import datetime as dt
+import tempfile
 import unittest
+from pathlib import Path
 from unittest import mock
 
 from scripts import artifact_watch
@@ -29,11 +31,22 @@ class ArtifactWatchTest(unittest.TestCase):
             with self.subTest(name=name):
                 self.assertTrue(covered, f"{name}({hhmm}) 마감 뒤 30분 안에 누르는 시각이 없습니다")
 
+    def test_each_magazine_window_is_watched_right_after_it(self) -> None:
+        """잡지 편마다 게시 창(07:30·12:30·19:30) 20분 뒤에 본다 — 아침 편이 빠진 것을 저녁에 알면 늦다(2026-12-17)."""
+        self.assertEqual(artifact_watch.due_now(dt.datetime(2026, 12, 18, 7, 50, tzinfo=KST)), {"잡지 아침"})
+        self.assertEqual(artifact_watch.due_now(dt.datetime(2026, 12, 18, 12, 50, tzinfo=KST)), {"잡지 점심"})
+        self.assertEqual(artifact_watch.due_now(dt.datetime(2026, 12, 18, 19, 50, tzinfo=KST)), {"잡지 저녁"})
+        root = Path(tempfile.mkdtemp())
+        (root / "editorial" / "magazine").mkdir(parents=True)
+        (root / "editorial" / "magazine" / "2026-12-18_a.json").write_text("{}", encoding="utf-8")
+        got = {n: ok for n, ok, _ in daily_proof.expected_artifacts(dt.date(2026, 12, 18), set(), root) if n.startswith("잡지")}
+        self.assertEqual(got, {"잡지 아침": True, "잡지 점심": False, "잡지 저녁": False})
+
     def test_missing_preview_is_reported(self) -> None:
         now = dt.datetime(2026, 10, 6, 22, 40, tzinfo=KST)
         with mock.patch.object(daily_proof, "changed_today", return_value=set()), \
                 mock.patch.object(daily_proof, "expected_artifacts",
-                                  return_value=[("미국장 프리뷰", False, "editorial/previews/us_2026-10-06.json"), ("잡지 3편", False, "x")]):
+                                  return_value=[("미국장 프리뷰", False, "editorial/previews/us_2026-10-06.json"), ("잡지 저녁", False, "x")]):
             self.assertEqual(artifact_watch.missing(now), ["미국장 프리뷰 — editorial/previews/us_2026-10-06.json"])
 
 

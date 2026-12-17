@@ -49,14 +49,14 @@ class MagazineIssuesTest(unittest.TestCase):
 
     def test_science_and_what_if_are_back_when_the_field_widened(self) -> None:
         """2026-12-04에 좁혔다가 2026-12-17에 풀었다 — 과학·만약에 코너를 관문이 다시 받는다(블로그에 카테고리가 남아 있다)."""
-        for group in ("과학", "만약에", "돈의 상식"):
+        for group in ("과학", "만약에", "돈의 상식", "화제"):
             doc = _doc(); doc["group"] = group
             self.assertFalse(any("코너" in i for i in feature_checks.magazine_issues(doc)), group)
 
     def test_corners_are_exactly_the_naver_categories(self) -> None:
         """맥의 게시가 코너 이름과 같은 카테고리를 눌러 고른다 — 블로그에 없는 코너는 글이 못 올라간다(2026-12-17 공개 목록)."""
         self.assertEqual(set(feature_checks.MAGAZINE_GROUPS),
-                         {"시장 읽기", "시장의 역사", "투자 심리", "기업과 기술", "과학", "돈의 상식", "만약에"})
+                         {"시장 읽기", "시장의 역사", "투자 심리", "기업과 기술", "과학", "돈의 상식", "만약에", "화제"})   # 화제 2026-12-17 저녁
 
     def test_a_translation_opening_and_a_missing_photo_block(self) -> None:
         doc = _doc()
