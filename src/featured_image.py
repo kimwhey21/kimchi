@@ -681,3 +681,67 @@ def create_square(market: str, date_str: str, price_data: dict, output_path: Pat
         caption = f"{credit}. Figures in the image are that day's closing data."
     return {"local_path": str(output_path), "alt": f"{alt} [{lang}, square].", "caption": caption,
             "layout": layout, "photo_id": photo["id"] if photo else None}
+
+
+# 표지 시안(2026-12-17). 보관함 사진은 원본만 보고 승인했는데, 표지에서는 어두운 막·글씨가 얹히고 1200×630으로
+# 잘리고 늘어난다 — 원본에서 괜찮던 무지개빛 웨이퍼가 표지에서는 화면 잡음처럼 보였다. 사진을 승인할 때는
+# **실제 표지 모습**을 본다: `python -m src.featured_image --proof [사진 id …]`가 같은 함수(_cover_crop·_scrim·
+# _render_photo)로 그린 시안을 여섯 장씩 한 판에 모아 output/photo_proof/에 남긴다.
+_PROOF_LEAD = {"ticker": "PROOF", "name": "마이크론", "name_en": "Micron", "price": 801.79, "change_pct": 7.87}
+_PROOF_MACRO = {
+    "^DJI": {"ticker": "^DJI", "name": "다우존스", "name_en": "Dow Jones", "price": 47916.42, "change_pct": 0.43},
+    "^GSPC": {"ticker": "^GSPC", "name": "S&P500", "name_en": "S&P 500", "price": 6974.08, "change_pct": 1.17},
+    "^IXIC": {"ticker": "^IXIC", "name": "나스닥종합", "name_en": "Nasdaq", "price": 23448.5, "change_pct": 1.48},
+}
+
+
+def proof_cover(photo: dict) -> Image.Image:
+    """보관함 사진 하나를 실제 표지와 같은 함수로 그린다(숫자는 보기용 고정값)."""
+    canvas = _cover_crop(photo_pool.resolve(photo))
+    _scrim(canvas)
+    _render_photo(canvas, "us", "2026-12-16", {"macro": _PROOF_MACRO, "watchlist": {}}, _PROOF_LEAD, "ko")
+    return canvas
+
+
+def proof_sheets(photos: list[dict], out_dir: Path, per_sheet: int = 6) -> list[Path]:
+    """표지 시안을 여섯 장씩(2열×3행, 반 크기) 한 판에 모은다. 칸마다 사진 id를 적는다."""
+    out_dir.mkdir(parents=True, exist_ok=True)
+    cell_w, cell_h, label = 600, 315, 34
+    paths: list[Path] = []
+    for start in range(0, len(photos), per_sheet):
+        chunk = photos[start:start + per_sheet]
+        sheet = Image.new("RGB", (cell_w * 2, (cell_h + label) * 3), "#FFFFFF")
+        draw = ImageDraw.Draw(sheet)
+        for i, photo in enumerate(chunk):
+            x, y = (i % 2) * cell_w, (i // 2) * (cell_h + label)
+            draw.text((x + 8, y + 6), photo["id"], font=_font(20), fill="#111111")
+            sheet.paste(proof_cover(photo).resize((cell_w, cell_h), Image.LANCZOS), (x, y + label))
+        path = out_dir / f"proof-{start // per_sheet + 1:02d}.png"
+        sheet.save(path, format="PNG", optimize=True)
+        paths.append(path)
+    return paths
+
+
+def main(argv: list[str] | None = None) -> int:
+    import argparse
+    ap = argparse.ArgumentParser(description="보관함 사진을 실제 표지 모습으로 그린 시안 판을 만든다")
+    ap.add_argument("--proof", nargs="*", metavar="ID", help="사진 id(없으면 보관함 전부, 은퇴한 사진 제외)")
+    ap.add_argument("--out", default=str(Path(__file__).resolve().parents[1] / "output" / "photo_proof"))
+    a = ap.parse_args(argv)
+    if a.proof is None:
+        ap.error("--proof를 주십시오")
+    photos = photo_pool.load()
+    if a.proof:
+        unknown = sorted(set(a.proof) - {p["id"] for p in photos})
+        if unknown:
+            raise SystemExit(f"보관함에 없는 id: {', '.join(unknown)}")
+        photos = [p for p in photos if p["id"] in a.proof]
+    else:
+        photos = [p for p in photos if not p.get("retired")]
+    for path in proof_sheets(photos, Path(a.out)):
+        print(path)
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

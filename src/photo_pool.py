@@ -96,7 +96,13 @@ def candidate_ids(entry: dict | None, photos: list[dict] | None = None) -> tuple
 def pool_as_of(date_str: str, photos: list[dict] | None = None) -> list[dict]:
     """그 날짜에 보관함에 있었던 사진 — `added`(더한 날)가 그 뒤인 것은 뺀다. 옛 표지가 무엇이었는지 다시 셀 때 쓴다."""
     photos = photos if photos is not None else load()
-    return [p for p in photos if not p.get("added") or str(p["added"]) <= str(date_str)]
+    return [p for p in photos if (not p.get("added") or str(p["added"]) <= str(date_str)) and not _retired(p, date_str)]
+
+
+def _retired(photo: dict, date_str: str) -> bool:
+    """그 날짜에 이미 뺀 사진인가(2026-12-17). 표지 모습이 잡음처럼 보이는 사진을 지우지 않고 `retired`로 뺀다 —
+    지우면 cover_history가 지난 표지를 다르게 다시 만든다."""
+    return bool(photo.get("retired")) and str(photo["retired"]) <= str(date_str)
 
 
 def pick(entry: dict | None, date_str: str, photos: list[dict] | None = None,
@@ -113,7 +119,8 @@ def pick(entry: dict | None, date_str: str, photos: list[dict] | None = None,
     제외되면 None — 억지로 다른 업종 사진을 붙이지 않습니다.
     """
     photos = photos if photos is not None else load()
-    hits = [p for p in _candidates(photos, entry) if p["id"] not in (exclude or set())]
+    hits = [p for p in _candidates(photos, entry)
+            if p["id"] not in (exclude or set()) and not _retired(p, date_str)]
     if not hits:
         return None
     hits = sorted(hits, key=lambda p: p["id"])

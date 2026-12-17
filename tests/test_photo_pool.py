@@ -162,3 +162,53 @@ class HistoryRotationTest(unittest.TestCase):
     def test_us_ticker_and_kr_ticker_share_the_semiconductor_bundle(self) -> None:
         intel = {"ticker": "INTC", "name": "인텔"}
         self.assertEqual(photo_pool.candidate_ids(intel, self.photos), photo_pool.candidate_ids(self.entry, self.photos))
+
+
+class RetiredTest(unittest.TestCase):
+    """2026-12-17 — 표지 모습이 잡음처럼 보이는 사진은 지우지 않고 `retired`로 뺀다(무지개빛 웨이퍼, 12/16 미국장 표지)."""
+
+    def setUp(self) -> None:
+        self.photos = photo_pool.load()
+        self.retired = [p for p in self.photos if p.get("retired")]
+
+    def test_every_retired_photo_says_why(self) -> None:
+        self.assertTrue(self.retired)
+        for photo in self.retired:
+            with self.subTest(photo=photo["id"]):
+                self.assertTrue(str(photo.get("retired_why", "")).strip())
+
+    def test_retired_photo_is_never_picked_from_that_day(self) -> None:
+        semis = {"ticker": "MU", "name": "마이크론"}
+        ids = photo_pool.candidate_ids(semis, self.photos)
+        history: list[str] = []
+        for _ in ids:   # 한 바퀴를 다 돌려도 나오지 않는다
+            history.append(photo_pool.pick(semis, "2026-12-17", self.photos, history=history)["id"])
+        self.assertNotIn("semi-wafer-rainbow", history)
+        self.assertNotIn("semi-wafer-rainbow", {p["id"] for p in photo_pool.pool_as_of("2026-12-17", self.photos)})
+
+    def test_past_covers_are_rebuilt_unchanged(self) -> None:
+        """지우지 않고 빼는 이유 — 그 전날까지의 표지는 그대로 다시 만들어진다(다시 돌려도 같은 표지)."""
+        import json
+        from src import featured_image
+        doc = json.loads((ROOT / "editorial" / "us_2026-12-16.json").read_text(encoding="utf-8"))
+        photo = featured_image.cover_photo(doc["price_data"], doc["ko"], "2026-12-16", "us")
+        self.assertEqual(photo["id"], "semi-wafer-rainbow")
+        self.assertIn("semi-wafer-rainbow", {p["id"] for p in photo_pool.pool_as_of("2026-12-16", self.photos)})
+
+    def test_every_core_stock_still_has_a_cover_photo_today(self) -> None:
+        for market in ("kr", "us"):
+            config = yaml.safe_load((ROOT / "config" / f"watchlist_{market}.yaml").read_text(encoding="utf-8"))
+            for row in config["watchlist"]:
+                entry = {"ticker": row["ticker"], "name": row["name"], "sector": row.get("sector"), "source": "core"}
+                with self.subTest(market=market, ticker=row["ticker"]):
+                    self.assertIsNotNone(photo_pool.pick(entry, "2026-12-17", self.photos))
+
+    def test_proof_draws_the_real_cover(self) -> None:
+        """사진을 승인할 때 보는 시안은 실제 표지와 같은 함수로 그린다."""
+        import tempfile
+        from src import featured_image
+        with tempfile.TemporaryDirectory() as tmp:
+            paths = featured_image.proof_sheets(self.photos[:2], Path(tmp))
+            self.assertEqual(len(paths), 1)
+            self.assertTrue(paths[0].exists())
+        self.assertEqual(featured_image.proof_cover(self.photos[0]).size, (1200, 630))

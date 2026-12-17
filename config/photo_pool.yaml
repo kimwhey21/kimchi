@@ -15,6 +15,11 @@
 # -------------
 #   python -m src.photo_search --sheet <이름> <검색어들> --out output/pool
 #   대조표를 `Read`로 열어 보고 → assets/photos/에 넣고 → 여기 항목을 적는다
+#   → `python -m src.featured_image --proof <id>`로 **표지 모습**(어두운 막·글씨·1200×630 자르기)을 그려 `Read`로 본다.
+#     원본에서 괜찮은 사진이 표지에서는 잡음처럼 보일 수 있다(2026-12-17, 무지개빛 웨이퍼).
+#
+# 빼는 방법: 지우지 말고 `retired: "<날짜>"`와 `retired_why`를 적는다. 그날부터 고르지 않고, 그 전날까지의 표지
+# 이력(featured_image.cover_history)은 그대로 다시 만들어진다 — 지우면 지난 표지 순서가 바뀐다.
 #
 # 라이선스: CC BY 계열만 씁니다. 표시 의무가 있어 `credit`을 미디어 캡션에
 # 그대로 싣습니다. NC(비상업)·ND(변형금지)는 photo_search가 애초에 거릅니다.
@@ -36,6 +41,8 @@ photos:
     license: "BY-SA 2.0"
     source_page: "https://www.flickr.com/photos/57688343@N00/2497324185"
   - id: semi-wafer-rainbow
+    retired: "2026-12-17"
+    retired_why: "표지에서 무지개빛이 화면 잡음처럼 보이고 아래쪽에 찍은 사람 손이 비친다"
     file: assets/photos/semi-wafer-rainbow.jpg
     sector: "반도체"
     tickers: ["005930", "000660", "009150", "042700", "NVDA", "MU", "INTC", "SOXX"]
@@ -124,6 +131,8 @@ photos:
     license: "BY 2.0"
     source_page: "https://www.flickr.com/photos/50693818@N08/48634089611"
   - id: batt-cells
+    retired: "2026-12-17"
+    retired_why: "손에 든 전지와 공구 — 표지로는 집에서 찍은 사진처럼 보인다"
     file: assets/photos/batt-cells.jpg
     sector: "2차전지"
     tickers: ["373220", "247540"]
@@ -148,6 +157,8 @@ photos:
     license: "BY-SA 2.0"
     source_page: "https://www.flickr.com/photos/92126232@N00/178798216"
   - id: plat-server-racks
+    retired: "2026-12-17"
+    retired_why: "흰 배선이 촘촘해 글씨 뒤가 어지럽다"
     file: assets/photos/plat-server-racks.jpg
     sector: "플랫폼"
     tickers: ["035420", "035720", "MSFT", "AMZN", "META", "GOOGL"]
@@ -164,6 +175,8 @@ photos:
     license: "BY-SA 2.0"
     source_page: "https://www.flickr.com/photos/8718930@N07/3462606643"
   - id: robo-tesla-arms
+    retired: "2026-12-17"
+    retired_why: "붉은 로봇 팔이 화면 전체에 흩어져 붉은 등락률과 겹친다"
     file: assets/photos/robo-tesla-arms.jpg
     sector: "로봇"
     tickers: ["277810", "TSLA"]
@@ -172,6 +185,8 @@ photos:
     license: "BY 2.0"
     source_page: "https://www.flickr.com/photos/44124348109@N01/7408451314"
   - id: robo-tesla-line
+    retired: "2026-12-17"
+    retired_why: "붉은 로봇 팔이 화면 전체에 흩어져 붉은 등락률과 겹친다"
     file: assets/photos/robo-tesla-line.jpg
     sector: "로봇"
     tickers: ["277810", "TSLA"]
@@ -199,6 +214,8 @@ photos:
     license: "Unsplash License"
     source_page: "https://unsplash.com/photos/a-rack-of-servers-in-a-server-room-2JJ3wBHu4_0"
   - id: tech-iphone-home
+    retired: "2026-12-17"
+    retired_why: "앱 아이콘과 앱 이름 글자가 표지 글씨와 겹친다"
     file: assets/photos/tech-iphone-home.jpg
     sector: "빅테크"
     tickers: ["AAPL"]
@@ -215,6 +232,8 @@ photos:
     license: "Unsplash License"
     source_page: "https://unsplash.com/photos/white-computer-keyboard-2xU7rYxsTiM"
   - id: retail-supermarket-aisle
+    retired: "2026-12-17"
+    retired_why: "진열대의 원색 상품이 글씨 뒤를 채워 어지럽다"
     file: assets/photos/retail-supermarket-aisle.jpg
     sector: "소비재"
     tickers: ["WMT"]
@@ -223,6 +242,8 @@ photos:
     license: "Unsplash License"
     source_page: "https://unsplash.com/photos/a-grocery-store-aisle-filled-with-lots-of-food-IH65r4HEQWQ"
   - id: retail-fruit-shelves
+    retired: "2026-12-17"
+    retired_why: "원색 과일이 글씨 뒤를 채워 어지럽고 붉은 등락률과 겹친다"
     file: assets/photos/retail-fruit-shelves.jpg
     sector: "소비재"
     tickers: ["WMT"]
@@ -338,6 +359,8 @@ photos:
     license: "Unsplash License"
     source_page: "https://unsplash.com/photos/black-car-instrument-panel-cluster-MbiSXN8u8q4"
   - id: auto-parking-aerial
+    retired: "2026-12-17"
+    retired_why: "빽빽한 차 지붕 무늬가 글씨 뒤를 채운다"
     file: assets/photos/auto-parking-aerial.jpg
     sector: "자동차"
     tickers: ["005380", "000270", "TSLA"]
@@ -370,6 +393,8 @@ photos:
     license: "Unsplash License"
     source_page: "https://unsplash.com/photos/windmills-on-green-field-under-white-sky-during-daytime-eIBTh5DXW9w"
   - id: batt-cells-colorful
+    retired: "2026-12-17"
+    retired_why: "알록달록한 전지가 화면을 가득 채워 글씨 뒤가 어지럽다"
     file: assets/photos/batt-cells-colorful.jpg
     sector: "2차전지"
     tickers: ["373220", "247540"]
@@ -418,6 +443,8 @@ photos:
     license: "Unsplash License"
     source_page: "https://unsplash.com/photos/refill-of-liquid-on-tubes-pwcKF7L4-no"
   - id: ship-container-cranes
+    retired: "2026-12-17"
+    retired_why: "원색 컨테이너와 붉은 크레인이 글씨 뒤를 채운다"
     file: assets/photos/ship-container-cranes.jpg
     sector: "조선·방산"
     tickers: ["329180", "012450"]

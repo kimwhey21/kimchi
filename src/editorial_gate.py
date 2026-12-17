@@ -18,6 +18,7 @@
    등락률 둘 이상 금지, 6절 이상, 소제목 32자 이하, 소제목에 이름 거는 종목 셋까지)
 3. 판단·어제·초보자 — `editorial_judgment` (Fermata's Take 세 문장 + 확인 지점, 어제 판정,
    초보자 설명, 포지션 화법 금지, 증권사·기관 견해 한 건, 최근 다섯 편과 같은 문장 금지)
+4. 인사이트 — `editorial_insight` (본문 숫자를 다시 옮긴 편, 앞 두 주와 같은 이야기 — 2026-12-17)
 4. 숫자 — `editorial_facts` (원고의 등락률이 시세와 맞는지, 1위 종목을 다뤘는지)
 5. 영어판 문체 — `editorial_quality_en`
 6. 시각자료 — 본문 `graphic`을 실제로 그려 보고(틀린 티커·없는 이력은 여기서 드러남),
@@ -40,6 +41,7 @@ from src import (
     contact_sheet,
     data_graphics,
     editorial_facts,
+    editorial_insight,
     editorial_judgment,
     editorial_quality,
     editorial_quality_en,
@@ -136,6 +138,10 @@ def run(path: Path, min_visuals: int = MIN_VISUALS,
     issues += [f"시세 사본 — {i}" for i in editorial_facts.copy_issues(price_data, market)]
     issues += [f"목표주가 — {i}" for i in editorial_facts.target_phrase_issues(doc)]
     issues += [f"내부 이름 — {i}" for i in editorial_facts.internal_name_issues(doc)]
+    # 인사이트가 새것인지(2026-12-17) — 본문 숫자를 다시 옮긴 편, 앞 두 주에 낸 같은 이야기를 막는다.
+    issues += [f"인사이트 — {i}" for i in editorial_insight.overlap_issues(ko)]
+    issues += [f"인사이트 — {i}" for i in editorial_insight.recurring_issues(
+        ko, editorial_judgment.previous_manuscripts(market, date_str, count=editorial_insight.WINDOW))]
     issues += [f"근거 — {i}" for i in evidence_check.evidence_issues(doc, numbers=False)]   # 큰따옴표 인용의 출처 원문(2026-10-06)
     from src import unsplash_ping
     issues += [f"사진 — {i}" for i in unsplash_ping.missing_ids(doc)]   # Unsplash 사진은 번호와 함께(2026-10-06)

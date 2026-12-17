@@ -170,7 +170,9 @@ def _build_foreign_flow_table(price_data: dict, lang: str) -> list[dict] | None:
 
 
 def _prep_insight_section(insight_section: dict | None, lang: str = "ko") -> dict | None:
-    if not insight_section:
+    # 편이 없으면 절째 뺀다(2026-12-17) — 인사이트는 0편이어도 되는데(editorial_insight), 소제목만 남으면
+    # 「이날 새로 알게 된 것」 아래가 비어 나간다. 네이버(scripts/naver_post._story_blocks)도 같다.
+    if not insight_section or not insight_section.get("stories"):
         return None
     suffix = "×" if lang == "en" else "배"
     stories = []
