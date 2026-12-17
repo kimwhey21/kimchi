@@ -2,6 +2,7 @@
 
     python -m scripts.magazine_radar                       # 잡지 묶음, 최근 36시간 제목을 갈래별로
     python -m scripts.magazine_radar --set ko              # 한국 매체 묶음 (한국어 가이드)
+    python -m scripts.magazine_radar --set hot             # 분야 없이 오늘 한국에서 가장 뜨는 것(잡지, 2026-12-17)
     python -m scripts.magazine_radar --set ko,magazine --hours 48   # 주말 Checkpoint
     python -m scripts.magazine_radar --media kr            # 시황 루틴이 조사할 매체 이름과 검색 주소 (피드를 읽지 않는다)
     python -m scripts.magazine_radar --set ko --raw        # 같은 기사 묶기를 끄고 받은 그대로
@@ -32,6 +33,7 @@ ROOT = Path(__file__).resolve().parent.parent
 CONFIG = ROOT / "config" / "magazine_feeds.yaml"
 UA = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/128.0 Safari/537.36"}
 TIMEOUT = 15
+PER_FEED = 12
 
 
 def unescape(text: str) -> str:
@@ -72,6 +74,14 @@ def _when(block: str) -> dt.datetime | None:
     return None
 
 
+def _trend_title(block: str, keyword: str) -> str:
+    """구글 트렌드 급상승 검색어 피드(2026-12-17)는 제목이 검색어 한 낱말뿐이다('김'·'대동') — 그것만으로는 무슨 일인지
+    모른다. 대략 검색 수(`ht:approx_traffic`)와 딸린 첫 기사 제목을 붙여 한 줄로 읽히게 한다."""
+    traffic = _text(block, "ht:approx_traffic")
+    news = _text(block, "ht:news_item_title")
+    return f"[검색 {traffic or '?'}] {keyword}" + (f" — {news}" if news else "")
+
+
 def parse(xml: str) -> list[dict]:
     """RSS(item)와 Atom(entry) 둘 다 — 제목·링크·시각. 시각을 못 읽은 항목은 버리지 않고 None으로 둔다."""
     items = re.findall(r"<item[\s>].*?</item>|<entry[\s>].*?</entry>", xml, re.S)
@@ -80,6 +90,8 @@ def parse(xml: str) -> list[dict]:
         title = _text(block, "title")
         if not title:
             continue
+        if "<ht:approx_traffic" in block:
+            title = _trend_title(block, title)
         out.append({"title": title, "link": _link(block), "at": _when(block)})
     return out
 
@@ -137,7 +149,8 @@ def radar(hours: int, feeds: list[dict] | None = None) -> tuple[list[dict], list
             failed.append(f"{feed['name']}: {type(error).__name__}")
             continue
         fresh = [g for g in got if g["at"] is None or g["at"] >= since]
-        rows.extend(fresh[:12])
+        # 한 매체가 화면을 덮지 않게 피드마다 12줄 — 여러 매체를 묶은 피드(구글뉴스 주요 기사)는 설정의 `limit`로 늘린다.
+        rows.extend(fresh[:int(feed.get("limit", PER_FEED))])
     rows.sort(key=lambda g: (g["column"], g["at"] or since), reverse=False)
     return rows, failed
 
@@ -177,7 +190,11 @@ def is_tape(title: str) -> bool:
 
 def is_noise(title: str) -> bool:
     tag = _TAG.match(title)
-    return bool(tag) and tag.group(1).strip() in NOISE_TAGS
+    if not tag:
+        return False
+    name = tag.group(1).strip()
+    # 날씨·운세는 날마다 같은 꼴의 게시물이다 — 주요 기사 피드(`hot`)에 섞여 들어온다(`[오늘 날씨]`·`[백운산 오늘의 운세]`, 2026-12-17).
+    return name in NOISE_TAGS or "날씨" in name or name.endswith("운세")
 
 
 def _shingles(title: str) -> frozenset[str]:
@@ -240,7 +257,7 @@ def group(rows: list[dict], overlap: float = 0.40) -> tuple[list[dict], dict[str
 
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
-    ap.add_argument("--set", dest="feed_set", default="magazine", help="피드 묶음: magazine·ko·all, 쉼표로 여럿")
+    ap.add_argument("--set", dest="feed_set", default="magazine", help="피드 묶음: magazine·ko·hot·all, 쉼표로 여럿")
     ap.add_argument("--media", choices=("kr", "us"), help="시황 루틴이 조사할 매체 이름과 검색 주소만 찍고 끝낸다(피드를 읽지 않음)")
     ap.add_argument("--hours", type=int, default=36)
     ap.add_argument("--raw", action="store_true", help="묶지 않고 받은 그대로 (묶음이 의심스러울 때)")

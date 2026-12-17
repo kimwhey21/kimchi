@@ -43,7 +43,9 @@ sets:
     - name: Fortune
       url: https://fortune.com/feed/
       column: 기업과 기술
-    # Big Think(만약에)·Phys.org·The Conversation(과학)은 2026-12-04에 뺐다 — 잡지 분야를 돈·경제·투자로 좁혔다(docs/routine_magazine.md 「주제 범위」).
+    # Big Think(만약에)·Phys.org·The Conversation(과학)은 2026-12-04에 뺐다 — 잡지 분야를 돈·경제·투자로 좁혔다.
+    # 2026-12-17 분야를 다시 풀었지만 이 셋은 되돌리지 않는다 — 그날 뜨는 화제가 아니라 아무 날의 과학 이야기라 잘 읽히지 않았다(내력은 비공개 기록).
+    # 넓은 분야의 화제는 `hot` 묶음에서 찾는다.
     - name: A Wealth of Common Sense (벤 칼슨)
       url: https://awealthofcommonsense.com/feed/
       column: 투자 심리
@@ -155,6 +157,23 @@ sets:
     - name: 한국 거시 (구글뉴스 경유)
       url: https://news.google.com/rss/search?q=%22South%20Korea%22%20%28economy%20OR%20exports%20OR%20won%20OR%20chipmakers%20OR%20%22central%20bank%22%29%20-%22North%20Korea%22%20-missile%20-Kim&hl=en-US&gl=US&ceid=US:en
       column: 거시·경제
+
+  # 오늘 한국에서 가장 뜨는 것 — 분야를 가리지 않는다(잡지, 2026-12-17 결정 — 내력은 비공개 기록).
+  # 2026-12-17 직접 받아 출력까지 읽음:
+  #   구글 트렌드 급상승 검색어(한국) — 200, 10줄. 제목이 검색어 한 낱말이라 레이더가 대략 검색 수와 딸린 첫 기사 제목을 붙인다
+  #     (예: `[검색 1000+] 공공기관 지방이전 — 제2차 공공기관 이전 명단 나온다…`). 그날 사람들이 실제로 친 말이다.
+  #   구글뉴스 한국 주요 기사 — 200, 34줄. 정치·사회·연예·스포츠가 섞인 그날의 큰 기사. 여러 매체를 묶은 피드라 `limit`를 늘렸다.
+  #   구글뉴스 분야별 주요 기사(`/headlines/section/topic/...`)는 같은 날 0줄이라 넣지 않았다.
+  # 여기서 얻는 것도 주제다 — 기사 문장을 옮기지 않고, 그 화제의 배경·원리·역사·숫자를 출처 둘 이상으로 쓴다(docs/routine_magazine.md 「주제 범위」).
+  hot:
+    - name: 구글 트렌드 급상승 검색어
+      url: https://trends.google.com/trending/rss?geo=KR
+      column: 검색 급상승
+      limit: 20
+    - name: 구글뉴스 주요 기사
+      url: https://news.google.com/rss?hl=ko&gl=KR&ceid=KR:ko
+      column: 주요 기사
+      limit: 40
 
 # 시황 루틴이 조사할 매체. 레이더를 돌리지 않습니다.
 # 목록을 고친다는 것은 시황 글의 근거가 달라진다는 뜻입니다(2026-09-14에 옮길 때는 글자 그대로 옮겼습니다).

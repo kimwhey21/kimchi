@@ -304,5 +304,48 @@ class BlockedFeedsTest(unittest.TestCase):
                 self.assertIn("못 읽은 피드", text)
 
 
+TRENDS = """<rss xmlns:ht="https://trends.google.com/trending/rss"><channel>
+<item><title>공공기관 지방이전</title><ht:approx_traffic>1000+</ht:approx_traffic><pubDate>{at}</pubDate>
+<ht:news_item><ht:news_item_title>제2차 공공기관 이전 명단 나온다…정부, 23일 발표</ht:news_item_title></ht:news_item>
+<ht:news_item><ht:news_item_title>둘째 기사</ht:news_item_title></ht:news_item></item>
+</channel></rss>"""
+
+
+class HotSetTest(unittest.TestCase):
+    """잡지가 분야 없이 그날 가장 뜨는 화제를 고른다(2026-12-17) — 레이더의 `hot` 묶음과 지시문이 붙어 있는지 본다."""
+
+    def test_trend_items_read_as_a_line_with_traffic_and_news(self) -> None:
+        rows = mr.parse(TRENDS.format(at=_rfc(1)))
+        self.assertEqual(rows[0]["title"], "[검색 1000+] 공공기관 지방이전 — 제2차 공공기관 이전 명단 나온다…정부, 23일 발표")
+        self.assertIsNotNone(rows[0]["at"])
+
+    def test_hot_set_has_trends_and_top_stories_with_a_wider_limit(self) -> None:
+        feeds = {f["column"]: f for f in mr.config()["sets"]["hot"]}
+        self.assertIn("trends.google.com", feeds["검색 급상승"]["url"])
+        self.assertIn("news.google.com/rss?", feeds["주요 기사"]["url"])
+        self.assertGreater(feeds["주요 기사"]["limit"], mr.PER_FEED)
+
+    def test_feed_limit_overrides_the_default_twelve(self) -> None:
+        many = "<rss><channel>" + "".join(f"<item><title>기사 {i}</title><pubDate>{_rfc(1)}</pubDate></item>" for i in range(30)) + "</channel></rss>"
+
+        class R:
+            text = many
+            def raise_for_status(self): pass
+        with mock.patch.object(mr.requests, "get", return_value=R()):
+            wide, _ = mr.radar(36, [{"name": "G", "url": "https://news.google.com/rss?x", "limit": 25}])
+            plain, _ = mr.radar(36, [{"name": "A", "url": "https://a/rss"}])
+        self.assertEqual((len(wide), len(plain)), (25, 12))
+
+    def test_weather_and_horoscope_posts_are_noise(self) -> None:
+        self.assertTrue(mr.is_noise("[오늘 날씨] 오후부터 비 그치고 찬 바람"))
+        self.assertTrue(mr.is_noise("[백운산 오늘의 운세] 2026년 12월 17일"))
+        self.assertFalse(mr.is_noise("[단독] 대법원장 탄핵 가결 당일"))
+
+    def test_magazine_routine_starts_from_the_hot_set(self) -> None:
+        text = (ROOT / "docs" / "routine_magazine.md").read_text(encoding="utf-8")
+        self.assertIn("python -m scripts.magazine_radar --set hot", text)
+        self.assertIn("2026-12-17", text)
+
+
 if __name__ == "__main__":
     unittest.main()

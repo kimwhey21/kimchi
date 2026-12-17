@@ -82,11 +82,11 @@
   공개한다. 사람이 원고를 검수한 뒤 커밋하는 것이 곧 검수 단계다.
 - 수동 실행(`workflow_dispatch`)과 손으로 돌리는 실행은 종전대로 임시저장이며, 이 기본값(`publish_draft(status="draft")`)을
   바꾸지 말 것.
-- **매체 목록은 `config/magazine_feeds.yaml` 하나다.** 레이더가 읽는 묶음(`sets`: `magazine`·`ko`)과 시황 루틴이 쓰는
+- **매체 목록은 `config/magazine_feeds.yaml` 하나다.** 레이더가 읽는 묶음(`sets`: `magazine`·`ko`·`hot`)과 시황 루틴이 쓰는
   목록(`market_media.kr`·`.us`, 매체마다 받는 길 `domain`·`search`·`feeds`)이 함께 있다. **검색 도구에 막힌
   매체(`search: false`)는 `allowed_domains`에 넣지 않고**(하나라도 섞이면 검색 전체가 400) 헤드라인 피드로 본다 —
   `scripts/media_headlines.py`가 precheck ⑩에 붙인다(레이더가 아니다, 본문은 열지 않는다, 브라우저인 척하지 않는다). **아침 레이더(`python -m scripts.magazine_radar --set <묶음>`)는 주말
-  Checkpoint(`ko,magazine`)·한국어 가이드(`ko`)·영어 가이드(`magazine`)·잡지(`magazine`, 검색되는 말 찾기로 `ko`도 — `docs/routine_magazine.md` 「실험」)에만 붙인다** — 시황과 프리뷰에는 붙이지
+  Checkpoint(`ko,magazine`)·한국어 가이드(`ko`)·영어 가이드(`magazine`)·잡지(그날 가장 뜨는 화제 `hot`이 먼저, 그다음 `magazine`·`ko` — `docs/routine_magazine.md` 「주제 범위」·「실험」)에만 붙인다** — 시황과 프리뷰에는 붙이지
   않는다. 레이더에서 얻는 것은 **주제뿐이다**(가이드에서는 목록 안 순서만 바꾼다) — 기사를 옮겨 쓰지 않고 사실은 늘 출처에서
   다시 확인한다. 피드를 더할 때는 **직접 받아 보고 출력까지 읽는다** — 죽은 피드와 잡음은 둘 다 "오늘 화제가 없다"로 보인다.
 - **영어 가이드의 주제는 뉴스가 아니라 서치콘솔 검색어가 정한다.** 이 맥의 `~/.market-brief-google/gsc_queries.py`가 매일 10:30 KST
