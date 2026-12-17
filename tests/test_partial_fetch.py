@@ -488,6 +488,20 @@ class UsSecondSourcesTest(unittest.TestCase):
         self.assertIsNone(fetch_us.second_close("GC=F", "2026-10-02"))
 
 
+
+class NaverFuturesLoginTest(unittest.TestCase):
+    """2026-12-18: 네이버 선물 일별 시세가 401 오류 dict를 돌려주자 수집이 AttributeError로 멈췄다 — 이제 '못 받음'(빈 dict)."""
+
+    def test_error_body_is_not_rows(self):
+        from unittest import mock
+        fake = mock.Mock(status_code=401)
+        fake.json.return_value = {"code": "AuthenticationFail", "message": "로그인이 필요합니다."}
+        with mock.patch.object(fetch_us.requests, "get", return_value=fake):
+            self.assertEqual(fetch_us.naver_future_closes("GC=F"), {})
+        fake.json.return_value = [{"localTradedAt": "2026-12-17T00:00:00", "closePrice": "4,202.3"}, "x"]
+        with mock.patch.object(fetch_us.requests, "get", return_value=fake):
+            self.assertEqual(fetch_us.naver_future_closes("GC=F"), {"2026-12-17": 4202.3})
+
 if __name__ == "__main__":
     unittest.main()
 

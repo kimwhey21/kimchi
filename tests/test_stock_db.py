@@ -653,6 +653,20 @@ class KrxPricesTest(unittest.TestCase):
                                     third=lambda c, d: None, naver_basic=lambda c, d: None)
         self.assertEqual(len(problems), 1)                                   # 넷 중 하나로만 받은 값은 여전히 올리지 않는다
 
+    def test_next_morning_single_source_is_confirmed_by_the_locked_yahoo(self):
+        """2026-12-18 07:50: 다음이 통째로 막혀 거래소 하나가 남았는데, 아침의 야후·네이버는 넥스트레이드 시간외가 섞인 다른 값이었다 —
+        그날 15:53에 야후에서 잠근 값이 같으면 두 원천이다. 잠근 값도 다르면 여전히 올리지 않는다."""
+        from unittest import mock
+        with mock.patch.object(sdb, "locked", side_effect=lambda d, k, folder=None: {"000660": 1841000.0} if k == "yahoo" else {}):
+            problems, notes = sdb.apply_krx([dict(self.ROW)], {"000660": list(self.DAUM)}, {},
+                                            third=lambda c, d: 1700000.0, naver_basic=lambda c, d: {"close": 1790000.0, "halted": False})
+            self.assertEqual(problems, [])
+            self.assertTrue(any("15:53 잠근 야후 1개" in n for n in notes))
+        with mock.patch.object(sdb, "locked", side_effect=lambda d, k, folder=None: {"000660": 1790000.0} if k == "yahoo" else {}):
+            problems, _ = sdb.apply_krx([dict(self.ROW)], {"000660": list(self.DAUM)}, {},
+                                        third=lambda c, d: 1700000.0, naver_basic=lambda c, d: None)
+            self.assertEqual(len(problems), 1)
+
     def test_official_krx_is_asked_first_and_yahoo_only_for_the_rest(self):
         """2026-10-07: 다섯째 원천 — 거래소 공식 시세에 있는 종목은 야후에 묻지 않는다. 다음·사진이 맞는 날은 거래소에도 묻지 않는다."""
         from unittest import mock

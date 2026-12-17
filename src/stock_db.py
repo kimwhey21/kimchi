@@ -730,7 +730,7 @@ def apply_krx(listing: list[dict], daily: dict[str, list[dict]], snaps: dict[str
         kinds = sorted({k for _, k, *_ in single})
         if len(single) > 60:
             notes.append(f"원천 하나({'·'.join(kinds)})가 통째로 빠져 {len(single)}종목을 거래소·야후·네이버 기본 시세로 확인했습니다")
-        checked, by_naver, halted = 0, 0, 0
+        checked, by_naver, by_lock, halted = 0, 0, 0, 0
         for row, kind, close, when, last in single:
             other = (third or _yahoo)(row["code"], when)
             if other is not None and abs(other - close) < 0.5:
@@ -746,9 +746,16 @@ def apply_krx(listing: list[dict], daily: dict[str, list[dict]], snaps: dict[str
             if naver and naver.get("close") is not None and abs(naver["close"] - close) < 0.5:
                 by_naver += 1
                 continue
+            # 다음 날 아침에는 야후·네이버가 넥스트레이드 시간외(~20:00)가 섞인 값을 그날 종가로 줄 수 있다 — 그날 15:53에 야후에서 따로
+            # 받아 잠근 값(`locked`)이 같으면 두 원천이다(2026-12-18 07:50: 다음이 통째로 막혀 거래소 하나가 된 18종목 — 전날 저녁
+            # 다음·거래소가 맞춘 값인데, 아침의 야후·네이버는 다른 값이라 종목 DB 전체가 멈췄다).
+            kept = locked(when, "yahoo").get(row["code"])
+            if kept is not None and abs(float(kept) - close) < 0.5:
+                by_lock += 1
+                continue
             problems.append(f"{row['code']}: {kind} 하나로만 받은 종가 {close:,.0f}를 야후로도 네이버로도 확인하지 못했습니다"
                             f"(야후 {other}, 네이버 {naver})")
-        notes.append(RESOLVED + f"원천이 하나뿐이라 다른 원천으로 확인한 종목 — 셋째 원천 {checked}개·네이버 기본 시세 {by_naver}개·거래정지 {halted}개")
+        notes.append(RESOLVED + f"원천이 하나뿐이라 다른 원천으로 확인한 종목 — 셋째 원천 {checked}개·네이버 기본 시세 {by_naver}개·15:53 잠근 야후 {by_lock}개·거래정지 {halted}개")
     # 두 원천(다음·15시 반 사진)이 다른 종목은 셋째 근거로 가린다(2026-10-05 결정: 옛 값이 아니라 정확한 값) — 종가는 야후와
     # 같은 쪽, 기준가는 fetch_kr.pick_base. 가리지 못한 종목이 하나라도 있으면 올리지 않는다. 많이 다르면 원천 고장이라 묻지 않는다.
     if disputed:

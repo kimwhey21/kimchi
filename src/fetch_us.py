@@ -316,16 +316,24 @@ def treasury_yield(ticker: str, day: str) -> float | None:
 
 
 def naver_future_closes(ticker: str) -> dict[str, float]:
-    """네이버 시장지표의 뉴욕 선물 연결물 일별 종가 {날짜: 값}. 못 받으면 빈 dict."""
+    """네이버 시장지표의 뉴욕 선물 연결물 일별 종가 {날짜: 값}. 못 받으면 빈 dict.
+
+    2026-12-18 아침부터 이 주소가 401 `{"code":"AuthenticationFail"}`(로그인 필요)를 돌려준다 — 목록 대신 오류 dict가 와서
+    그 키(문자열)를 줄로 읽다가 수집 전체가 멈췄다. 목록이 아니면 '못 받음'이다 — 금·원유는 야후·CNBC 결제가 둘로 맞춘다
+    (`_settle_futures`, 둘이 다르면 그대로 멈춘다). 로그인해서 받지 않는다."""
     path = _FUTURES[ticker][0]
     try:
-        rows = requests.get(f"https://api.stock.naver.com/marketindex/{path}/prices", headers=_NASDAQ_HEADERS,
-                            params={"page": 1, "pageSize": 10}, timeout=20).json()
+        response = requests.get(f"https://api.stock.naver.com/marketindex/{path}/prices", headers=_NASDAQ_HEADERS,
+                                params={"page": 1, "pageSize": 10}, timeout=20)
+        rows = response.json()
     except (requests.RequestException, ValueError) as exc:
         print(f"[안내] 네이버 {path}: {exc}")
         return {}
-    return {r["localTradedAt"][:10]: float(str(r["closePrice"]).replace(",", "")) for r in rows or []
-            if r.get("localTradedAt") and r.get("closePrice")}
+    if not isinstance(rows, list):
+        print(f"[안내] 네이버 {path}: 목록이 아닌 응답(HTTP {response.status_code}) — {str(rows)[:80]}")
+        return {}
+    return {r["localTradedAt"][:10]: float(str(r["closePrice"]).replace(",", "")) for r in rows
+            if isinstance(r, dict) and r.get("localTradedAt") and r.get("closePrice")}
 
 
 def cnbc_settle(ticker: str) -> tuple[str, float] | tuple[str, float, str | None] | tuple[str, float, str | None, float | None] | None:
