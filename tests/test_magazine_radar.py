@@ -177,7 +177,7 @@ class RoutinesUseTheRadarTest(unittest.TestCase):
                 self.assertIn("radar_origin", text)
 
     def test_the_magazine_reads_today_in_korean_time(self) -> None:
-        """잡지는 02:00 KST(= 전날 UTC)에 돈다 — '오늘'을 한국 시간으로 정하지 않으면 전날 원고를 오늘치로 본다."""
+        """잡지는 07:00 KST(= 전날 22:00 UTC)에도 돈다 — '오늘'을 한국 시간으로 정하지 않으면 전날 원고를 오늘치로 본다."""
         text = (ROOT / "docs" / "routine_magazine.md").read_text(encoding="utf-8")
         self.assertIn("TZ=Asia/Seoul date +%F", text)
         self.assertIn("editorial/magazine/$(TZ=Asia/Seoul date +%F)_*.json", text)
@@ -345,6 +345,14 @@ class HotSetTest(unittest.TestCase):
         text = (ROOT / "docs" / "routine_magazine.md").read_text(encoding="utf-8")
         self.assertIn("python -m scripts.magazine_radar --set hot", text)
         self.assertIn("2026-12-17", text)
+
+    def test_magazine_writes_one_piece_per_run_from_the_hot_list_of_that_moment(self) -> None:
+        """2026-12-18부터 하루 세 번, 돌 때마다 그 순간 가장 뜨는 화제로 한 편 — 아침 목록으로 저녁 글을 고르지 않는다."""
+        text = (ROOT / "docs" / "routine_magazine.md").read_text(encoding="utf-8")
+        self.assertIn("07:00·12:00·19:00 KST", text)
+        self.assertIn("실행 한 번에 **한 편**", text)
+        self.assertIn("--set hot --hours 12", text)
+        self.assertNotIn("매일 **02:00 KST** 한 번", text)
 
 
 if __name__ == "__main__":

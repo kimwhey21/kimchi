@@ -150,7 +150,7 @@ class ExpectedArtifactsTest(unittest.TestCase):
         root = self._root(["data/price_us_2026-10-05.json"])
         noon = dt.datetime(2026, 10, 6, 13, 17, tzinfo=daily_proof.KST)
         names = [n for n, _, _ in daily_proof.expected_artifacts(dt.date(2026, 10, 6), set(), root, noon)]
-        self.assertEqual(names, ["미국장 시황", "잡지 3편", "영어 가이드"])
+        self.assertEqual(names, ["미국장 시황", "영어 가이드"])   # 잡지는 하루 세 번 쓰니 셋째 편 뒤(20:45)에 센다(2026-12-18)
         night = dt.datetime(2026, 10, 6, 23, 30, tzinfo=daily_proof.KST)
         self.assertEqual(len(daily_proof.expected_artifacts(dt.date(2026, 10, 6), set(), root, night)), 8)
         self.assertEqual(len(daily_proof.expected_artifacts(dt.date(2026, 10, 6), set(), root, None)), 8)   # 다른 날짜 지정은 전부
