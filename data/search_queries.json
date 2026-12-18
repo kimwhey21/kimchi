@@ -1,29 +1,15 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "window": "3개월",
- "total_clicks": 19,
- "total_impressions": 2870,
+ "total_clicks": 10,
+ "total_impressions": 1620,
  "queries": [
   {
    "query": "kospi vs kosdaq",
    "clicks": 1,
-   "impressions": 21,
-   "ctr": 4.8,
-   "position": 5.3
-  },
-  {
-   "query": "kospi trading hours",
-   "clicks": 0,
-   "impressions": 12,
-   "ctr": 0.0,
-   "position": 65.3
-  },
-  {
-   "query": "kosdaq vs kospi",
-   "clicks": 0,
-   "impressions": 11,
-   "ctr": 0.0,
-   "position": 5.4
+   "impressions": 18,
+   "ctr": 5.6,
+   "position": 5.1
   },
   {
    "query": "krx 애프터마켓 거래대금 1조 붕괴 원인과 대체거래소 비교",
@@ -33,11 +19,18 @@
    "position": 1.2
   },
   {
-   "query": "englishdart",
+   "query": "kospi trading hours",
+   "clicks": 0,
+   "impressions": 8,
+   "ctr": 0.0,
+   "position": 66.2
+  },
+  {
+   "query": "kosdaq vs kospi",
    "clicks": 0,
    "impressions": 7,
    "ctr": 0.0,
-   "position": 5.6
+   "position": 6.1
   },
   {
    "query": "kospi 200 index methodology",
@@ -47,11 +40,11 @@
    "position": 3.8
   },
   {
-   "query": "kospi holiday",
+   "query": "englishdart",
    "clicks": 0,
    "impressions": 6,
    "ctr": 0.0,
-   "position": 60.8
+   "position": 5.8
   },
   {
    "query": "kospi200 kosdaq150 2026 year end target forecast",
@@ -66,20 +59,6 @@
    "impressions": 3,
    "ctr": 0.0,
    "position": 5.7
-  },
-  {
-   "query": "kospi futures trading hours",
-   "clicks": 0,
-   "impressions": 3,
-   "ctr": 0.0,
-   "position": 48.3
-  },
-  {
-   "query": "kospi etf",
-   "clicks": 0,
-   "impressions": 3,
-   "ctr": 0.0,
-   "position": 59.3
   },
   {
    "query": "difference between kospi and kosdaq",
@@ -103,13 +82,6 @@
    "position": 6.5
   },
   {
-   "query": "dart korea",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0.0,
-   "position": 8.0
-  },
-  {
    "query": "krx kospi pbr per 차이",
    "clicks": 0,
    "impressions": 2,
@@ -131,20 +103,6 @@
    "position": 10.0
   },
   {
-   "query": "kospi and kosdaq",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0.0,
-   "position": 12.5
-  },
-  {
-   "query": "how to buy korean stocks in us",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0.0,
-   "position": 40.0
-  },
-  {
    "query": "kospi elliott wave analysis 2026",
    "clicks": 0,
    "impressions": 2,
@@ -152,25 +110,18 @@
    "position": 45.0
   },
   {
+   "query": "kospi etf",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0.0,
+   "position": 61.0
+  },
+  {
    "query": "kospi market hours",
    "clicks": 0,
    "impressions": 2,
    "ctr": 0.0,
    "position": 61.5
-  },
-  {
-   "query": "9월 fomc 한국시간",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0.0,
-   "position": 1.0
-  },
-  {
-   "query": "fomc",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0.0,
-   "position": 1.0
   },
   {
    "query": "kospi index methodology",
@@ -206,20 +157,6 @@
    "impressions": 1,
    "ctr": 0.0,
    "position": 1.0
-  },
-  {
-   "query": "electronics?",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0.0,
-   "position": 2.0
-  },
-  {
-   "query": "yes",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0.0,
-   "position": 2.0
   },
   {
    "query": "中文",
@@ -264,13 +201,6 @@
    "position": 3.0
   },
   {
-   "query": "하락원인",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0.0,
-   "position": 3.0
-  },
-  {
    "query": "ist die liste vollständig?",
    "clicks": 0,
    "impressions": 1,
@@ -278,25 +208,11 @@
    "position": 5.0
   },
   {
-   "query": "what is kospi and kosdaq",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0.0,
-   "position": 5.0
-  },
-  {
-   "query": "dart stock exchange",
+   "query": "kospi and kosdaq",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0.0,
    "position": 6.0
-  },
-  {
-   "query": "dart filing",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0.0,
-   "position": 7.0
   },
   {
    "query": "dart filings",
@@ -320,13 +236,6 @@
    "position": 7.0
   },
   {
-   "query": "english dart",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0.0,
-   "position": 7.0
-  },
-  {
    "query": "%\"6,715.41\" kospi september 17 2026",
    "clicks": 0,
    "impressions": 1,
@@ -334,21 +243,7 @@
    "position": 8.0
   },
   {
-   "query": "%\"2026년 9월 15일\" \"코스피\" \"마감\"",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0.0,
-   "position": 9.0
-  },
-  {
    "query": "\"kospi\" \"september 18, 2026\"",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0.0,
-   "position": 10.0
-  },
-  {
-   "query": "can i buy korean stocks",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0.0,
@@ -411,11 +306,18 @@
    "position": 15.0
   },
   {
-   "query": "삼성 생명 주가",
+   "query": "kospi holiday",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0.0,
    "position": 37.0
+  },
+  {
+   "query": "how to buy korean stocks in us",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0.0,
+   "position": 38.0
   },
   {
    "query": "krx regular trading hours 09:00 15:30 official",
@@ -437,13 +339,6 @@
    "impressions": 1,
    "ctr": 0.0,
    "position": 42.0
-  },
-  {
-   "query": "flkr vs ewy",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0.0,
-   "position": 45.0
   },
   {
    "query": "korea stock settlement cycle t+2 2026 krx 결제일 t+2",
@@ -468,13 +363,6 @@
   },
   {
    "query": "krx trading calendar 2026",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0.0,
-   "position": 59.0
-  },
-  {
-   "query": "해외주식 양도소득세 250만원",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0.0,
@@ -528,20 +416,6 @@
    "impressions": 1,
    "ctr": 0.0,
    "position": 65.0
-  },
-  {
-   "query": "when does the korean stock market open",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0.0,
-   "position": 66.0
-  },
-  {
-   "query": "south korea stock market open time",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0.0,
-   "position": 69.0
   },
   {
    "query": "korea inheritance tax",
