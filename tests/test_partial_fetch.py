@@ -496,8 +496,17 @@ class NaverFuturesLoginTest(unittest.TestCase):
         from unittest import mock
         fake = mock.Mock(status_code=401)
         fake.json.return_value = {"code": "AuthenticationFail", "message": "로그인이 필요합니다."}
-        with mock.patch.object(fetch_us.requests, "get", return_value=fake):
+        with mock.patch.object(fetch_us.requests, "get", return_value=fake), \
+                mock.patch.object(fetch_us, "_naver_futures_kept", return_value={}):
             self.assertEqual(fetch_us.naver_future_closes("GC=F"), {})
+        # 맥이 로그인 세션으로 받아 커밋한 값이 있으면 그것이 네이버 값이다
+        import json as _json, tempfile
+        from pathlib import Path as _Path
+        kept = _Path(tempfile.mkdtemp()) / "naver_futures.json"
+        kept.write_text(_json.dumps({"rows": {"metals/GCcv1": {"2026-12-17": 3734.6, "2026-12-16": 3638.8}}}), encoding="utf-8")
+        with mock.patch.object(fetch_us.requests, "get", return_value=fake), mock.patch.object(fetch_us, "NAVER_FUTURES_FILE", kept):
+            self.assertEqual(fetch_us.naver_future_closes("GC=F"), {"2026-12-17": 3734.6, "2026-12-16": 3638.8})
+            self.assertEqual(fetch_us.naver_future_closes("CL=F"), {})
         fake.json.return_value = [{"localTradedAt": "2026-12-17T00:00:00", "closePrice": "4,202.3"}, "x"]
         with mock.patch.object(fetch_us.requests, "get", return_value=fake):
             self.assertEqual(fetch_us.naver_future_closes("GC=F"), {"2026-12-17": 4202.3})

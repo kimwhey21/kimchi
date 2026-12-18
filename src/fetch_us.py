@@ -330,10 +330,27 @@ def naver_future_closes(ticker: str) -> dict[str, float]:
         print(f"[안내] 네이버 {path}: {exc}")
         return {}
     if not isinstance(rows, list):
-        print(f"[안내] 네이버 {path}: 목록이 아닌 응답(HTTP {response.status_code}) — {str(rows)[:80]}")
-        return {}
+        kept = _naver_futures_kept(path)
+        print(f"[안내] 네이버 {path}: 목록이 아닌 응답(HTTP {response.status_code}) — {str(rows)[:80]}"
+              + (f" → 맥이 로그인 세션으로 받아 둔 값 {len(kept)}일치(`{NAVER_FUTURES_FILE.name}`)를 씁니다" if kept else ""))
+        return kept
     return {r["localTradedAt"][:10]: float(str(r["closePrice"]).replace(",", "")) for r in rows
             if isinstance(r, dict) and r.get("localTradedAt") and r.get("closePrice")}
+
+
+# 2026-12-18: 네이버 선물 일별 시세가 로그인 뒤로 갔다. 사장님 결정으로 이 맥이 시황 블로그(fermata49) 로그인 세션으로
+# 07:12 KST(화~토)에 받아 이 파일로 커밋한다(`~/.market-brief-naver/naver_futures.py`, launchd kr.it.fermata.naverfutures).
+# 깃허브 러너(07:20 수집)는 로그인이 없으니 이 파일을 읽는다. 날짜별 값이라 낡은 파일은 그날 줄이 없을 뿐 — 그날 값은 '못 받음'이다.
+NAVER_FUTURES_FILE = Path(__file__).resolve().parents[1] / "data" / "naver_futures.json"
+
+
+def _naver_futures_kept(path: str, file: Path | None = None) -> dict[str, float]:
+    try:
+        doc = json.loads((file or NAVER_FUTURES_FILE).read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+    rows = (doc.get("rows") or {}).get(path) or {}
+    return {str(d): float(v) for d, v in rows.items() if v is not None} if isinstance(rows, dict) else {}
 
 
 def cnbc_settle(ticker: str) -> tuple[str, float] | tuple[str, float, str | None] | tuple[str, float, str | None, float | None] | None:
