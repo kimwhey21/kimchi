@@ -912,10 +912,14 @@
 "web": "www.sangsanginib.com"
 },
 "0012G0": {
-"corp": null,
-"en": "",
-"name": "",
-"pref": false
+"corp": "01706509",
+"en": "Dabeeo Inc.",
+"founded": "2012",
+"industry": "Software & game publishing",
+"ksic": "58222",
+"name": "Dabeeo",
+"pref": false,
+"web": "www.dabeeo.com"
 },
 "001340": {
 "corp": "00122472",
