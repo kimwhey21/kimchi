@@ -502,6 +502,27 @@ class NaverFuturesLoginTest(unittest.TestCase):
         with mock.patch.object(fetch_us.requests, "get", return_value=fake):
             self.assertEqual(fetch_us.naver_future_closes("GC=F"), {"2026-12-17": 4202.3})
 
+
+class UnverifiedFuturesTest(unittest.TestCase):
+    """2026-12-18 결정: 금·원유를 두 곳에서 확인하지 못한 날은 그 항목만 빼고 쓴다 — 수집 전체를 멈추지 않는다."""
+
+    def test_unsettled_future_is_dropped_and_named(self):
+        entries = {"GC=F": {"name": "국제 금", "price": 3708.4}, "^GSPC": {"name": "S&P 500", "price": 6800.0}}
+        with mock.patch.object(fetch_us, "_settle_futures",
+                               return_value=["국제 금(GC=F): 2026-12-17 결제가를 확인할 수 없습니다 — yahoo 3708.4, cnbc_settle 3734.6"]):
+            dropped = fetch_us._drop_unsettled(entries, "2026-12-17")
+        self.assertNotIn("GC=F", entries)
+        self.assertIn("^GSPC", entries)
+        self.assertEqual([d["ticker"] for d in dropped], ["GC=F"])
+
+    def test_gate_blocks_a_dropped_value(self):
+        from src import editorial_facts
+        price = {"macro": {}, "watchlist": {}, "unverified": [{"ticker": "GC=F", "name": "국제 금"}, {"ticker": "CL=F", "name": "WTI 원유"}]}
+        bad = {"narrative": [{"heading": "h", "body": "금값은 1.2% 올랐고 WTI는 배럴당 80.38달러였습니다."}]}
+        self.assertEqual(len(editorial_facts.level_issues(bad, price)), 2)
+        ok = {"narrative": [{"heading": "h", "body": "금과 원유 값은 오늘 두 곳에서 확인되지 않아 싣지 않습니다."}]}
+        self.assertEqual(editorial_facts.level_issues(ok, price), [])
+
 if __name__ == "__main__":
     unittest.main()
 

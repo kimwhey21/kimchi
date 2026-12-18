@@ -870,10 +870,27 @@ def _other_day_in_sentence(text: str, start: int, end: int) -> bool:
     return bool(_OTHER_DAY.search(text[lo:max(hi, end)]))
 
 
+# 두 곳에서 확인하지 못해 뺀 금·원유를 가리키는 말(2026-12-18) — 이 말 뒤 40자 안에 %·달러 숫자가 오면 그날 값을 쓴 것이다.
+_UNVERIFIED_NAMES = {
+    "GC=F": r"(?:국제\s*금|금값|금\s*선물|금\s*가격|금은|금이|금도|\bgold\b)",
+    "CL=F": r"(?:WTI|서부텍사스산|국제\s*유가|원유|유가|\bcrude\b|\boil\b)",
+}
+
+
 def level_issues(doc: dict, price_data: dict, lang: str = "ko") -> list[str]:
     """그날 종가 수준(지수·금·원유·VIX·금리·환율)이 시세와 맞는지."""
     entries = {**(price_data.get("macro") or {}), **(price_data.get("watchlist") or {})}
+    # 두 곳에서 확인하지 못해 시세 파일에서 뺀 항목(2026-12-18, 금·원유) — 그 값을 쓴 문장은 대조할 값이 없으니 막는다
+    unverified = {u.get("ticker"): u.get("name") for u in price_data.get("unverified") or [] if isinstance(u, dict)}
     out = []
+    for where, text in _texts(doc):
+        for ticker, name in unverified.items():
+            if ticker in entries or ticker not in _UNVERIFIED_NAMES:
+                continue
+            for m in re.finditer(_UNVERIFIED_NAMES[ticker] + _NO_PCT_GAP + r"\d[\d,]*(?:\.\d+)?\s*(?:%|달러|\$|dollars?)", text, re.I):
+                if not _other_day_in_sentence(text, m.start(), m.end()):
+                    out.append(f"{where}: {name} '{m.group(0)[-60:]}' — 오늘은 두 곳에서 확인하지 못해 시세 파일에서 뺀 값입니다. "
+                               "그날 값(수준·등락률)을 쓰지 마십시오")
     for where, text in _texts(doc):
         for ticker, pattern in _level_rules(lang):
             entry = entries.get(ticker)

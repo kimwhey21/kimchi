@@ -443,7 +443,8 @@ def _at_day(entry: dict, day: str) -> dict:
 
 def _settle_futures(entries: dict[str, dict], trading_date: str | None = None) -> list[str]:
     """금·원유: 야후·네이버·CNBC 결제가 중 둘이 같은 값을 쓴다. 야후가 혼자 다르면 결제가로 바꾸고 등락률을 다시 셈한다.
-    날짜는 지수 기준일(`trading_date`)이다. 셋이 모두 다르거나 하나뿐이면(확인할 수 없으면) 문제로 돌려준다 — 부른 쪽이 멈춘다."""
+    날짜는 지수 기준일(`trading_date`)이다. 셋이 모두 다르거나 하나뿐이면(확인할 수 없으면) 문제로 돌려준다.
+    부른 쪽(`fetch`)은 이 문제를 수집 중단이 아니라 **그 항목 빼기**로 다룬다(`_drop_unsettled`, 2026-12-18 결정)."""
     problems = []
     for ticker in list(entries):
         if ticker not in _FUTURES:
@@ -855,7 +856,11 @@ def fetch_all() -> dict:
     bond_closed = trading_date in US_BOND_HOLIDAYS
     if bond_closed:
         _bond_holiday(macro, trading_date)
-    problems = _settle_futures(macro, trading_date) + _settle_futures(watchlist, trading_date)
+    # 금·원유를 두 곳에서 확인하지 못한 날은 그 항목만 빼고 쓴다(2026-12-18 결정 — 그날 아침 네이버 선물 일별이 로그인 뒤로 가서
+    # 야후·CNBC 둘만 남았고 둘이 달라 미국장 시황 전체가 멈췄다). 두 원천 규칙은 그대로다 — 확인 못 한 값은 싣지 않는다.
+    # 뺀 이름은 `unverified`에 남고 관문(`editorial_facts.level_issues`)이 그 값을 쓴 문장을 막는다.
+    unverified = _drop_unsettled(macro, trading_date) + _drop_unsettled(watchlist, trading_date)
+    problems: list[str] = []
     # 항목마다 기준일이 그날이어야 한다(2026-10-06, 감사 F-046) — 전에는 한 항목이 전날 값이어도 그 전날로 두 번째 원천과 맞춰 통과했다
     for group in (macro, watchlist):
         for t, e in group.items():
@@ -875,7 +880,21 @@ def fetch_all() -> dict:
     if problems:
         raise ValueError(f"야후 종가가 공식 원천과 다른 항목 {len(problems)}개 — 쓰지 않고 멈춥니다: " + " / ".join(problems))
     return {"macro": macro, "watchlist": watchlist, "trading_date": trading_date,
-            "missing": []}
+            "missing": [], "unverified": unverified}
+
+
+def _drop_unsettled(entries: dict[str, dict], trading_date: str | None) -> list[dict]:
+    """`_settle_futures`가 확인하지 못한 금·원유를 `entries`에서 빼고 [{ticker, name, why}]로 돌려준다."""
+    before = {t: e.get("name", t) for t, e in entries.items() if t in _FUTURES}
+    problems = _settle_futures(entries, trading_date)
+    dropped = []
+    for ticker, name in before.items():
+        why = next((p for p in problems if f"({ticker})" in p), None)
+        if why:
+            entries.pop(ticker, None)
+            dropped.append({"ticker": ticker, "name": name, "why": why})
+            print(f"[빠짐] {why} — 이 항목만 빼고 씁니다(두 곳에서 확인한 값만 싣는다)")
+    return dropped
 
 
 def _fetch_dynamic_tier(

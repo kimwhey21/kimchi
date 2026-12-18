@@ -102,6 +102,7 @@ WebSearch·WebFetch는 별도 경로라 늘 됩니다.
      적으세요.
    - 이 문서의 `python`은 샌드박스에 `python`이 없으면 `python3`입니다.
    - 시세 파일의 `missing` 목록에 있는 항목은 원고에서 다루지 않습니다.
+   - 시세 파일의 `unverified`(2026-12-18부터, 미국장 — 두 곳에서 확인하지 못해 뺀 금·원유)도 그날 값(수준·등락률)을 쓰지 않습니다. 관문이 막습니다.
 2. **읽을 것.** `docs/editorial-style.md`(전부), 시장별 파일,
    `src/publish_editorial.py` 상단 주석(원고 형식). 기존 `editorial/` 원고는
    형식만 참고하고 문체·분량의 목표로 삼지 않습니다.

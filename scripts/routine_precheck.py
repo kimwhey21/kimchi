@@ -157,6 +157,9 @@ def price_summary(root: Path, path: Path, data: dict) -> tuple[list[str], dict]:
              f"종목 {len(entries)} (코어 {core} · 편입 {dynamic}) · 수급(foreign_net) 있는 종목 {flows} · "
              f"지수·환율 {len(macro)} · missing {len(missing)}"
              + (f" ({', '.join(str(m) for m in missing[:6])})" if missing else "")]
+    unverified = [u.get("name", u.get("ticker")) for u in data.get("unverified") or [] if isinstance(u, dict)]
+    if unverified:   # 2026-12-18 — 두 곳에서 확인하지 못해 뺀 금·원유. 그 값을 쓰면 관문이 막는다
+        lines.append(f"오늘 뺀 항목(두 곳에서 확인 못 함): {', '.join(unverified)} — 이 항목의 그날 값(수준·등락률)은 쓰지 않습니다")
     # 기준가가 전일 종가와 다른 종목(배당락·권리락·액면 변경) — 그 등락을 '공시 없이 빠졌다'고 쓰지 않게(2026-10-06, 감사 F-039)
     adjusted = [f"{e.get('name')}(기준가 {e.get('prev_close_krx'):,.0f} / 전일 종가 {e.get('prev_close'):,.0f})"
                 for e in entries if e.get("base_adjusted") and e.get("prev_close_krx") and e.get("prev_close")]
