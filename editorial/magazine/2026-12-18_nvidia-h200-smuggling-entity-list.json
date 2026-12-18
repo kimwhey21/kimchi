@@ -1,0 +1,127 @@
+{
+  "kind": "feature",
+  "series": "매거진",
+  "group": "시장 읽기",
+  "date": "2026-12-18",
+  "slug": "nvidia-h200-smuggling-entity-list",
+  "radar_origin": "[밤사이 해외뉴스 영상] 엔비디아 칩 밀수 의혹 놓고 러트닉·베선트 책임 공방 - 한국경제",
+  "featured_photo": {
+    "url": "https://images.unsplash.com/photo-1675602488512-bdd631490fcb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDQzMzk2fDB8MXxzZWFyY2h8Mnx8bWljcm9jaGlwJTIwY2lyY3VpdCUyMGJvYXJkfGVufDB8MHx8fDE3OTc1NjMwMzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "unsplash_id": "tTurhPw9bwQ",
+    "credit": "Unsplash / Bermix Studio"
+  },
+  "sources": [
+    {
+      "name": "NBC뉴스",
+      "title": "Live updates: Lutnick says he expects Megaspeed executive will be indicted (2026-12-17)",
+      "url": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-howard-lutnick-senate-nvidia-huang-china-epstein-live-updates-rcna615075"
+    },
+    {
+      "name": "로 코멘터리",
+      "title": "Lutnick Predicts Indictments in Nvidia Chip Smuggling Scandal at Senate Hearing (2026-12-17)",
+      "url": "https://www.lawcommentary.com/articles/howard-lutnick-nvidia-chip-smuggling-senate-hearing"
+    },
+    {
+      "name": "미디어펜",
+      "title": "러트닉 美상무 \"젠슨황 국가안보 위험에 빠뜨리지 않았다...형사기소 'NO'\" (2026-12-18)",
+      "url": "https://www.mediapen.com/news/view/1145638"
+    }
+  ],
+  "tags": [
+    "엔비디아H200밀수",
+    "수출통제",
+    "메가스피드"
+  ],
+  "ko": {
+    "title": "엔비디아 H200 밀수, 수출 명단에 올리면 뭐가 달라질까",
+    "search_phrase": "엔비디아 H200 밀수",
+    "title_candidates": [
+      "엔비디아 H200 밀수, 수출 명단에 올리면 뭐가 달라질까",
+      "엔비디아 H200 밀수, 황 CEO 기소에 선 그은 이유",
+      "엔비디아 H200 밀수, 명단 등재는 왜 늦었나"
+    ],
+    "narrative": [
+      {
+        "heading": "",
+        "body": "엔비디아는 메가스피드라는 회사에 칩을 파는 일을 스스로 멈췄습니다. 그런데 미국 상원은 그것만으로는 부족했다고 따졌습니다.\n기업이 알아서 팔지 않기로 한 것과, 정부가 명단에 올려 막은 것은 같은 일일까요?"
+      },
+      {
+        "heading": "17일 청문회에 나온 상무장관",
+        "body": "17일 미국 상원 은행위원회에 하워드 러트닉 상무장관이 나왔습니다. 미국 법률 매체 로 코멘터리에 따르면 청문회는 3시간 넘게 이어졌습니다.\n쟁점은 싱가포르 클라우드 회사 메가스피드입니다. 첨단 칩이 이 회사를 거쳐 중국으로 흘러갔다는 의혹입니다.\n미 검찰은 지난 8일 이 회사 고객들에게 서버를 불법 수출한 혐의로 세 명을 대체 기소장에 올렸습니다."
+      },
+      {
+        "heading": "기소하지 않겠다는 말은 아니었습니다",
+        "body": "러트닉 장관은 엔비디아 젠슨 황 CEO를 기소해야 한다고 보느냐는 질문을 받았습니다. 국내 매체 미디어펜이 현지 보도를 인용해 옮긴 답은 짧았습니다.\n“그렇게 생각하지 않는다.”\n황 CEO가 미국 국가안보를 위험에 빠뜨렸다고 보느냐는 물음에도 같은 결이었습니다.\n“제가 아는 한 그렇지 않다.”\n다만 이것은 장관의 의견입니다. 기소 여부는 검찰이 정합니다."
+      },
+      {
+        "heading": "판매를 끊은 것과 명단에 올린 것은 다릅니다",
+        "body": "엔비디아는 앞서 메가스피드에 칩을 파는 일을 스스로 멈췄습니다. 장관은 이 조치가 명단에 올리는 것과 사실상 같은 효과를 냈다고 설명했습니다.\n수출통제 명단(Entity List)은 미국 상무부가 국가안보 위험이 있는 회사를 적어 두는 목록입니다.\n공화당 팀 스콧·마이크 라운즈 상원의원은 장관의 설명에 반박했습니다.\n로 코멘터리가 짚은 차이는 이렇습니다. 명단에 오르면 그 회사와의 거래에 법으로 강제되는 허가 요건이 붙습니다.\n기업의 자발적 제한은 다릅니다. 다른 공급업체나 해외 중간상을 거쳐 통제 품목을 구하는 길은 막지 못합니다."
+      },
+      {
+        "heading": "명단 등재는 왜 늦어졌나",
+        "body": "상무부는 2024년에 이 회사 조사를 시작했습니다. 하지만 명단에 올린 것은 올해 11월입니다.\n러트닉 장관은 상무부가 9월에 등재를 제안했다고 말하며 지연의 책임을 스콧 베선트 재무장관에게 돌렸습니다. NBC뉴스 생중계 기록에 나온 대목입니다.\n무역 협상을 맡은 베선트 장관과 제이미슨 그리어 무역대표부 대표가 중국 수출통제 정책을 운영한다는 것이 장관의 논리였습니다.\n베선트 장관은 앞서 상무부가 더 일찍 움직이지 않았다고 말한 바 있습니다. 두 부처의 말이 정면으로 엇갈립니다."
+      },
+      {
+        "heading": "칩을 파는 쪽의 논리는 이렇습니다",
+        "body": "러트닉 장관은 전자상거래와 소셜미디어 용도로 중국에 12만7000개의 H200 반도체 수출을 허가했다고 밝혔습니다. 군사용이 아니라는 설명이 붙었습니다.\n베선트 장관은 마이애미 포럼에서 더 나아간 말을 했습니다.\n“미국 기업들이 중국에 사양이 낮은 반도체를 팔아 수익을 얻고, 그 수익을 더 높은 사양의 반도체 개발에 재투자하는 것은 우리에게 좋은 일이다.”\n허가해서 파는 칩과 몰래 나가는 칩은 다른 문제입니다. 문제는 그 둘 사이의 경계를 누가, 언제 그어 왔느냐입니다.\n스스로 멈춘 판매와 법으로 막은 판매 가운데, 칩이 가는 길을 끝까지 따라가 막을 수 있는 쪽은 어디일까요?"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "claim": "17일 미국 상원 은행위원회에 하워드 러트닉 상무장관이 나왔습니다.",
+      "url": "https://www.lawcommentary.com/articles/howard-lutnick-nvidia-chip-smuggling-senate-hearing",
+      "original": "During more than three hours of testimony before the Senate Banking Committee on December 17, 2026"
+    },
+    {
+      "claim": "3시간 넘게 이어졌습니다",
+      "url": "https://www.lawcommentary.com/articles/howard-lutnick-nvidia-chip-smuggling-senate-hearing",
+      "original": "During more than three hours of testimony before the Senate Banking Committee on December 17, 2026"
+    },
+    {
+      "claim": "지난 8일 이 회사 고객들에게 서버를 불법 수출한 혐의로 세 명을",
+      "url": "https://www.lawcommentary.com/articles/howard-lutnick-nvidia-chip-smuggling-senate-hearing",
+      "original": "A superseding indictment unsealed on December 8 in New York alleges that three men participated in a conspiracy to unlawfully export computer servers containing advanced Nvidia processors."
+    },
+    {
+      "claim": "“그렇게 생각하지 않는다.”",
+      "url": "https://www.mediapen.com/news/view/1145638",
+      "original": "첨단 AI반도체의 대 중국 불법 수출 의혹과 관련, 젠슨 황 CEO를 기소해야 한다고 생각하느냐는 질문에"
+    },
+    {
+      "claim": "“제가 아는 한 그렇지 않다.”",
+      "url": "https://www.mediapen.com/news/view/1145638",
+      "original": "한 의원이 황 CEO가 미국의 국가안보를 위험에 빠뜨렸다고 생각하는지를 묻자 \"제가 아는한 그렇지 않다\"면서"
+    },
+    {
+      "claim": "공화당 팀 스콧·마이크 라운즈 상원의원은 장관의 설명에 반박했습니다",
+      "url": "https://www.lawcommentary.com/articles/howard-lutnick-nvidia-chip-smuggling-senate-hearing",
+      "original": "Republican Sens. Tim Scott of South Carolina and Mike Rounds of South Dakota challenged Lutnick's assertion that Nvidia's internal decision to stop selling chips to Megaspeed in 2025 had effectively accomplished the same result as placing the company on the federal government's export blacklist."
+    },
+    {
+      "claim": "상무부는 2024년에 이 회사 조사를 시작했습니다.",
+      "url": "https://www.lawcommentary.com/articles/howard-lutnick-nvidia-chip-smuggling-senate-hearing",
+      "original": "why the Commerce Department waited until November 2026 to add Megaspeed to its Entity List despite launching an investigation into the company in 2024"
+    },
+    {
+      "claim": "하지만 명단에 올린 것은 올해 11월입니다.",
+      "url": "https://www.lawcommentary.com/articles/howard-lutnick-nvidia-chip-smuggling-senate-hearing",
+      "original": "why the Commerce Department waited until November 2026 to add Megaspeed to its Entity List despite launching an investigation into the company in 2024"
+    },
+    {
+      "claim": "상무부가 9월에 등재를 제안했다고 말하며 지연의 책임을 스콧 베선트 재무장관에게 돌렸습니다",
+      "url": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-howard-lutnick-senate-nvidia-huang-china-epstein-live-updates-rcna615075",
+      "original": "Lutnick told senators that the Commerce Department had proposed adding the company to the list in September and pointed to Treasury Secretary Scott Bessent for the delay."
+    },
+    {
+      "claim": "전자상거래와 소셜미디어 용도로 중국에 12만7000개의 H200 반도체 수출을 허가했다고",
+      "url": "https://www.mediapen.com/news/view/1145638",
+      "original": "전자상거래와 소셜미디어 용도로 중국에 12만7000개의 H200 반도체 수출을 허가했다"
+    },
+    {
+      "claim": "“미국 기업들이 중국에 사양이 낮은 반도체를 팔아 수익을 얻고, 그 수익을 더 높은 사양의 반도체 개발에 재투자하는 것은 우리에게 좋은 일이다.”",
+      "url": "https://www.mediapen.com/news/view/1145638",
+      "original": "미국 기업들이 중국에 사양이 낮은 반도체를 판매해 수익을 얻고, 그 수익을 더 높은 사양의 반도체 개발에 재투자하는 것은 우리에게 좋은 일"
+    }
+  ]
+}
