@@ -1,0 +1,143 @@
+{
+ "kind": "feature",
+ "series": "매거진",
+ "group": "과학",
+ "date": "2026-12-19",
+ "slug": "urumqi-mers-route",
+ "radar_origin": "중국서 11년 만에 메르스 발생‥확진자 3명 중 1명 사망",
+ "featured_photo": {
+  "url": "https://images.unsplash.com/photo-1700299926955-d68c16ba107b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDQzMzk2fDB8MXxzZWFyY2h8MXx8ZHJvbWVkYXJ5JTIwY2FtZWwlMjBkZXNlcnR8ZW58MHwwfHx8MTc5NzY3NDU5NHww&ixlib=rb-4.1.0&q=80&w=1080",
+  "unsplash_id": "heNpLRaLDNw",
+  "credit": "Unsplash / Hongbin"
+ },
+ "sources": [
+  {
+   "name": "세계보건기구(WHO)",
+   "title": "Middle East respiratory syndrome coronavirus (MERS-CoV) fact sheet",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/middle-east-respiratory-syndrome-coronavirus-(mers-cov)"
+  },
+  {
+   "name": "더스탠더드",
+   "title": "China confirms first MERS cases since 2015, with one death",
+   "url": "https://www.thestandard.com.hk/china/article/351781/China-confirms-first-MERS-cases-since-2015-with-one-death"
+  },
+  {
+   "name": "데일리안",
+   "title": "中서 11년 만에 메르스 발생…3명 확진·1명 사망",
+   "url": "https://www.dailian.co.kr/news/view/1729386/%E4%B8%AD%EC%84%9C-11%EB%85%84-%EB%A7%8C%EC%97%90-%EB%A9%94%EB%A5%B4%EC%8A%A4-%EB%B0%9C%EC%83%9D3%EB%AA%85-%ED%99%95-2026"
+  }
+ ],
+ "tags": [
+  "우루무치메르스",
+  "메르스",
+  "감염병"
+ ],
+ "ko": {
+  "title": "우루무치 메르스, 감염 경로는 왜 비었나",
+  "search_phrase": "우루무치 메르스",
+  "title_candidates": [
+   "우루무치 메르스, 감염 경로는 왜 비었나",
+   "우루무치 메르스가 한국에 남긴 숙제",
+   "우루무치 메르스, 낙타에서 병원까지",
+   "우루무치 메르스 3명, 11년의 공백"
+  ],
+  "narrative": [
+   {
+    "heading": "",
+    "body": "오랫동안 조용하던 병이 중국 서북쪽 도시에서 다시 나타났습니다.\n우루무치 메르스 확진자는 세 명이고, 그중 한 명은 숨졌습니다.\n그런데 당국은 이들이 어디서 어떻게 감염됐는지, 해외에서 들어온 것인지를 아직 밝히지 않았습니다.\n경로가 빈 채로 나온 메르스 소식을, 우리는 무엇부터 읽어야 할까요?"
+   },
+   {
+    "heading": "지금까지 확인된 것은 세 명의 환자입니다",
+    "body": "홍콩 매체 더스탠더드에 따르면 우루무치시 질병예방통제센터는 11월 30일 이후 발견된 폐렴 환자 세 명이 메르스로 확인됐다고 밝혔습니다.\n사망자는 79세 여성입니다. 심한 기저질환이 있었고 여러 합병증이 겹쳐 숨졌습니다.\n데일리안은 나머지 환자 가운데 54세 남성은 회복했고 83세 여성은 상태가 나아졌다고 전했습니다.\n센터는 성명에서 접촉자 관찰 결과를 이렇게 적었습니다.\n“지금까지 추가 확진자는 없고, 밀접 접촉자 누구에게서도 이상이 발견되지 않았습니다.”"
+   },
+   {
+    "heading": "메르스는 어디에서 사람에게 넘어올까",
+    "body": "메르스는 코로나바이러스가 일으키는 호흡기 감염병으로, 열과 기침, 숨 가쁨이 나타나고 폐렴으로 이어지기도 합니다.\n세계보건기구(WHO)는 이 바이러스가 어디에 머무는지를 한 문장으로 정리합니다.\n“메르스 코로나바이러스는 동물에서 사람으로 넘어오는 인수공통 바이러스이고, 단봉낙타가 주된 보유 동물입니다.”\n보유 동물이란 바이러스를 지닌 채 스스로는 앓지 않으면서 퍼뜨리는 동물을 뜻합니다.\n사람 사이 전파도 가능하지만, 가족처럼 가까운 접촉자와 병원 안에서 주로 일어난다고 WHO는 설명합니다."
+   },
+   {
+    "heading": "한국은 11년 전 병원에서 겪었습니다",
+    "body": "WHO는 이 바이러스가 2012년 사우디아라비아와 요르단에서 처음 확인됐고, 이후 27개 회원국이 환자를 보고했다고 적습니다.\n확진 보고의 84%는 사우디아라비아에서 나왔습니다.\n중동 밖에서 가장 큰 유행은 2015년 5월 한국의 한 병원에서 시작됐습니다.\n첫 환자는 중동을 다녀온 사람이었고, 바이러스는 의료진과 다른 환자에게 번졌습니다.\nWHO는 그 결과를 감염자 186명, 사망자 38명으로 적습니다.\n그리고 한국의 경험을 이렇게 평가합니다.\n“이는 메르스를 빠르게 찾아내고 검사하고 통제할 준비가 안 된 나라의 의료 체계에 바이러스가 들어왔을 때 어떤 참혹한 결과가 나오는지 보여 주는 한 예입니다.”"
+   },
+   {
+    "heading": "비어 있는 칸은 감염 경로입니다",
+    "body": "데일리안은 당국이 확진자들의 구체적인 감염 경로와 해외 유입 여부를 공개하지 않았다고 전했습니다.\n더스탠더드도 중국 국가질병통제예방국이 감염 경로를 묻는 질문에 곧바로 답하지 않았다고 적었습니다.\n중국에서 메르스 확진자가 공식 보고된 것은 2015년 이후 11년 만입니다.\n그때는 한국에서 메르스가 유행하던 중 광둥성에서 확진된 한국인 남성이 있었습니다.\n경로가 비어 있다는 말은 아직 발표되지 않았다는 뜻입니다. 낙타와의 접촉인지, 의료기관 안 전파인지는 알려진 바가 없습니다."
+   },
+   {
+    "heading": "다음 발표에서 눈여겨볼 곳",
+    "body": "지금 확인된 사실은 세 명의 확진과 한 명의 사망, 그리고 추가 확진자가 없다는 당국의 설명까지입니다.\n한국이 앞서 겪은 일이 보여 주듯, 이 병의 무게는 바이러스가 병원에 들어갔느냐에 크게 좌우됐습니다.\n그래서 앞으로 나올 역학조사 결과에서는 첫 환자가 어디서 병을 얻었는지, 병원 안에서 접촉자가 늘었는지가 핵심 칸이 됩니다.\n이번 확진이 한 번으로 끝난 일인지 되풀이될 일인지는 그 칸이 채워져야 가릴 수 있습니다.\n경로가 공개되는 날, 가장 먼저 확인할 것은 낙타 접촉일까요, 병원일까요?"
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "claim": "11월 30일 이후",
+   "url": "https://www.thestandard.com.hk/china/article/351781/China-confirms-first-MERS-cases-since-2015-with-one-death",
+   "original": "The city of Urumqi's disease prevention centre said in a statement that three patients with pneumonia discovered since November 30 were confirmed on Thursday to have MERS."
+  },
+  {
+   "claim": "79세 여성",
+   "url": "https://www.thestandard.com.hk/china/article/351781/China-confirms-first-MERS-cases-since-2015-with-one-death",
+   "original": "A 79-year-old woman with serious underlying conditions died after developing multiple severe complications."
+  },
+  {
+   "claim": "54세 남성",
+   "url": "https://www.dailian.co.kr/news/view/1729386/%E4%B8%AD%EC%84%9C-11%EB%85%84-%EB%A7%8C%EC%97%90-%EB%A9%94%EB%A5%B4%EC%8A%A4-%EB%B0%9C%EC%83%9D3%EB%AA%85-%ED%99%95-2026",
+   "original": "나머지 확진자 가운데 54세 남성은 치료를 받고 회복됐으며 중증 폐 감염으로 입원한 83세 여성도 상태가 호전된 것으로 전해졌다."
+  },
+  {
+   "claim": "83세 여성",
+   "url": "https://www.dailian.co.kr/news/view/1729386/%E4%B8%AD%EC%84%9C-11%EB%85%84-%EB%A7%8C%EC%97%90-%EB%A9%94%EB%A5%B4%EC%8A%A4-%EB%B0%9C%EC%83%9D3%EB%AA%85-%ED%99%95-2026",
+   "original": "나머지 확진자 가운데 54세 남성은 치료를 받고 회복됐으며 중증 폐 감염으로 입원한 83세 여성도 상태가 호전된 것으로 전해졌다."
+  },
+  {
+   "claim": "추가 확진자는 없고",
+   "url": "https://www.thestandard.com.hk/china/article/351781/China-confirms-first-MERS-cases-since-2015-with-one-death",
+   "original": "To date, there have been no additional cases, and no abnormalities have been found during health monitoring of any close contacts"
+  },
+  {
+   "claim": "주된 보유 동물입니다",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/middle-east-respiratory-syndrome-coronavirus-(mers-cov)",
+   "original": "MERS-CoV is a zoonotic virus and dromedary camels are the primary reservoir."
+  },
+  {
+   "claim": "2012년",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/middle-east-respiratory-syndrome-coronavirus-(mers-cov)",
+   "original": "MERS coronavirus (MERS-CoV) was first identified in Saudi Arabia and Jordan in 2012. Since then, 27 Member States from all WHO regions have reported cases of MERS-CoV infection to the WHO"
+  },
+  {
+   "claim": "27개 회원국",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/middle-east-respiratory-syndrome-coronavirus-(mers-cov)",
+   "original": "MERS coronavirus (MERS-CoV) was first identified in Saudi Arabia and Jordan in 2012. Since then, 27 Member States from all WHO regions have reported cases of MERS-CoV infection to the WHO"
+  },
+  {
+   "claim": "84%",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/middle-east-respiratory-syndrome-coronavirus-(mers-cov)",
+   "original": "with 84% of all human cases reported by Saudi Arabia"
+  },
+  {
+   "claim": "2015년 5월",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/middle-east-respiratory-syndrome-coronavirus-(mers-cov)",
+   "original": "The biggest was reported in May 2015, involving a hospital in the Republic of Korea."
+  },
+  {
+   "claim": "186명",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/middle-east-respiratory-syndrome-coronavirus-(mers-cov)",
+   "original": "As a result, 38 patients died, 186 people were infected, and Koreans experienced a national crisis."
+  },
+  {
+   "claim": "38명",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/middle-east-respiratory-syndrome-coronavirus-(mers-cov)",
+   "original": "As a result, 38 patients died, 186 people were infected, and Koreans experienced a national crisis."
+  },
+  {
+   "claim": "준비가 안 된 나라",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/middle-east-respiratory-syndrome-coronavirus-(mers-cov)",
+   "original": "This is just one example of the devastating impact when MERS-CoV is introduced into the health-care system of a country that is not prepared to quickly identify, test, and control MERS."
+  },
+  {
+   "claim": "2015년 이후 11년 만",
+   "url": "https://www.dailian.co.kr/news/view/1729386/%E4%B8%AD%EC%84%9C-11%EB%85%84-%EB%A7%8C%EC%97%90-%EB%A9%94%EB%A5%B4%EC%8A%A4-%EB%B0%9C%EC%83%9D3%EB%AA%85-%ED%99%95-2026",
+   "original": "중국에서 메르스 확진자가 공식 보고된 것은 2015년 이후 11년 만이다."
+  }
+ ]
+}
