@@ -1,0 +1,162 @@
+{
+ "kind": "feature",
+ "series": "매거진",
+ "group": "시장 읽기",
+ "date": "2026-12-20",
+ "slug": "anthropic-nasdaq100-inclusion",
+ "radar_origin": "구글 트렌드 급상승 검색어: 앤트로픽 시총 2조달러…AI 낙관 부활에 나스닥 주간 5.5%↑ - 조세금융신문",
+ "featured_photo": {
+  "url": "https://images.unsplash.com/photo-1534469650761-fce6cc26ac0d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDQzMzk2fDB8MXxzZWFyY2h8MXx8d2FsbCUyMHN0cmVldHxlbnwwfDB8fHwxNzk3NzE3OTAwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "unsplash_id": "mHdATQY9fIU",
+  "credit": "Unsplash / Aditya Vyas"
+ },
+ "sources": [
+  {
+   "name": "머니투데이",
+   "title": "'클로드' 개발사 앤트로픽, 상장 한 달 만에 시총 2조 달러 돌파 (2026-12-19)",
+   "url": "https://www.mt.co.kr/world/2026/12/19/2026121911044983022"
+  },
+  {
+   "name": "YTN",
+   "title": "앤트로픽, 상장 한 달 만에 시총 2조 달러 돌파...스페이스X 턱밑 추격 (2026-12-19)",
+   "url": "https://www.ytn.co.kr/_ln/0104_202612191506510780"
+  },
+  {
+   "name": "BNN 블룸버그",
+   "title": "New Nasdaq rules to include fast entry for new listings on benchmark index",
+   "url": "https://www.bnnbloomberg.ca/business/2026/03/30/new-nasdaq-rules-to-include-fast-entry-for-new-listings-on-benchmark-index/"
+  },
+  {
+   "name": "모닝스타",
+   "title": "The S&P 500 Bump That Doesn't Last (2026-04-22)",
+   "url": "https://www.morningstar.com/funds/sp-500-bump-that-doesnt-last"
+  }
+ ],
+ "tags": [
+  "앤트로픽시총",
+  "나스닥100",
+  "지수편입효과"
+ ],
+ "ko": {
+  "title": "앤트로픽 시총, 나스닥100 문 앞에서 87% 오른 사연",
+  "search_phrase": "앤트로픽 시총",
+  "title_candidates": [
+   "앤트로픽 시총 2조 달러를 만든 건 실적일까 지수 편입일까",
+   "앤트로픽 시총, 나스닥100 문 앞에서 87% 오른 사연",
+   "앤트로픽 시총 2조 달러, 편입 직전 급등의 값은 누가 치를까"
+  ],
+  "narrative": [
+   {
+    "heading": "",
+    "body": "상장한 지 한 달 된 회사가 시가총액 2조 달러를 넘겼습니다.\n그런데 주가가 가장 크게 뛴 날은 실적을 발표한 날이 아니라, 지수에 들어가기 사흘 전이었습니다.\n회사의 가치가 하루 사이에 12.78% 달라질 일이 있었을까요, 아니면 살 사람이 달라졌을 뿐일까요?"
+   },
+   {
+    "heading": "공모가 83달러가 155달러가 되기까지",
+    "body": "머니투데이에 따르면 앤트로픽 주가는 18일 뉴욕증시에서 155.07달러에 마감했습니다. 전날보다 12.78% 오른 값입니다.\n지난달 19일 상장 당시 공모가(83달러)와 비교하면 이날 종가는 87% 뛴 것입니다.\n주가는 지난 11일부터 6거래일 연속 올랐습니다.\n시가총액은 2조 700억 달러, YTN 기준으로 세계 7위입니다.\n두 매체가 공통으로 꼽은 이유는 앞으로 있을 일입니다. 오는 21일 나스닥100 지수에 들어간다는 것입니다."
+   },
+   {
+    "heading": "지수에 들어가면 왜 사야 할까",
+    "body": "지수를 따라가는 상품은 새 종목이 들어오면 그 종목을 같은 비율로 사 담아야 합니다.\n앤트로픽이 들어가면 인베스코 QQQ 트러스트 같은 상장지수펀드(ETF)를 따르는 더 폭넓은 투자자들도 앤트로픽 주식에 투자할 수 있게 됩니다.\n그러니 지수가 사야 하는 날 전에 미리 사 두려는 사람이 생깁니다.\n주가는 회사가 아니라 수요표가 먼저 움직이는 셈입니다."
+   },
+   {
+    "heading": "원래는 1년을 기다리던 문이었습니다",
+    "body": "이 속도가 낯선 이유는 규칙이 바뀌었기 때문입니다.\nBNN 블룸버그가 전한 소식을 보면 기존에는 지수 구성 종목의 순위를 1년에 한 번만 점검했고, 새로 상장한 회사는 안정적임을 보여야 해서 1년 이상 걸리기도 했습니다.\n새 규칙은 상장 7거래일째에 시가총액 순위를 매겨 지수 구성 종목 상위 40위 안에 들면 15거래일째 뒤에 지수에 넣는 방식입니다.\n상장 한 달 만의 편입은 이 빠른 문 덕분입니다."
+   },
+   {
+    "heading": "편입 소식에 오른 주가는 그 뒤 어디로 갔나",
+    "body": "그렇다면 편입 직전에 산 사람은 이기는 걸까요?\n투자 매체 모닝스타에 칼럼을 쓴 래리 스웨드로는 편입 효과를 이렇게 정리했습니다.\n“회사가 지수에 들어오면 주가는 대개 뛰어오릅니다. 패시브 펀드가 지수를 맞추려고 서둘러 사기 때문입니다.”\n같은 칼럼은 가격이 발표일에 오르고 실제 편입일에는 내릴 수 있다고도 짚습니다. 일찍 산 사람이 지수 펀드에 비싸게 파는 구조라는 것입니다.\n장기 성적은 더 냉정합니다. 이 연구는 1989~2019년 35년간의 331쌍을 비교했습니다.\n그 결과 편입된 회사는 같은 업종·비슷한 규모의 비편입 회사보다 1년 뒤 28%, 3년 뒤 40.2% 뒤처졌습니다.\n편입 전 3년 동안에는 이 회사들이 약 77% 초과 수익을 냈습니다."
+   },
+   {
+    "heading": "월요일 이후 거래량이 말해 줄 답",
+    "body": "물론 앤트로픽이 과거 평균을 따른다는 보장은 없습니다. 연구는 미국 대표 지수 편입을 대상으로 했고, 나스닥의 빠른 편입은 올해 새로 생긴 규칙이라 같은 기록이 없습니다.\nJP모간 애널리스트들은 보고서에서 이렇게 내다봤습니다.\n“18일로 예정된 앤트로픽의 나스닥100 지수 편입이 주가에 긍정적인 동력으로 작용해 보호예수 해제에 따른 매물 부담을 상쇄해 줄 것으로 예상한다”\n보호예수는 상장 직후 일정 기간 대주주 등이 주식을 팔지 못하게 묶어 두는 약속이고, 풀리면 한꺼번에 나올 물량을 뜻합니다.\n지수를 따르는 상품에 투자해 온 한국 투자자라면, 이제 그 안에 앤트로픽이 들어오는 월요일을 지켜볼 만합니다.\n지수가 사 주는 날이 끝난 뒤에도 사 줄 사람이 남아 있을까요?"
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "claim": "155.07달러",
+   "url": "https://www.mt.co.kr/world/2026/12/19/2026121911044983022",
+   "original": "18일(현지시간) 미 뉴욕증시에서 앤트로픽은 전일 대 17.57달러(12.78%) 오른 155.07달러에 거래를 마쳤다."
+  },
+  {
+   "claim": "12.78%",
+   "url": "https://www.mt.co.kr/world/2026/12/19/2026121911044983022",
+   "original": "18일(현지시간) 미 뉴욕증시에서 앤트로픽은 전일 대 17.57달러(12.78%) 오른 155.07달러에 거래를 마쳤다."
+  },
+  {
+   "claim": "6거래일 연속 올랐습니다",
+   "url": "https://www.mt.co.kr/world/2026/12/19/2026121911044983022",
+   "original": "앤트로픽 주가는 지난 11일부터 6거래일 연속 올랐다."
+  },
+  {
+   "claim": "1년에 한 번만",
+   "url": "https://www.bnnbloomberg.ca/business/2026/03/30/new-nasdaq-rules-to-include-fast-entry-for-new-listings-on-benchmark-index/",
+   "original": "Under existing rules, Nasdaq reviews the rankings of index components only once a year."
+  },
+  {
+   "claim": "상장 7거래일째에 시가총액 순위를 매겨 지수 구성 종목 상위 40위 안에 들면 15거래일째 뒤에",
+   "url": "https://www.bnnbloomberg.ca/business/2026/03/30/new-nasdaq-rules-to-include-fast-entry-for-new-listings-on-benchmark-index/",
+   "original": "Nasdaq will evaluate newly listed stocks for potential entry by ranking their market capitalization on the seventh trading day and assessing whether they would rank within the top 40 index members."
+  },
+  {
+   "claim": "회사가 지수에 들어오면 주가는 대개 뛰어오릅니다. 패시브 펀드가 지수를 맞추려고 서둘러 사기 때문입니다.",
+   "url": "https://www.morningstar.com/funds/sp-500-bump-that-doesnt-last",
+   "original": "When a company joins the index, its stock typically jumps as passive funds rush to buy it to match the benchmark."
+  },
+  {
+   "claim": "가격이 발표일에 오르고 실제 편입일에는 내릴 수 있다",
+   "url": "https://www.morningstar.com/funds/sp-500-bump-that-doesnt-last",
+   "original": "It’s also worth noting that the price rises on announcement day but then can fall on the actual addition date."
+  },
+  {
+   "claim": "1989~2019년 35년간의 331쌍",
+   "url": "https://www.morningstar.com/funds/sp-500-bump-that-doesnt-last",
+   "original": "This created 331 matched pairs spanning 35 years of data (1989–2019), drawn from CRSP and Compustat databases."
+  },
+  {
+   "claim": "1년 뒤 28%, 3년 뒤 40.2%",
+   "url": "https://www.morningstar.com/funds/sp-500-bump-that-doesnt-last",
+   "original": "Over three years: Underperformance reached 40.2%."
+  },
+  {
+   "claim": "약 77% 초과 수익",
+   "url": "https://www.morningstar.com/funds/sp-500-bump-that-doesnt-last",
+   "original": "in the three years before joining the index, these same companies generated a large positive abnormal return of around 77%."
+  },
+  {
+   "claim": "18일로 예정된 앤트로픽의 나스닥100 지수 편입이 주가에 긍정적인 동력으로 작용해 보호예수 해제에 따른 매물 부담을 상쇄해 줄 것으로 예상한다",
+   "url": "https://www.mt.co.kr/world/2026/12/19/2026121911044983022",
+   "original": "JP모간 애널리스트들은 지난 15일 보고서를 통해 \"18일로 예정된 앤트로픽의 나스닥100 지수 편입이 주가에 긍정적인 동력으로 작용해 보호예수 해제에 따른 매물 부담을 상쇄해 줄 것으로 예상한다\"고 밝혔다."
+  },
+  {
+   "claim": "지난달 19일 상장 당시 공모가(83달러)와 비교하면 이날 종가는 87% 뛴 것입니다",
+   "url": "https://www.mt.co.kr/world/2026/12/19/2026121911044983022",
+   "original": "지난달 19일 상장 당시 공모가(83달러)와 비교하면 이날 종가는 87% 뛴 것이다."
+  },
+  {
+   "claim": "시가총액은 2조 700억 달러",
+   "url": "https://www.ytn.co.kr/_ln/0104_202612191506510780",
+   "original": "시가총액 2조 700억 달러로 스페이스X를 턱밑까지 추격하는 세계 7위에 올랐습니다."
+  },
+  {
+   "claim": "오는 21일 나스닥100 지수에 들어간다",
+   "url": "https://www.ytn.co.kr/_ln/0104_202612191506510780",
+   "original": "오는 21일 나스닥100 지수 편입을 앞두고 자금 유입 기대감이 커지며 상승세에 불이 붙었습니다."
+  },
+  {
+   "claim": "인베스코 QQQ 트러스트 같은 상장지수펀드(ETF)를 따르는 더 폭넓은 투자자들도 앤트로픽 주식에 투자할 수 있게 됩니다",
+   "url": "https://www.mt.co.kr/world/2026/12/19/2026121911044983022",
+   "original": "이에 따라 '인베스코 QQQ 트러스트' 같은 상장지수펀드(ETF)를 따르는 더 폭넓은 투자자들도 앤트로픽 주식에 투자할 수 있게 된다."
+  },
+  {
+   "claim": "시가총액 2조 달러",
+   "url": "https://www.mt.co.kr/world/2026/12/19/2026121911044983022",
+   "original": "앤트로픽이 미국 나스닥시장에 상장한 지 한 달 만에 종가 기준 시가총액 2조달러(약 2690조원)를 돌파했다."
+  },
+  {
+   "claim": "12.78%",
+   "url": "https://www.mt.co.kr/world/2026/12/19/2026121911044983022",
+   "original": "18일(현지시간) 미 뉴욕증시에서 앤트로픽은 전일 대 17.57달러(12.78%) 오른 155.07달러에 거래를 마쳤다."
+  }
+ ]
+}
