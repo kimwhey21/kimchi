@@ -1,15 +1,15 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "window": "3개월",
- "total_clicks": 9,
- "total_impressions": 1220,
+ "total_clicks": 7,
+ "total_impressions": 1060,
  "queries": [
   {
    "query": "kospi vs kosdaq",
    "clicks": 1,
-   "impressions": 16,
-   "ctr": 6.2,
-   "position": 5.3
+   "impressions": 15,
+   "ctr": 6.7,
+   "position": 5.6
   },
   {
    "query": "krx 애프터마켓 거래대금 1조 붕괴 원인과 대체거래소 비교",
@@ -21,9 +21,9 @@
   {
    "query": "kospi trading hours",
    "clicks": 0,
-   "impressions": 7,
+   "impressions": 6,
    "ctr": 0.0,
-   "position": 66.0
+   "position": 65.3
   },
   {
    "query": "kosdaq vs kospi",
@@ -201,13 +201,6 @@
    "position": 7.0
   },
   {
-   "query": "difference between kosdaq and kospi",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0.0,
-   "position": 7.0
-  },
-  {
    "query": "\"kospi\" \"september 18, 2026\"",
    "clicks": 0,
    "impressions": 1,
@@ -299,13 +292,6 @@
    "position": 47.0
   },
   {
-   "query": "what time does kospi open est",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0.0,
-   "position": 54.0
-  },
-  {
    "query": "etf kospi",
    "clicks": 0,
    "impressions": 1,
@@ -325,20 +311,6 @@
    "impressions": 1,
    "ctr": 0.0,
    "position": 61.0
-  },
-  {
-   "query": "kospi etf",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0.0,
-   "position": 61.0
-  },
-  {
-   "query": "korea stock market hours",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0.0,
-   "position": 62.0
   },
   {
    "query": "korean stock market holidays",
@@ -388,13 +360,6 @@
    "impressions": 1,
    "ctr": 0.0,
    "position": 87.0
-  },
-  {
-   "query": "how to enter korea market",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0.0,
-   "position": 91.0
   }
  ]
 }
