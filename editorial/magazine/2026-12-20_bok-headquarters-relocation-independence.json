@@ -1,0 +1,132 @@
+{
+ "kind": "feature",
+ "series": "매거진",
+ "group": "돈의 상식",
+ "date": "2026-12-20",
+ "slug": "bok-headquarters-relocation-independence",
+ "radar_origin": "구글뉴스 주요 기사: 이 대통령 “한은, 공공기관 이전 주장해와…이제와서 ‘나만 빼고’?” - KBS 뉴스",
+ "featured_photo": {
+  "url": "https://images.unsplash.com/photo-1501167786227-4cba60f6d58f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDQzMzk2fDB8MXxzZWFyY2h8MXx8YmFuayUyMGJ1aWxkaW5nfGVufDB8MHx8fDE3OTc3MzU4OTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "unsplash_id": "2_K82gx9Uk8",
+  "credit": "Unsplash / Etienne Martin"
+ },
+ "sources": [
+  {
+   "name": "헤럴드경제",
+   "title": "“한국은행도 서울 떠나나”…한은 “주요국엔 지방 이전 전례 없다” (2026-09-26)",
+   "url": "https://biz.heraldcorp.com/article/10884025"
+  },
+  {
+   "name": "한국경제",
+   "title": "李 “대구나 세종선 독립적 업무수행 안되나”…한은 정면 비판 (2026-12-20)",
+   "url": "https://www.hankyung.com/article/2026122009097"
+  },
+  {
+   "name": "독일연방은행",
+   "title": "Bundesbank Central Office: a symbol of the Bank's stability culture",
+   "url": "https://www.bundesbank.de/en/tasks/topics/bundesbank-central-office-a-symbol-of-the-bank-s-stability-culture-667020"
+  },
+  {
+   "name": "미국 연방준비제도(연준)",
+   "title": "Structure of the Federal Reserve System",
+   "url": "https://www.federalreserve.gov/aboutthefed/structure-federal-reserve-system.htm"
+  }
+ ],
+ "tags": [
+  "한국은행본점이전",
+  "한은지방이전",
+  "중앙은행독립성"
+ ],
+ "ko": {
+  "title": "한국은행 본점 이전을 둘러싼 두 가지 독립성",
+  "search_phrase": "한국은행 본점 이전",
+  "title_candidates": [
+   "한국은행 본점 이전을 둘러싼 두 가지 독립성",
+   "한국은행 본점 이전, 다른 나라 중앙은행은 어디에 있을까",
+   "한국은행 본점 이전, 연준은 12곳으로 흩어져 있는데 왜 서울만 문제일까",
+   "한국은행 본점 이전 논란, 독일은 왜 수도를 두고 프랑크푸르트에 남았나"
+  ],
+  "narrative": [
+   {
+    "heading": "",
+    "body": "한국은행을 서울에서 옮기느냐는 논쟁에서 양쪽이 같은 낱말을 꺼냈습니다. 독립성입니다.\n한은 임직원들은 독립성을 들어 지방 이전에 반대한다고 알려졌고, 대통령은 그 독립성이 위치와 별개라고 맞받았습니다.\n같은 낱말이 정반대 결론으로 이어지는 셈입니다.\n중앙은행의 독립은 건물이 서 있는 자리에서 나올까요, 아니면 제도에서 나올까요?"
+   },
+   {
+    "heading": "대통령은 독립을 위치와 떼어 놓았습니다",
+    "body": "이재명 대통령은 20일 엑스(X)에 글을 올렸습니다. 한국경제에 실린 내용입니다.\n“한국은행이 대구나 세종에서는 독립적 업무수행이 안 되는 건 아닐 것”\n대통령은 한은이 그동안 공공기관과 행정기관의 지방 이전이 필요하다고 주장해 왔다고도 짚었습니다.\n“이제 와서 ‘나만 빼고’라고 하면 국민들께서 이상하게 생각하실 것 같다”\n특정 기관만 예외가 될 수 없다는 논리입니다."
+   },
+   {
+    "heading": "한은이 든 근거는 다른 나라의 자리입니다",
+    "body": "한은은 지난 9월 국회의원실에 낸 서면답변에서 해외 사례를 들었습니다.\n“주요국 중 수도에서 지방으로 중앙은행 본부를 이전한 사례는 없다”\n나이지리아·미얀마·카자흐스탄은 본부를 옮겼지만 모두 수도 자체가 옮겨 간 경우라는 설명입니다.\n수도를 그대로 둔 채 중앙은행만 지방으로 보낸 사례와는 성격이 다르다는 것입니다."
+   },
+   {
+    "heading": "독일 연방은행은 왜 프랑크푸르트에 있을까",
+    "body": "한은이 대표 사례로 꼽은 곳은 독일입니다. 독일 수도가 본에서 베를린으로 옮겨 갈 때도 독일연방은행은 프랑크푸르트에 남았습니다.\n그렇다면 그 자리는 처음부터 원칙에 따라 정해졌을까요.\n독일연방은행의 설명은 조금 다릅니다. 전후 전신인 독일 주(州)은행(Bank deutscher Länder)이 새 자리를 찾을 때 미국 점령군은 프랑크푸르트 잔류를 선호했고, 영국은 그 도시가 은행 중심지인지 의심했다고 합니다.\n여기에 분단된 나라가 곧 통일되리라는 기대가 겹쳐 입지 선택이 늦어졌다는 설명도 있습니다.\n본점 건물은 1972년에 완공됐습니다.\n오래 한 자리에 있었다는 점이 곧 그 자리가 최선이었다는 증거는 아니라는 뜻이기도 합니다."
+   },
+   {
+    "heading": "미국 연준은 한 곳에 모여 있지 않습니다",
+    "body": "다른 쪽에서 볼 만한 사례는 미국입니다. 미국 연방준비제도(연준)는 워싱턴 D.C.의 이사회와 전국에 흩어진 12개 연방준비은행으로 이뤄집니다.\n연준은 지역 은행들이 가계와 기업, 지역사회의 경제 사정을 정책 결정에 반영하도록 돕는다고 설명합니다.\n통화정책을 정하는 연방공개시장위원회(FOMC)에는 이 체계 안의 위원 12명이 투표권을 갖습니다.\n다만 이것은 중앙은행을 수도에서 지방으로 옮긴 사례가 아니라, 처음부터 나뉘어 설계된 구조입니다.\n한은의 주장과 부딪히는 사례라기보다 질문의 범위를 넓히는 사례입니다."
+   },
+   {
+    "heading": "법은 본점을 서울이라고 적어 두었습니다",
+    "body": "헤럴드경제는 한국은행법이 본점 소재지를 서울로 명시하고 있어 이전하려면 법 개정이 필수라고 짚었습니다.\n한은은 공공기관운영법상 공공기관이 아니라 무자본 특수법인으로 분류되고 직원도 공무원이 아닙니다. 통화신용정책의 자율성과 중립성을 지키려는 설계입니다.\n한편 정부는 수도권 공공기관 350여 곳을 대상으로 2차 지방이전 방안을 발표했고, 구체적인 대상 기관과 지역은 올 4분기 중 확정할 계획이라고 밝혔습니다.\n지난 9월에는 한은 본점을 서울에서 전북으로 바꾸는 한국은행법 개정안이 국회에 발의됐습니다."
+   },
+   {
+    "heading": "독립을 건물로 잴까, 제도로 잴까",
+    "body": "두 주장은 사실 서로 다른 물음에 답하고 있습니다.\n한은 쪽은 금융 기반과 정부 부처의 거리를 묻고, 대통령 쪽은 독립은 법과 제도로 지킬 수 있는지를 묻습니다.\n독일은 우연과 역사에서, 미국은 설계에서 각자의 답을 얻었습니다.\n한국에는 아직 어느 쪽 답도 정해지지 않았습니다.\n독립성을 지키는 힘이 위치에서 나오는지 제도에서 나오는지, 그 기준부터 정해야 이전 논쟁도 같은 자리에서 시작하지 않을까요?"
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "claim": "20일 엑스(X)에 글을 올렸습니다",
+   "url": "https://www.hankyung.com/article/2026122009097",
+   "original": "이 대통령은 20일 엑스(X·옛 트위터)에 글을 올려 한은 임직원들이 지방 이전에 반대하는 배경으로 독립성을 내세우는 데 대해"
+  },
+  {
+   "claim": "한국은행이 대구나 세종에서는 독립적 업무수행이 안 되는 건 아닐 것",
+   "url": "https://www.hankyung.com/article/2026122009097",
+   "original": "한국은행이 대구나 세종에서는 독립적 업무수행이 안 되는 건 아닐 것"
+  },
+  {
+   "claim": "이제 와서 ‘나만 빼고’라고 하면 국민들께서 이상하게 생각하실 것 같다",
+   "url": "https://www.hankyung.com/article/2026122009097",
+   "original": "이제 와서 '나만 빼고'라고 하면 국민들께서 이상하게 생각하실 것 같다"
+  },
+  {
+   "claim": "주요국 중 수도에서 지방으로 중앙은행 본부를 이전한 사례는 없다",
+   "url": "https://biz.heraldcorp.com/article/10884025",
+   "original": "주요국 중 수도에서 지방으로 중앙은행 본부를 이전한 사례는 없다"
+  },
+  {
+   "claim": "본점 건물은 1972년에 완공됐습니다",
+   "url": "https://www.bundesbank.de/en/tasks/topics/bundesbank-central-office-a-symbol-of-the-bank-s-stability-culture-667020",
+   "original": "The foundation stone was laid in 1967, and the building was completed in 1972."
+  },
+  {
+   "claim": "지난 9월 국회의원실에 낸 서면답변",
+   "url": "https://biz.heraldcorp.com/article/10884025",
+   "original": "26일 헤럴드경제가 국회 재정경제기획위원회 소속 이종욱 국민의힘 의원실을 통해 한은에서 받은 서면답변에 따르면"
+  },
+  {
+   "claim": "지난 9월에는 한은 본점을 서울에서 전북으로 바꾸는 한국은행법 개정안이 국회에 발의됐습니다",
+   "url": "https://biz.heraldcorp.com/article/10884025",
+   "original": "전북 전주시에 지역구를 둔 이성윤 더불어민주당 의원은 21일 한은의 주된 사무소 소재지를 서울특별시에서 전북특별자치도로 바꾸는 내용의 ‘한국은행법 일부개정법률안’을 발의했다."
+  },
+  {
+   "claim": "12개 연방준비은행",
+   "url": "https://www.federalreserve.gov/aboutthefed/structure-federal-reserve-system.htm",
+   "original": "12 Federal Reserve Banks around the nation."
+  },
+  {
+   "claim": "투표권을 갖습니다",
+   "url": "https://www.federalreserve.gov/aboutthefed/structure-federal-reserve-system.htm",
+   "original": "the 12 voting members from around the System who serve on the Federal Open Market Committee and help set crucial U.S. monetary policy."
+  },
+  {
+   "claim": "수도권 공공기관 350여 곳",
+   "url": "https://biz.heraldcorp.com/article/10884025",
+   "original": "지난 3일 정부는 수도권 공공기관 350여 곳을 대상으로 한 ‘2차 공공기관 지방이전의 원칙 및 추진방향’을 발표했다."
+  }
+ ]
+}
