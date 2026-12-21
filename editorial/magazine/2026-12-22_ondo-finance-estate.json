@@ -1,0 +1,161 @@
+{
+ "kind": "feature",
+ "series": "매거진",
+ "group": "돈의 상식",
+ "date": "2026-12-22",
+ "slug": "ondo-finance-estate",
+ "radar_origin": "32세에 숨진 ‘1조4700억 자산가’…유언장 한 장 없이 떠나자 벌어진 일",
+ "featured_photo": {
+  "url": "https://images.unsplash.com/photo-1471107340929-a87cd0f5b5f3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDQzMzk2fDB8MXxzZWFyY2h8MXx8ZXN0YXRlJTIwZG9jdW1lbnRzJTIwcGVuJTIwZGVza3xlbnwwfDB8fHwxNzk3ODkwNTgyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "unsplash_id": "xG8IQMqMITM",
+  "credit": "Unsplash / Aaron Burden"
+ },
+ "sources": [
+  {
+   "name": "전자신문",
+   "title": "유언장 없이 세상 떠난 32세 '코인 억만장자'…'1.5조 유산' 받아도 문제, 왜?",
+   "url": "https://www.etnews.com/20261221000281"
+  },
+  {
+   "name": "한국경제",
+   "title": "32세에 요절한 억만장자…1.6조원 남겼는데 유족들 발동동",
+   "url": "https://www.hankyung.com/article/202612211635i"
+  },
+  {
+   "name": "미국 국세청(IRS)",
+   "title": "Instructions for Form 706",
+   "url": "https://www.irs.gov/instructions/i706"
+  },
+  {
+   "name": "코넬대 법학대학원 법률정보원",
+   "title": "intestacy",
+   "url": "https://www.law.cornell.edu/wex/intestacy"
+  },
+  {
+   "name": "언체인드",
+   "title": "Court Says Ondo Founder's Mother Properly Took CEO Role as Estate Faces February Tax Bill",
+   "url": "https://unchainedcrypto.com/court-says-ondo-founders-mother-properly-took-ceo-role-as-estate-faces-february-tax-bill/"
+  }
+ ],
+ "tags": [
+  "온도파이낸스",
+  "상속세",
+  "유언장"
+ ],
+ "ko": {
+  "title": "온도파이낸스의 11억 달러 유산, 받는 순간 줄어드는 이유",
+  "search_phrase": "온도파이낸스",
+  "title_candidates": [
+   "온도파이낸스의 11억 달러 유산, 받는 순간 줄어드는 이유",
+   "온도파이낸스 상속세 5억 달러, 코인으로 낼 수 있을까",
+   "온도파이낸스 창업자는 왜 유언장 한 장을 남기지 못했을까"
+  ],
+  "narrative": [
+   {
+    "heading": "",
+    "body": "유산이 11억 달러인데도 유족이 세금 낼 현금은 모자란 일이 실제로 벌어졌습니다.\n주인공은 암호화폐 기업 온도파이낸스를 세운 32세 창업자입니다.\n재산이 그렇게 많은데 왜 현금이 없을까요, 그리고 이 일은 한국 독자의 상속과 무슨 상관일까요?"
+   },
+   {
+    "heading": "유언장이 없으면 법이 대신 나눕니다",
+    "body": "온도파이낸스 창업자는 미혼에 자녀가 없었고, 서명한 유언장도 남기지 않았습니다.\n전자신문에 따르면 하와이주 법률에 따라 그의 부모가 유산을 절반씩 상속받게 됐습니다.\n미국 코넬대 법학대학원 법률정보원은 유언장 없이 숨지는 상황을 intestacy라고 부르며, 이때는 그 주의 법이 누가 물려받을지 정한다고 설명합니다.\n쉽게 말해 본인의 뜻이 없으면 법이 정한 순서가 대신 답을 냅니다."
+   },
+   {
+    "heading": "11억 달러가 5억 달러 세금이 되는 계산",
+    "body": "한국경제는 법원에 제출된 자료를 인용해, 사망 당시 온도(ONDO) 토큰 가격 44센트를 기준으로 추정 재산이 11억 달러였다고 전했습니다.\n이 금액으로 계산한 연방·주 상속세는 5억 달러를 웃돌 수 있다고 합니다.\n미국 국세청(IRS)의 양식 안내는 일정 요건을 갖추면 사망 6개월 뒤의 가치로 상속재산을 평가할 수 있다고 설명합니다."
+   },
+   {
+    "heading": "값이 떨어져도 세금은 수억 달러입니다",
+    "body": "사망 6개월 뒤 온도 토큰은 28센트로, 사망 당시보다 36%가량 떨어졌습니다.\n낮아진 가격을 적용해도 상속세는 여전히 수억 달러로 추산된다는 것이 한국경제가 전한 내용입니다.\n자산이 줄어도 세금이 함께 사라지지는 않는다는 뜻입니다.\n상속세에서 값을 매기는 시점이 이렇게 중요합니다."
+   },
+   {
+    "heading": "코인을 팔면 가격이 더 내려갑니다",
+    "body": "유산의 상당 부분이 암호화폐에 묶여 있다는 점이 또 다른 문제입니다.\n대량으로 팔면 가격이 더 떨어지고, 부족한 세금을 채우려고 더 많이 팔아야 하는 악순환에 빠질 수 있다는 것이 월스트리트저널의 설명이라고 합니다.\n유족 측 변호인은 납부 기한 연장이나 분할 납부를 검토할 수 있다고 밝혔습니다.\n내년 2월 납부 기한을 12개월 늦추는 방안도 거론됐습니다."
+   },
+   {
+    "heading": "회사 경영권도 유산이었습니다",
+    "body": "그는 회사의 대주주였을 뿐 아니라 최고경영자이자 유일한 이사였는데, 경영권 승계 계획도 명확하지 않았습니다.\n그래서 어머니와 회사 경영진이 주도권을 두고 법정에서 맞붙었습니다.\n12월 18일 델라웨어주 법원은 어머니의 CEO 취임과 이사회 구성이 적법하다고 판단했습니다.\n나머지 재판은 내년 1월로 잡혀 있습니다.\n판결 뒤 유족 측 변호인 제프리 스타인펠드는 월스트리트저널에 이렇게 말했고, 가상자산 매체 언체인드가 이를 옮겼습니다.\n“캐슬린은 온도의 헌신적인 팀이 회사의 기세를 이어 갈 것이라고 전적으로 믿습니다.”\n법정 다툼 한복판에서도 유족은 경영진에 대한 신뢰를 앞세웠습니다."
+   },
+   {
+    "heading": "내 자산은 현금으로 바꿀 수 있을까",
+    "body": "이 이야기가 말하는 것은 큰 재산 자체가 아니라 상속 때 필요한 세 가지의 부재입니다 — 뜻을 적은 문서, 넘겨받을 사람, 세금을 낼 현금.\n자산의 대부분이 쉽게 팔리지 않거나 값이 크게 흔들리는 것이라면 상속 시점의 가치와 납부할 세금 사이가 벌어질 수 있습니다.\n여러분의 자산은 세금을 내야 하는 날 현금이 될 수 있나요, 아니면 팔수록 값이 내려가는 쪽에 가깝나요?"
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "claim": "11억 달러",
+   "url": "https://www.hankyung.com/article/202612211635i",
+   "original": "그가 남긴 재산은 11억달러(약 1조6000억원)."
+  },
+  {
+   "claim": "32세",
+   "url": "https://www.hankyung.com/article/202612211635i",
+   "original": "32세에 억만장자 반열에 오른 미국의 암호화폐 기업 창업자가 돌연 세상을 떠났다."
+  },
+  {
+   "claim": "하와이주 법률에 따라 그의 부모가 유산을 절반씩 상속받게 됐습니다",
+   "url": "https://www.etnews.com/20261221000281",
+   "original": "하와이주 법률에 따라 그의 부모가 유산을 절반씩 상속받게 됐으며"
+  },
+  {
+   "claim": "intestacy",
+   "url": "https://www.law.cornell.edu/wex/intestacy",
+   "original": "Intestacy is the state of dying without a will"
+  },
+  {
+   "claim": "추정 재산이 11억 달러였다고",
+   "url": "https://www.hankyung.com/article/202612211635i",
+   "original": "클린턴과 첸이 지난 9월 법원에 제출한 자료에 따르면 올먼의 사망 당시 추정 재산은 11억달러였다."
+  },
+  {
+   "claim": "44센트",
+   "url": "https://www.hankyung.com/article/202612211635i",
+   "original": "당시 온도(ONDO) 토큰 가격인 개당 44센트를 기준으로 산출한 금액이다."
+  },
+  {
+   "claim": "5억 달러를 웃돌 수 있다고",
+   "url": "https://www.hankyung.com/article/202612211635i",
+   "original": "연방정부와 주정부 상속세는 5억달러(약 7300억원)를 웃돌 수 있다."
+  },
+  {
+   "claim": "사망 6개월 뒤의 가치로 상속재산을 평가할 수 있다고",
+   "url": "https://www.irs.gov/instructions/i706",
+   "original": "Any property not distributed, sold, exchanged, or otherwise disposed of within the 6-month period is valued as of 6 months after the date of the decedent’s death."
+  },
+  {
+   "claim": "28센트로, 사망 당시보다 36%가량 떨어졌습니다",
+   "url": "https://www.hankyung.com/article/202612211635i",
+   "original": "이 시점에 온도 토큰 가격은 28센트로 사망 당시보다 36%가량 떨어졌다."
+  },
+  {
+   "claim": "수억 달러로 추산된다는",
+   "url": "https://www.hankyung.com/article/202612211635i",
+   "original": "낮아진 가격을 적용하더라도 상속세는 여전히 수억달러에 달할 것으로 추산된다."
+  },
+  {
+   "claim": "월스트리트저널의 설명이라고 합니다",
+   "url": "https://www.hankyung.com/article/202612211635i",
+   "original": "코인을 내다 팔수록 가격이 떨어지고, 부족한 세금을 마련하기 위해 더 많은 코인을 팔아야 하는 악순환에 빠질 수 있다는 게 WSJ의 설명이다."
+  },
+  {
+   "claim": "12개월",
+   "url": "https://www.etnews.com/20261221000281",
+   "original": "캐슬린 측 변호인은 내년 2월로 예정된 상속세 납부 기한을 12개월 연장하거나 분할 납부하는 방안을 검토할 수 있다고 밝혔다."
+  },
+  {
+   "claim": "12월 18일 델라웨어주 법원은 어머니의 CEO 취임과 이사회 구성이 적법하다고 판단했습니다",
+   "url": "https://www.etnews.com/20261221000281",
+   "original": "지난 18일 법원은 캐슬린의 CEO 취임과 이사회 구성 절차가 적법했다고 판단했으며"
+  },
+  {
+   "claim": "내년 1월",
+   "url": "https://www.etnews.com/20261221000281",
+   "original": "나머지 분쟁에 대한 재판은 내년 1월 진행될 예정이다."
+  },
+  {
+   "claim": "캐슬린은 온도의 헌신적인 팀이 회사의 기세를 이어 갈 것이라고 전적으로 믿습니다",
+   "url": "https://unchainedcrypto.com/court-says-ondo-founders-mother-properly-took-ceo-role-as-estate-faces-february-tax-bill/",
+   "original": "Kathy has full faith in the ability of Ondo’s dedicated team to continue the company’s momentum."
+  }
+ ]
+}
