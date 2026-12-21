@@ -552,7 +552,8 @@
         "daum",
         "krx"
       ],
-      "data_source": "KRX regular-session close (daum + krx)"
+      "data_source": "KRX regular-session close (daum + krx)",
+      "history_source": "Yahoo daily close (KRX regular session; Daum unavailable)"
     },
     "000660": {
       "ticker": "000660",
@@ -725,7 +726,8 @@
         "daum",
         "krx"
       ],
-      "data_source": "KRX regular-session close (daum + krx)"
+      "data_source": "KRX regular-session close (daum + krx)",
+      "history_source": "Yahoo daily close (KRX regular session; Daum unavailable)"
     },
     "009150": {
       "ticker": "009150",
@@ -898,7 +900,8 @@
         "daum",
         "krx"
       ],
-      "data_source": "KRX regular-session close (daum + krx)"
+      "data_source": "KRX regular-session close (daum + krx)",
+      "history_source": "Yahoo daily close (KRX regular session; Daum unavailable)"
     },
     "042700": {
       "ticker": "042700",
@@ -1071,7 +1074,8 @@
         "daum",
         "krx"
       ],
-      "data_source": "KRX regular-session close (daum + krx)"
+      "data_source": "KRX regular-session close (daum + krx)",
+      "history_source": "Yahoo daily close (KRX regular session; Daum unavailable)"
     },
     "105560": {
       "ticker": "105560",
@@ -1244,7 +1248,8 @@
         "daum",
         "krx"
       ],
-      "data_source": "KRX regular-session close (daum + krx)"
+      "data_source": "KRX regular-session close (daum + krx)",
+      "history_source": "Yahoo daily close (KRX regular session; Daum unavailable)"
     },
     "055550": {
       "ticker": "055550",
@@ -1417,7 +1422,8 @@
         "daum",
         "krx"
       ],
-      "data_source": "KRX regular-session close (daum + krx)"
+      "data_source": "KRX regular-session close (daum + krx)",
+      "history_source": "Yahoo daily close (KRX regular session; Daum unavailable)"
     },
     "032830": {
       "ticker": "032830",
@@ -1590,7 +1596,8 @@
         "daum",
         "krx"
       ],
-      "data_source": "KRX regular-session close (daum + krx)"
+      "data_source": "KRX regular-session close (daum + krx)",
+      "history_source": "Yahoo daily close (KRX regular session; Daum unavailable)"
     },
     "005380": {
       "ticker": "005380",
@@ -1763,7 +1770,8 @@
         "daum",
         "krx"
       ],
-      "data_source": "KRX regular-session close (daum + krx)"
+      "data_source": "KRX regular-session close (daum + krx)",
+      "history_source": "Yahoo daily close (KRX regular session; Daum unavailable)"
     },
     "000270": {
       "ticker": "000270",
@@ -1936,7 +1944,8 @@
         "daum",
         "krx"
       ],
-      "data_source": "KRX regular-session close (daum + krx)"
+      "data_source": "KRX regular-session close (daum + krx)",
+      "history_source": "Yahoo daily close (KRX regular session; Daum unavailable)"
     },
     "329180": {
       "ticker": "329180",
@@ -2109,7 +2118,8 @@
         "daum",
         "krx"
       ],
-      "data_source": "KRX regular-session close (daum + krx)"
+      "data_source": "KRX regular-session close (daum + krx)",
+      "history_source": "Yahoo daily close (KRX regular session; Daum unavailable)"
     },
     "012450": {
       "ticker": "012450",
@@ -2282,7 +2292,8 @@
         "daum",
         "krx"
       ],
-      "data_source": "KRX regular-session close (daum + krx)"
+      "data_source": "KRX regular-session close (daum + krx)",
+      "history_source": "Yahoo daily close (KRX regular session; Daum unavailable)"
     },
     "034020": {
       "ticker": "034020",
@@ -2455,7 +2466,8 @@
         "daum",
         "krx"
       ],
-      "data_source": "KRX regular-session close (daum + krx)"
+      "data_source": "KRX regular-session close (daum + krx)",
+      "history_source": "Yahoo daily close (KRX regular session; Daum unavailable)"
     },
     "373220": {
       "ticker": "373220",
@@ -2628,7 +2640,8 @@
         "daum",
         "krx"
       ],
-      "data_source": "KRX regular-session close (daum + krx)"
+      "data_source": "KRX regular-session close (daum + krx)",
+      "history_source": "Yahoo daily close (KRX regular session; Daum unavailable)"
     },
     "247540": {
       "ticker": "247540",
@@ -2801,7 +2814,8 @@
         "daum",
         "krx"
       ],
-      "data_source": "KRX regular-session close (daum + krx)"
+      "data_source": "KRX regular-session close (daum + krx)",
+      "history_source": "Committed KRX closes (our price files + 15:53 exchange closes; Daum and Yahoo unavailable)"
     },
     "207940": {
       "ticker": "207940",
@@ -2974,7 +2988,8 @@
         "daum",
         "krx"
       ],
-      "data_source": "KRX regular-session close (daum + krx)"
+      "data_source": "KRX regular-session close (daum + krx)",
+      "history_source": "Committed KRX closes (our price files + 15:53 exchange closes; Daum and Yahoo unavailable)"
     },
     "196170": {
       "ticker": "196170",
@@ -3147,7 +3162,8 @@
         "daum",
         "krx"
       ],
-      "data_source": "KRX regular-session close (daum + krx)"
+      "data_source": "KRX regular-session close (daum + krx)",
+      "history_source": "Committed KRX closes (our price files + 15:53 exchange closes; Daum and Yahoo unavailable)"
     },
     "068270": {
       "ticker": "068270",
@@ -3320,7 +3336,8 @@
         "daum",
         "krx"
       ],
-      "data_source": "KRX regular-session close (daum + krx)"
+      "data_source": "KRX regular-session close (daum + krx)",
+      "history_source": "Yahoo daily close (KRX regular session; Daum unavailable)"
     },
     "035420": {
       "ticker": "035420",
@@ -3493,7 +3510,8 @@
         "daum",
         "krx"
       ],
-      "data_source": "KRX regular-session close (daum + krx)"
+      "data_source": "KRX regular-session close (daum + krx)",
+      "history_source": "Yahoo daily close (KRX regular session; Daum unavailable)"
     },
     "035720": {
       "ticker": "035720",
@@ -3666,7 +3684,8 @@
         "daum",
         "krx"
       ],
-      "data_source": "KRX regular-session close (daum + krx)"
+      "data_source": "KRX regular-session close (daum + krx)",
+      "history_source": "Yahoo daily close (KRX regular session; Daum unavailable)"
     },
     "278470": {
       "ticker": "278470",
@@ -3839,7 +3858,8 @@
         "daum",
         "krx"
       ],
-      "data_source": "KRX regular-session close (daum + krx)"
+      "data_source": "KRX regular-session close (daum + krx)",
+      "history_source": "Yahoo daily close (KRX regular session; Daum unavailable)"
     },
     "277810": {
       "ticker": "277810",
@@ -4012,7 +4032,8 @@
         "daum",
         "krx"
       ],
-      "data_source": "KRX regular-session close (daum + krx)"
+      "data_source": "KRX regular-session close (daum + krx)",
+      "history_source": "Yahoo daily close (KRX regular session; Daum unavailable)"
     },
     "053800": {
       "ticker": "053800",
@@ -4185,7 +4206,8 @@
         "daum",
         "krx"
       ],
-      "data_source": "KRX regular-session close (daum + krx)"
+      "data_source": "KRX regular-session close (daum + krx)",
+      "history_source": "Yahoo daily close (KRX regular session; Daum unavailable)"
     },
     "012330": {
       "ticker": "012330",
@@ -4358,7 +4380,8 @@
         "daum",
         "krx"
       ],
-      "data_source": "KRX regular-session close (daum + krx)"
+      "data_source": "KRX regular-session close (daum + krx)",
+      "history_source": "Yahoo daily close (KRX regular session; Daum unavailable)"
     },
     "064400": {
       "ticker": "064400",
@@ -4531,7 +4554,8 @@
         "daum",
         "krx"
       ],
-      "data_source": "KRX regular-session close (daum + krx)"
+      "data_source": "KRX regular-session close (daum + krx)",
+      "history_source": "Yahoo daily close (KRX regular session; Daum unavailable)"
     },
     "018260": {
       "ticker": "018260",
@@ -4704,7 +4728,8 @@
         "daum",
         "krx"
       ],
-      "data_source": "KRX regular-session close (daum + krx)"
+      "data_source": "KRX regular-session close (daum + krx)",
+      "history_source": "Yahoo daily close (KRX regular session; Daum unavailable)"
     },
     "402340": {
       "ticker": "402340",
@@ -4877,7 +4902,8 @@
         "daum",
         "krx"
       ],
-      "data_source": "KRX regular-session close (daum + krx)"
+      "data_source": "KRX regular-session close (daum + krx)",
+      "history_source": "Yahoo daily close (KRX regular session; Daum unavailable)"
     },
     "066570": {
       "ticker": "066570",
@@ -5050,7 +5076,8 @@
         "daum",
         "krx"
       ],
-      "data_source": "KRX regular-session close (daum + krx)"
+      "data_source": "KRX regular-session close (daum + krx)",
+      "history_source": "Yahoo daily close (KRX regular session; Daum unavailable)"
     }
   },
   "trading_date": "2026-12-21",
