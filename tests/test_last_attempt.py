@@ -27,9 +27,21 @@ class LastAttemptTest(unittest.TestCase):
 
     def test_market_brief_retries_within_the_same_market(self):
         self.assertEqual(la.next_attempt("market_brief.yml", {"market": "us"}, at(self.MON, "22:22")), at(self.MON, "22:27"))
-        self.assertIsNone(la.next_attempt("market_brief.yml", {"market": "us"}, at(self.MON, "22:36")))
+        self.assertIsNone(la.next_attempt("market_brief.yml", {"market": "us"}, at(self.MON, "22:52")))   # 맥 07:50도 지난 뒤
         self.assertEqual(la.next_attempt("market_brief.yml", {"market": "kr", "late_close_only": "false"}, at(self.MON, "07:28")),
                          at(self.MON, "07:34"))
+
+    def test_us_last_runner_failure_waits_for_the_mac_fallback(self):
+        """07:34 깃허브 마지막 시도가 실패해도 07:50 맥 대신 수집이 남았다 — ❌를 미룬다(2026-12-21). 토요일 아침(UTC 금)도."""
+        self.assertEqual(la.next_attempt("market_brief.yml", {"market": "us"}, at(self.MON, "22:36")), at(self.MON, "22:50"))
+        self.assertEqual(la.next_attempt("market_brief.yml", {"market": "us"}, at("2026-12-18", "22:36")), at("2026-12-18", "22:50"))
+        self.assertIsNone(la.next_attempt("market_brief.yml", {"market": "us"}, at("2026-12-19", "22:36")))   # 토요일 UTC — 맥도 안 돈다
+        self.assertIsNone(la.next_attempt("market_brief.yml", {"market": "kr", "late_close_only": "false"}, at(self.MON, "07:36")))
+
+    def test_mac_fallback_time_matches_the_launchd_job_in_ops(self):
+        ops = (ROOT / "docs" / "ops.md").read_text(encoding="utf-8")
+        self.assertIn("kr.it.fermata.usfallback`, 화~토 07:50", ops)
+        self.assertEqual(la.MAC_ATTEMPTS[0]["utc"], ["22:50"])
 
     def test_late_close_presses_do_not_count_as_a_retry_for_the_normal_close(self):
         """16:50·16:57·17:04 누름은 수능일에만 일한다 — 16:34 한국장 실패를 그 누름이 메워 주지 않으니 ❌를 미루지 않는다."""

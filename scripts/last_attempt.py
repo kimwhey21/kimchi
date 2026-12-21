@@ -23,6 +23,12 @@ ROOT = Path(__file__).resolve().parents[1]
 JOBS = ROOT / "cloudflare" / "backup_cron" / "jobs.json"
 LOOKAHEAD = 90   # 분 — 재시도 간격(7분·45분·50분)보다 넉넉하고, 다음 날 아침 실행(13시간 뒤)은 넘지 않는다
 
+# Cloudflare 표 밖의 시도 — 이 맥의 launchd 작업(2026-12-21). 깃허브 러너가 api.nasdaq.com에 닿지 않는 날이 이어져
+# (12/18·12/19 아침 세 번 모두 시간 초과) 07:34 실패마다 ❌가 갔지만, 07:50에 맥(`~/.market-brief-naver/us_fallback.py`,
+# `kr.it.fermata.usfallback`, 화~토 KST = 월~금 UTC)이 같은 수집을 대신 해 12/19는 30/30으로 메웠다. 맥도 실패하면 맥이
+# 직접 알리고, 맥이 꺼져 있으면 08:10 결과물 감시가 '미국장 시세'(마감 08:00) 빠짐을 알린다. 시각을 바꾸면 docs/ops.md·plist도 같이.
+MAC_ATTEMPTS = ({"workflow": "market_brief.yml", "inputs": {"market": "us"}, "days": "1-5", "utc": ["22:50"]},)
+
 
 def _days(mask: str) -> set[int]:
     """cron 요일(0=일요일) '1-5'·'0-5'·'5,6' → 집합."""
@@ -38,7 +44,7 @@ def next_attempt(workflow: str, inputs: dict[str, str], now: dt.datetime, jobs: 
     jobs = jobs if jobs is not None else json.loads(JOBS.read_text(encoding="utf-8"))
     mine = {k: v for k, v in inputs.items() if v not in ("", "false", None) and k != "retry"}
     best = None
-    for job in jobs.get("direct", []):
+    for job in [*jobs.get("direct", []), *MAC_ATTEMPTS]:
         if job["workflow"] != workflow:
             continue
         theirs = {k: v for k, v in (job.get("inputs") or {}).items() if k != "retry"}
