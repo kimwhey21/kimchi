@@ -1,8 +1,8 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "window": "3개월",
- "total_clicks": 7,
- "total_impressions": 1060,
+ "total_clicks": 5,
+ "total_impressions": 935,
  "queries": [
   {
    "query": "kospi vs kosdaq",
@@ -10,20 +10,6 @@
    "impressions": 15,
    "ctr": 6.7,
    "position": 5.6
-  },
-  {
-   "query": "krx 애프터마켓 거래대금 1조 붕괴 원인과 대체거래소 비교",
-   "clicks": 0,
-   "impressions": 8,
-   "ctr": 0.0,
-   "position": 1.2
-  },
-  {
-   "query": "kospi trading hours",
-   "clicks": 0,
-   "impressions": 6,
-   "ctr": 0.0,
-   "position": 65.3
   },
   {
    "query": "kosdaq vs kospi",
@@ -47,11 +33,11 @@
    "position": 2.8
   },
   {
-   "query": "krx kospi 200 index methodology",
+   "query": "kospi trading hours",
    "clicks": 0,
    "impressions": 3,
    "ctr": 0.0,
-   "position": 5.7
+   "position": 65.7
   },
   {
    "query": "difference between kospi and kosdaq",
@@ -68,11 +54,11 @@
    "position": 3.0
   },
   {
-   "query": "kospi200 kosdaq150 2026 year end target forecast",
+   "query": "krx kospi 200 index methodology",
    "clicks": 0,
    "impressions": 2,
    "ctr": 0.0,
-   "position": 5.0
+   "position": 4.5
   },
   {
    "query": "dart korean",
@@ -152,13 +138,6 @@
    "position": 2.0
   },
   {
-   "query": "比例大概多少",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0.0,
-   "position": 2.0
-  },
-  {
    "query": "모두 정리해줘",
    "clicks": 0,
    "impressions": 1,
@@ -174,6 +153,13 @@
   },
   {
    "query": "ist die liste vollständig?",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0.0,
+   "position": 5.0
+  },
+  {
+   "query": "kospi200 kosdaq150 2026 year end target forecast",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0.0,
@@ -199,13 +185,6 @@
    "impressions": 1,
    "ctr": 0.0,
    "position": 7.0
-  },
-  {
-   "query": "\"kospi\" \"september 18, 2026\"",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0.0,
-   "position": 10.0
   },
   {
    "query": "krx kospi 차이 200",
@@ -264,46 +243,11 @@
    "position": 37.0
   },
   {
-   "query": "krx regular trading hours 09:00 15:30 official",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0.0,
-   "position": 39.0
-  },
-  {
-   "query": "krx regular trading hours 09:00 15:30",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0.0,
-   "position": 40.0
-  },
-  {
    "query": "how to buy korean stocks",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0.0,
    "position": 42.0
-  },
-  {
-   "query": "korea stock settlement cycle t+2 2026 krx 결제일 t+2",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0.0,
-   "position": 47.0
-  },
-  {
-   "query": "etf kospi",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0.0,
-   "position": 56.0
-  },
-  {
-   "query": "krx trading calendar 2026",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0.0,
-   "position": 59.0
   },
   {
    "query": "korea stock market holidays",
@@ -318,13 +262,6 @@
    "impressions": 1,
    "ctr": 0.0,
    "position": 62.0
-  },
-  {
-   "query": "korea exchange trading hours",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0.0,
-   "position": 63.0
   },
   {
    "query": "korean stock market open time",
