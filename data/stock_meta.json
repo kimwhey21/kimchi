@@ -21678,10 +21678,14 @@
 "web": "www.goodymt.com"
 },
 "273940": {
-"corp": null,
-"en": "",
-"name": "",
-"pref": false
+"corp": "01135039",
+"en": "DestinPower Inc.",
+"founded": "2012",
+"industry": "Electrical equipment",
+"ksic": "2811",
+"name": "DestinPower",
+"pref": false,
+"web": "www.destinpower.com"
 },
 "274090": {
 "corp": "01158553",
