@@ -1,0 +1,177 @@
+{
+ "kind": "feature",
+ "series": "매거진",
+ "group": "기업과 기술",
+ "date": "2026-12-22",
+ "slug": "badminton-robot-yulong-shi-yuqi",
+ "radar_origin": "구글뉴스 주요 기사: [영상] 배드민턴판 '알파고 쇼크'…AI 로봇, 세계 챔피언 21-4 완파 - 지디넷코리아",
+ "featured_photo": {
+  "url": "https://images.unsplash.com/photo-1626721105368-a69248e93b32?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDQzMzk2fDB8MXxzZWFyY2h8Mnx8YmFkbWludG9uJTIwY291cnR8ZW58MHwwfHx8MTc5NzkzMzg3Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+  "unsplash_id": "VePgmkq3hHI",
+  "credit": "Unsplash"
+ },
+ "sources": [
+  {
+   "name": "오피스차이",
+   "title": "Chinese AI Robot Beats Badminton World Champion Shi Yuqi 21-4 In First Game Before Losing",
+   "url": "https://officechai.com/ai/chinese-ai-robot-beats-badminton-world-champion-shi-yuqi-21-4-in-first-game-before-losing/"
+  },
+  {
+   "name": "디지털투데이",
+   "title": "China AI badminton robot beats former world champion 21-4 in first game",
+   "url": "https://www.digitaltoday.co.kr/en/view/142446/china-ai-badminton-robot-yulong-one-beats-former-world-champion-21-4"
+  },
+  {
+   "name": "구글 딥마인드",
+   "title": "Achieving Human Level Competitive Robot Table Tennis (arXiv)",
+   "url": "https://arxiv.org/abs/2408.03906"
+  },
+  {
+   "name": "소니 AI",
+   "title": "Inside Project Ace",
+   "url": "https://ai.sony/blog/inside-project-ace-discover-the-robot-athlete-that-competes-with-professional-table-tennis-players"
+  },
+  {
+   "name": "네이처",
+   "title": "Nature press release: Sony AI table tennis robot",
+   "url": "https://www.natureasia.com/en/info/press-releases/detail/9310"
+  }
+ ],
+ "tags": [
+  "배드민턴로봇",
+  "위룽1호",
+  "시위치",
+  "피지컬AI"
+ ],
+ "ko": {
+  "title": "배드민턴 로봇은 왜 21대 4로 이기고 역전당했을까",
+  "title_candidates": [
+   "배드민턴 로봇은 왜 21대 4로 이기고 역전당했을까",
+   "배드민턴 로봇이 챔피언에게 역전당한 이유는 따로 있다",
+   "배드민턴 로봇에 4점만 낸 날, 챔피언이 찾은 빈틈은?"
+  ],
+  "search_phrase": "배드민턴 로봇",
+  "narrative": [
+   {
+    "heading": "",
+    "body": "세계선수권을 차지했던 선수가 한 게임에서 4점밖에 얻지 못했습니다.\n상대는 사람이 아니라 바퀴 달린 배드민턴 로봇이었습니다.\n그런데 같은 선수가 남은 두 게임을 따내 경기는 뒤집혔습니다.\n로봇은 무엇 때문에 이겼고, 왜 다음 게임부터는 졌을까요?"
+   },
+   {
+    "heading": "4점에 묶인 첫 게임",
+    "body": "주인공은 2025년 남자 단식 세계선수권 우승자 시위치(Shi Yuqi)입니다.\n12월 19일 중국 난징 둥난대학 체육관에서 로봇 ‘위룽 1호(Yulong One)’와 시범 경기를 했습니다.\nIT 매체 오피스차이(OfficeChai)가 전한 첫 게임 점수는 21대 4였습니다.\n시위치는 속임 동작과 변형 타법, 한 박자 늦춰 치기를 모두 써 봤습니다.\n로봇은 어느 것에도 넘어가지 않았습니다. 지치지도 않고, 약한 백핸드 쪽도 없었습니다.\n“압박감이 너무 컸다.”"
+   },
+   {
+    "heading": "사람 모양이 아닌 이유",
+    "body": "위룽 1호는 팔다리를 가진 휴머노이드가 아닙니다.\n바퀴 달린 받침대에 관절 팔을 얹고, 팔 끝에 라켓을 단 꼴입니다.\n만든 곳은 중국 저장성의 스타트업 선전카이둥(SCKD)입니다.\n회사 설명으로는 날아오는 셔틀콕을 약 0.5밀리초 만에 알아보고, 라켓을 초속 30m까지 휘두릅니다.\n이 숫자는 회사가 밝힌 값이라는 점은 감안해야 합니다."
+   },
+   {
+    "heading": "챔피언은 두 번째 게임을 다르게 쳤습니다",
+    "body": "두 번째 게임부터 시위치는 안정감 겨루기를 그만뒀습니다.\n속도를 바꾸고, 코스를 섞고, 네트 앞 플레이를 늘렸습니다.\n이 게임은 21대 13으로 가져왔고, 마지막 게임은 23대 21이었습니다.\n찾아낸 빈틈은 로봇 팔을 휘두르는 데 걸리는 시간이었습니다.\n“셔틀콕이 너무 빠르면 반응하지 못할 수도 있다. 팔을 휘두르는 데 여전히 시간이 걸리기 때문이다.”\n땀을 닦으려고 멈춘 동작에 로봇이 속은 일도 있었다고 합니다."
+   },
+   {
+    "heading": "역전을 그대로 믿기 어려운 대목",
+    "body": "다만 디지털투데이가 옮긴 시위치의 말에는 다른 설명도 있습니다.\n“그 뒤에는 내 체면을 살려 주려고 난도를 조금 낮춘 것 같았다.”\n웃으며 한 말이고, 회사가 실제로 난도를 낮췄는지는 확인되지 않았습니다.\n게다가 세 게임 모두 서브는 시위치만 넣었습니다.\n그러니 이 2대 1을 정식 경기의 승패처럼 읽기는 어렵습니다."
+   },
+   {
+    "heading": "탁구 로봇은 어디까지 왔을까",
+    "body": "라켓 종목에서 로봇이 사람에게 도전한 일은 처음이 아닙니다.\n2024년 구글 딥마인드 연구진은 탁구 로봇이 29경기 중 13경기를 이겼다고 논문으로 밝혔습니다.\n초급자는 모두 이겼지만, 가장 실력 있는 상대에게는 전부 졌습니다.\n올해 학술지 네이처에 실린 소니 AI의 탁구 로봇 ‘에이스(Ace)’는 한 걸음 더 갔습니다.\n선수급 상대 다섯 경기에서 세 번 이겼고, 프로 선수 두 명에게는 졌습니다.\n소니 AI는 에이스의 반응 지연이 20.2밀리초라고 설명합니다. 사람 선수는 약 230밀리초입니다."
+   },
+   {
+    "heading": "다음에 볼 것은 코트 밖",
+    "body": "선전카이둥은 배드민턴이 최종 목표가 아니라고 말합니다.\n가볍고 갑자기 느려지는 셔틀콕을 쫓는 기술은 택배 분류나 창고 자동화와 맞닿아 있기 때문입니다.\n그래서 눈여겨볼 것은 점수보다, 난도를 고정하고 양쪽이 서브를 넣는 조건에서도 결과가 같은지입니다.\n여러분이 상대라면, 첫 게임의 로봇과 둘째 게임의 로봇 중 어느 쪽이 진짜 실력이라고 보시겠습니까?"
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "claim": "4점밖에 얻지 못했습니다",
+   "url": "https://officechai.com/ai/chinese-ai-robot-beats-badminton-world-champion-shi-yuqi-21-4-in-first-game-before-losing/",
+   "original": "Shi was held to four points."
+  },
+  {
+   "claim": "2025년 남자 단식 세계선수권 우승자 시위치",
+   "url": "https://www.digitaltoday.co.kr/en/view/142446/china-ai-badminton-robot-yulong-one-beats-former-world-champion-21-4",
+   "original": "the 2025 men’s singles world champion, lost the first game"
+  },
+  {
+   "claim": "12월 19일 중국 난징",
+   "url": "https://officechai.com/ai/chinese-ai-robot-beats-badminton-world-champion-shi-yuqi-21-4-in-first-game-before-losing/",
+   "original": "On December 19, Chinese badminton star Shi Yuqi"
+  },
+  {
+   "claim": "둥난대학 체육관",
+   "url": "https://officechai.com/ai/chinese-ai-robot-beats-badminton-world-champion-shi-yuqi-21-4-in-first-game-before-losing/",
+   "original": "The match was played at the gymnasium on Southeast University’s Jiulonghu campus in Nanjing."
+  },
+  {
+   "claim": "‘위룽 1호(Yulong One)’",
+   "url": "https://officechai.com/ai/chinese-ai-robot-beats-badminton-world-champion-shi-yuqi-21-4-in-first-game-before-losing/",
+   "original": "an AI-powered badminton robot called “Yulong-1”"
+  },
+  {
+   "claim": "21대 4였습니다",
+   "url": "https://officechai.com/ai/chinese-ai-robot-beats-badminton-world-champion-shi-yuqi-21-4-in-first-game-before-losing/",
+   "original": "The robot crushed him 21-4 in the first game."
+  },
+  {
+   "claim": "압박감이 너무 컸다",
+   "url": "https://officechai.com/ai/chinese-ai-robot-beats-badminton-world-champion-shi-yuqi-21-4-in-first-game-before-losing/",
+   "original": "“The pressure was too much,” Shi said afterwards."
+  },
+  {
+   "claim": "약 0.5밀리초",
+   "url": "https://officechai.com/ai/chinese-ai-robot-beats-badminton-world-champion-shi-yuqi-21-4-in-first-game-before-losing/",
+   "original": "can pick up an incoming shuttle in about 0.5 milliseconds and swing its racket at up to 30 metres per second"
+  },
+  {
+   "claim": "21대 13으로 가져왔고",
+   "url": "https://www.digitaltoday.co.kr/en/view/142446/china-ai-badminton-robot-yulong-one-beats-former-world-champion-21-4",
+   "original": "hit back 21-13 in the second and won the final game 23-21"
+  },
+  {
+   "claim": "셔틀콕이 너무 빠르면",
+   "url": "https://officechai.com/ai/chinese-ai-robot-beats-badminton-world-champion-shi-yuqi-21-4-in-first-game-before-losing/",
+   "original": "“If the shuttle is too fast, it might not be able to react, because its arm still takes time to swing,”"
+  },
+  {
+   "claim": "난도를 조금 낮춘 것 같았다",
+   "url": "https://www.digitaltoday.co.kr/en/view/142446/china-ai-badminton-robot-yulong-one-beats-former-world-champion-21-4",
+   "original": "After that, it seemed to lower the difficulty a bit to let me save face."
+  },
+  {
+   "claim": "서브는 시위치만 넣었습니다",
+   "url": "https://www.digitaltoday.co.kr/en/view/142446/china-ai-badminton-robot-yulong-one-beats-former-world-champion-21-4",
+   "original": "Shi was the only player to serve in all three games."
+  },
+  {
+   "claim": "2대 1을 정식 경기",
+   "url": "https://www.digitaltoday.co.kr/en/view/142446/china-ai-badminton-robot-yulong-one-beats-former-world-champion-21-4",
+   "original": "to finish with a 2-1 match victory"
+  },
+  {
+   "claim": "29경기 중 13경기",
+   "url": "https://arxiv.org/abs/2408.03906",
+   "original": "Policy performance was assessed through 29 robot vs. human matches of which the robot won 45% (13/29)."
+  },
+  {
+   "claim": "다섯 경기에서 세 번",
+   "url": "https://www.natureasia.com/en/info/press-releases/detail/9310",
+   "original": "Ace won three out of its five matches against elite players, but lost both matches against professional players"
+  },
+  {
+   "claim": "약 230밀리초",
+   "url": "https://ai.sony/blog/inside-project-ace-discover-the-robot-athlete-that-competes-with-professional-table-tennis-players",
+   "original": "compared to roughly 230 milliseconds for elite human players."
+  },
+  {
+   "claim": "휴머노이드가 아닙니다",
+   "url": "https://officechai.com/ai/chinese-ai-robot-beats-badminton-world-champion-shi-yuqi-21-4-in-first-game-before-losing/",
+   "original": "Yulong-1 isn’t a humanoid."
+  },
+  {
+   "claim": "20.2밀리초",
+   "url": "https://ai.sony/blog/inside-project-ace-discover-the-robot-athlete-that-competes-with-professional-table-tennis-players",
+   "original": "With an end-to-end latency of 20.2 milliseconds—compared to roughly 230 milliseconds for elite human players."
+  }
+ ]
+}
