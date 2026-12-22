@@ -1,18 +1,18 @@
 {
  "beats": {
-  "bench_nightly": "2026-12-21T23:10:27+09:00",
+  "bench_nightly": "2026-12-22T23:10:27+09:00",
   "blogger_sync": "2026-10-06T23:08:20+09:00",
-  "daily_summary": "2026-12-21T22:32:07+09:00",
+  "daily_summary": "2026-12-22T22:32:13+09:00",
   "expose_weekly": "2026-10-05T08:37:00+09:00",
   "gsc_daily_index": "2026-10-06T15:16:52+09:00",
-  "gsc_queries": "2026-12-21T10:30:24+09:00",
-  "naver_sync": "2026-12-21T23:17:37+09:00",
+  "gsc_queries": "2026-12-22T10:30:20+09:00",
+  "naver_sync": "2026-12-22T23:17:19+09:00",
   "search_snapshot": "2026-12-20T22:02:07+09:00",
   "threads_refresh": "2026-12-20T21:30:02+09:00"
  },
- "generated_at": "2026-12-21T23:22:04+09:00",
+ "generated_at": "2026-12-22T23:22:00+09:00",
  "krx_holidays": {
-  "checked": "2026-12-21T23:22:05+09:00",
+  "checked": "2026-12-22T23:22:00+09:00",
   "years": {
    "2026": {
     "2026-01-01": "신정",
@@ -58,7 +58,7 @@
   "blogger_today": 0,
   "fermata49_paused": null,
   "naver_blocked_today": 0,
-  "naver_today": 5
+  "naver_today": 6
  },
  "worker_ok": true
 }
