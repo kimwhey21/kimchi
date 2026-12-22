@@ -553,7 +553,10 @@
         "krx"
       ],
       "data_source": "KRX regular-session close (daum + krx)",
-      "history_source": "Yahoo daily close (KRX regular session; Daum unavailable)"
+      "history_source": "Yahoo daily close (KRX regular session; Daum unavailable)",
+      "foreign_net": -1806888,
+      "institution_net": 3037842,
+      "foreign_ratio": 45.59
     },
     "000660": {
       "ticker": "000660",
@@ -727,7 +730,10 @@
         "krx"
       ],
       "data_source": "KRX regular-session close (daum + krx)",
-      "history_source": "Yahoo daily close (KRX regular session; Daum unavailable)"
+      "history_source": "Yahoo daily close (KRX regular session; Daum unavailable)",
+      "foreign_net": -70686,
+      "institution_net": 266137,
+      "foreign_ratio": 49.06
     },
     "009150": {
       "ticker": "009150",
@@ -901,7 +907,10 @@
         "krx"
       ],
       "data_source": "KRX regular-session close (daum + krx)",
-      "history_source": "Yahoo daily close (KRX regular session; Daum unavailable)"
+      "history_source": "Yahoo daily close (KRX regular session; Daum unavailable)",
+      "foreign_net": 25719,
+      "institution_net": 46305,
+      "foreign_ratio": 35.37
     },
     "042700": {
       "ticker": "042700",
@@ -1075,7 +1084,10 @@
         "krx"
       ],
       "data_source": "KRX regular-session close (daum + krx)",
-      "history_source": "Yahoo daily close (KRX regular session; Daum unavailable)"
+      "history_source": "Yahoo daily close (KRX regular session; Daum unavailable)",
+      "foreign_net": -48838,
+      "institution_net": 25524,
+      "foreign_ratio": 7.62
     },
     "105560": {
       "ticker": "105560",
@@ -1249,7 +1261,10 @@
         "krx"
       ],
       "data_source": "KRX regular-session close (daum + krx)",
-      "history_source": "Yahoo daily close (KRX regular session; Daum unavailable)"
+      "history_source": "Yahoo daily close (KRX regular session; Daum unavailable)",
+      "foreign_net": 101619,
+      "institution_net": -68838,
+      "foreign_ratio": 78.18
     },
     "055550": {
       "ticker": "055550",
@@ -1423,7 +1438,10 @@
         "krx"
       ],
       "data_source": "KRX regular-session close (daum + krx)",
-      "history_source": "Yahoo daily close (KRX regular session; Daum unavailable)"
+      "history_source": "Yahoo daily close (KRX regular session; Daum unavailable)",
+      "foreign_net": -5279,
+      "institution_net": 11552,
+      "foreign_ratio": 61.23
     },
     "032830": {
       "ticker": "032830",
@@ -1597,7 +1615,10 @@
         "krx"
       ],
       "data_source": "KRX regular-session close (daum + krx)",
-      "history_source": "Yahoo daily close (KRX regular session; Daum unavailable)"
+      "history_source": "Yahoo daily close (KRX regular session; Daum unavailable)",
+      "foreign_net": -40280,
+      "institution_net": 65411,
+      "foreign_ratio": 22.26
     },
     "005380": {
       "ticker": "005380",
@@ -1771,7 +1792,10 @@
         "krx"
       ],
       "data_source": "KRX regular-session close (daum + krx)",
-      "history_source": "Yahoo daily close (KRX regular session; Daum unavailable)"
+      "history_source": "Yahoo daily close (KRX regular session; Daum unavailable)",
+      "foreign_net": 332060,
+      "institution_net": 167470,
+      "foreign_ratio": 23.83
     },
     "000270": {
       "ticker": "000270",
@@ -1945,7 +1969,10 @@
         "krx"
       ],
       "data_source": "KRX regular-session close (daum + krx)",
-      "history_source": "Yahoo daily close (KRX regular session; Daum unavailable)"
+      "history_source": "Yahoo daily close (KRX regular session; Daum unavailable)",
+      "foreign_net": -9665,
+      "institution_net": 257151,
+      "foreign_ratio": 38.54
     },
     "329180": {
       "ticker": "329180",
@@ -2119,7 +2146,10 @@
         "krx"
       ],
       "data_source": "KRX regular-session close (daum + krx)",
-      "history_source": "Yahoo daily close (KRX regular session; Daum unavailable)"
+      "history_source": "Yahoo daily close (KRX regular session; Daum unavailable)",
+      "foreign_net": -18871,
+      "institution_net": -23038,
+      "foreign_ratio": 13.33
     },
     "012450": {
       "ticker": "012450",
@@ -2293,7 +2323,10 @@
         "krx"
       ],
       "data_source": "KRX regular-session close (daum + krx)",
-      "history_source": "Yahoo daily close (KRX regular session; Daum unavailable)"
+      "history_source": "Yahoo daily close (KRX regular session; Daum unavailable)",
+      "foreign_net": 18380,
+      "institution_net": 17366,
+      "foreign_ratio": 45.1
     },
     "034020": {
       "ticker": "034020",
@@ -2467,7 +2500,10 @@
         "krx"
       ],
       "data_source": "KRX regular-session close (daum + krx)",
-      "history_source": "Yahoo daily close (KRX regular session; Daum unavailable)"
+      "history_source": "Yahoo daily close (KRX regular session; Daum unavailable)",
+      "foreign_net": -170020,
+      "institution_net": 322202,
+      "foreign_ratio": 21.83
     },
     "373220": {
       "ticker": "373220",
@@ -2641,7 +2677,10 @@
         "krx"
       ],
       "data_source": "KRX regular-session close (daum + krx)",
-      "history_source": "Yahoo daily close (KRX regular session; Daum unavailable)"
+      "history_source": "Yahoo daily close (KRX regular session; Daum unavailable)",
+      "foreign_net": -1681,
+      "institution_net": 6427,
+      "foreign_ratio": 5.44
     },
     "247540": {
       "ticker": "247540",
@@ -2815,7 +2854,10 @@
         "krx"
       ],
       "data_source": "KRX regular-session close (daum + krx)",
-      "history_source": "Committed KRX closes (our price files + 15:53 exchange closes; Daum and Yahoo unavailable)"
+      "history_source": "Committed KRX closes (our price files + 15:53 exchange closes; Daum and Yahoo unavailable)",
+      "foreign_net": -44567,
+      "institution_net": 42673,
+      "foreign_ratio": 14.39
     },
     "207940": {
       "ticker": "207940",
@@ -2989,7 +3031,10 @@
         "krx"
       ],
       "data_source": "KRX regular-session close (daum + krx)",
-      "history_source": "Committed KRX closes (our price files + 15:53 exchange closes; Daum and Yahoo unavailable)"
+      "history_source": "Committed KRX closes (our price files + 15:53 exchange closes; Daum and Yahoo unavailable)",
+      "foreign_net": 11961,
+      "institution_net": -24133,
+      "foreign_ratio": 12.43
     },
     "196170": {
       "ticker": "196170",
@@ -3163,7 +3208,10 @@
         "krx"
       ],
       "data_source": "KRX regular-session close (daum + krx)",
-      "history_source": "Committed KRX closes (our price files + 15:53 exchange closes; Daum and Yahoo unavailable)"
+      "history_source": "Committed KRX closes (our price files + 15:53 exchange closes; Daum and Yahoo unavailable)",
+      "foreign_net": -13230,
+      "institution_net": 7316,
+      "foreign_ratio": 17.0
     },
     "068270": {
       "ticker": "068270",
@@ -3337,7 +3385,10 @@
         "krx"
       ],
       "data_source": "KRX regular-session close (daum + krx)",
-      "history_source": "Yahoo daily close (KRX regular session; Daum unavailable)"
+      "history_source": "Yahoo daily close (KRX regular session; Daum unavailable)",
+      "foreign_net": 75207,
+      "institution_net": -153083,
+      "foreign_ratio": 26.38
     },
     "035420": {
       "ticker": "035420",
@@ -3511,7 +3562,10 @@
         "krx"
       ],
       "data_source": "KRX regular-session close (daum + krx)",
-      "history_source": "Yahoo daily close (KRX regular session; Daum unavailable)"
+      "history_source": "Yahoo daily close (KRX regular session; Daum unavailable)",
+      "foreign_net": 144468,
+      "institution_net": 61226,
+      "foreign_ratio": 34.8
     },
     "035720": {
       "ticker": "035720",
@@ -3685,7 +3739,10 @@
         "krx"
       ],
       "data_source": "KRX regular-session close (daum + krx)",
-      "history_source": "Yahoo daily close (KRX regular session; Daum unavailable)"
+      "history_source": "Yahoo daily close (KRX regular session; Daum unavailable)",
+      "foreign_net": 401892,
+      "institution_net": 88693,
+      "foreign_ratio": 28.4
     },
     "278470": {
       "ticker": "278470",
@@ -3859,7 +3916,10 @@
         "krx"
       ],
       "data_source": "KRX regular-session close (daum + krx)",
-      "history_source": "Yahoo daily close (KRX regular session; Daum unavailable)"
+      "history_source": "Yahoo daily close (KRX regular session; Daum unavailable)",
+      "foreign_net": 15293,
+      "institution_net": -264,
+      "foreign_ratio": 38.1
     },
     "277810": {
       "ticker": "277810",
@@ -4033,7 +4093,10 @@
         "krx"
       ],
       "data_source": "KRX regular-session close (daum + krx)",
-      "history_source": "Yahoo daily close (KRX regular session; Daum unavailable)"
+      "history_source": "Yahoo daily close (KRX regular session; Daum unavailable)",
+      "foreign_net": 33313,
+      "institution_net": -845,
+      "foreign_ratio": 5.5
     },
     "053800": {
       "ticker": "053800",
@@ -4207,7 +4270,10 @@
         "krx"
       ],
       "data_source": "KRX regular-session close (daum + krx)",
-      "history_source": "Yahoo daily close (KRX regular session; Daum unavailable)"
+      "history_source": "Yahoo daily close (KRX regular session; Daum unavailable)",
+      "foreign_net": -84314,
+      "institution_net": -83999,
+      "foreign_ratio": 28.97
     },
     "012330": {
       "ticker": "012330",
@@ -4381,7 +4447,10 @@
         "krx"
       ],
       "data_source": "KRX regular-session close (daum + krx)",
-      "history_source": "Yahoo daily close (KRX regular session; Daum unavailable)"
+      "history_source": "Yahoo daily close (KRX regular session; Daum unavailable)",
+      "foreign_net": -79992,
+      "institution_net": 238679,
+      "foreign_ratio": 36.27
     },
     "064400": {
       "ticker": "064400",
@@ -4555,7 +4624,10 @@
         "krx"
       ],
       "data_source": "KRX regular-session close (daum + krx)",
-      "history_source": "Yahoo daily close (KRX regular session; Daum unavailable)"
+      "history_source": "Yahoo daily close (KRX regular session; Daum unavailable)",
+      "foreign_net": 321640,
+      "institution_net": 62449,
+      "foreign_ratio": 6.5
     },
     "018260": {
       "ticker": "018260",
@@ -4729,7 +4801,10 @@
         "krx"
       ],
       "data_source": "KRX regular-session close (daum + krx)",
-      "history_source": "Yahoo daily close (KRX regular session; Daum unavailable)"
+      "history_source": "Yahoo daily close (KRX regular session; Daum unavailable)",
+      "foreign_net": 24555,
+      "institution_net": 19862,
+      "foreign_ratio": 18.66
     },
     "402340": {
       "ticker": "402340",
@@ -4903,7 +4978,10 @@
         "krx"
       ],
       "data_source": "KRX regular-session close (daum + krx)",
-      "history_source": "Yahoo daily close (KRX regular session; Daum unavailable)"
+      "history_source": "Yahoo daily close (KRX regular session; Daum unavailable)",
+      "foreign_net": -25363,
+      "institution_net": 65496,
+      "foreign_ratio": 45.98
     },
     "066570": {
       "ticker": "066570",
@@ -5077,7 +5155,10 @@
         "krx"
       ],
       "data_source": "KRX regular-session close (daum + krx)",
-      "history_source": "Yahoo daily close (KRX regular session; Daum unavailable)"
+      "history_source": "Yahoo daily close (KRX regular session; Daum unavailable)",
+      "foreign_net": -157475,
+      "institution_net": 193816,
+      "foreign_ratio": 29.31
     }
   },
   "trading_date": "2026-12-21",
