@@ -130,6 +130,36 @@ class UsRecheckTest(unittest.TestCase):
         self.assertIn("등락률 야후 0.71% / CNBC 0.95%", problems[0])
         self.assertNotIn("close_sources", entry)
 
+    def test_stale_metadata_previous_close_loses_to_the_daily_bar(self):
+        """2026-12-22 러셀: 야후 previousClose가 12/18 값이라 -0.38%로 나왔다(실제 -0.70%, 일봉에는 12/21 줄이 있었다)."""
+        from src import fetch_us
+        meta = {"regularMarketPrice": 2676.866, "previousClose": 2687.17}
+        self.assertEqual(fetch_us.previous_close(2695.66, 2676.87, meta, 2687.1699), 2695.66)
+        # 일봉에 전일 줄이 빠진 날(2026-08-31)은 그대로 메타데이터가 이긴다 — 전전 줄과 같지 않다
+        meta = {"regularMarketPrice": 2676.866, "previousClose": 2695.66}
+        self.assertEqual(fetch_us.previous_close(2687.17, 2676.87, meta, 2667.86), 2695.66)
+
+    def test_stock_change_is_checked_with_cnbc_when_nasdaq_is_down(self):
+        """2026-12-23: 나스닥 공식이 시간 초과면 종목 등락률이 확인 없이 지나갔다."""
+        from unittest import mock
+        from src import fetch_us
+
+        def run(mine, cnbc_change, ours):
+            entry = {"name": "엔비디아", "trading_date": "2026-12-22", "price": 134.93, "change_pct": mine}
+            def fake_cnbc(ticker, day):
+                fetch_us._CNBC_CHANGE[ticker] = cnbc_change
+                return 134.93
+            with mock.patch.object(fetch_us, "_official_series", return_value={}), \
+                    mock.patch.object(fetch_us, "_committed_close", return_value=ours), \
+                    mock.patch.object(fetch_us, "cnbc_close", side_effect=fake_cnbc):
+                return fetch_us._verify_second_source({"NVDA": entry}), entry
+
+        self.assertEqual(run(-4.6, -4.6, None)[0], [])
+        problems, entry = run(-4.45, -4.6, 141.44)          # 우리 전일 파일이 CNBC 편 — 고친다
+        self.assertEqual((problems, entry["change_pct"]), ([], -4.6))
+        self.assertEqual(len(run(-4.45, -4.6, None)[0]), 1)   # 확인할 셋째가 없으면 멈춘다
+        self.assertEqual(run(-4.45, None, None)[0], [])       # CNBC도 등락률을 안 주면 '확인 못 함'으로 센다
+
     def test_not_yet_published_is_told_apart_from_missing(self):
         """2026-11-25: FRED가 S&P500을 다음 날 09:26 CT에 올려 밤 증명서(23:30 KST)가 늘 '못 맞춤'이라 했다 — 원천의 마지막 날짜가
         그날보다 앞이면 '아직 안 올림'(다음 밤 다시), 뒷날 줄은 있는데 그날 줄만 없으면 '못 맞춤'. 시계로 짐작하지 않는다."""

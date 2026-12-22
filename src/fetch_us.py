@@ -36,7 +36,8 @@ _NAN_RETRY_DELAYS = (10, 30, 60, 120)
 _NAN_RETRY_ATTEMPTS = len(_NAN_RETRY_DELAYS) + 1
 
 
-def previous_close(historical_prev: float, last_close: float, quote_metadata: dict | None) -> float:
+def previous_close(historical_prev: float, last_close: float, quote_metadata: dict | None,
+                   earlier_close: float | None = None) -> float:
     """등락률의 분모가 될 직전 종가.
 
     Yahoo 일봉 이력에는 드물게 직전 거래일 한 줄이 빠집니다. 2026-08-31에는 주요 지수와 DE의 8/28 값이 누락돼
@@ -47,6 +48,10 @@ def previous_close(historical_prev: float, last_close: float, quote_metadata: di
     메타데이터의 previousClose가 마지막 종가와 같게 나와 등락률이 0.00%가 됩니다 — 9/04 파일의 ^TNX가 -0.0으로 찍혔는데
     일봉으로는 4.762→4.784(+0.46%)였습니다. 메타데이터 직전 종가가 마지막 종가와 같은데 일봉으로는 움직임이 있으면,
     메타데이터가 '오늘 장이 없었다'는 뜻이므로 일봉을 믿습니다. 진짜 보합인 날은 둘 다 같아서 어느 쪽이든 0입니다.
+
+    **예외(2026-12-23): 메타데이터가 하루 묵은 날.** 러셀2000의 previousClose가 12/21(2695.66)이 아니라 12/18(2687.17)이라
+    -0.70%가 -0.38%로 계산돼 미국장 수집이 멈췄습니다. 일봉에는 12/21 줄이 있었습니다. 메타데이터 값이 일봉의 전전 거래일
+    종가(`earlier_close`)와 같고 전일 종가와는 다르면 묵은 값이므로 일봉을 믿습니다(일봉에 전일 줄이 빠진 날은 전전 줄과 같지 않다).
     """
     try:
         metadata_last = float((quote_metadata or {}).get("regularMarketPrice"))
@@ -58,6 +63,9 @@ def previous_close(historical_prev: float, last_close: float, quote_metadata: di
     if not (math.isfinite(metadata_last) and math.isfinite(metadata_prev) and metadata_prev != 0):
         return historical_prev
     if abs(metadata_last - last_close) > tolerance:
+        return historical_prev
+    exact = max(0.006, abs(last_close) * 0.000005)
+    if earlier_close is not None and abs(metadata_prev - earlier_close) <= exact < abs(metadata_prev - historical_prev):
         return historical_prev
     no_session = abs(metadata_prev - last_close) <= tolerance < abs(historical_prev - last_close)
     return historical_prev if no_session else metadata_prev
@@ -168,7 +176,7 @@ def _fetch_one(ticker: str, name: str, name_en: str = "", lookback: int = 7, is_
     # 과거처럼 10으로 나누면 4.758%가 0.48%로 잘못 표시됩니다.
 
     historical_prev, last_close = closes[-2], closes[-1]
-    prev_close = previous_close(historical_prev, last_close, quote_metadata)
+    prev_close = previous_close(historical_prev, last_close, quote_metadata, closes[-3] if len(closes) >= 3 else None)
     change_pct = (last_close - prev_close) / prev_close * 100
 
     return {
@@ -777,6 +785,22 @@ def _check_change(ticker: str, entry: dict, series: dict[str, float], day: str) 
             f"(전일 {prev_day} 공식 {series[prev_day]}, 우리 파일 {ours}" + (f", CNBC 직전 {cnbc_prev}" if ours is None else "") + ")")
 
 
+def _check_change_cnbc(ticker: str, entry: dict, day: str) -> str | None:
+    """공식 이력을 못 받은 항목의 등락률을 CNBC 등락률과 맞춘다(2026-12-23). 다르면 우리가 전 거래일에 두 원천으로 확인해 커밋한 종가가
+    CNBC 편일 때만 고치고, 그 파일이 없거나 셋이 다 다르면 문제로 돌려준다."""
+    theirs, mine = _CNBC_CHANGE[ticker], float(entry["change_pct"])
+    if round(abs(theirs - mine), 9) <= 0.011:
+        return None
+    prev_day = previous_us_session(day)
+    ours = _committed_close(ticker, prev_day)
+    via_ours = round((float(entry["price"]) / ours - 1) * 100, 2) if ours else None
+    if via_ours is not None and round(abs(via_ours - theirs), 9) <= 0.011:
+        print(f"[안내] {ticker}: 등락률 {mine}%가 CNBC {theirs}%·우리 {prev_day} 파일 {ours} 기준 {via_ours}%와 달라 고칩니다")
+        entry["change_pct"] = via_ours
+        return None
+    return f"{entry.get('name', ticker)}({ticker}): 등락률 야후 {mine}% / CNBC {theirs}% (우리 {prev_day} 파일 {ours})"
+
+
 def _verify_second_source(entries: dict[str, dict]) -> list[str]:
     """야후 종가·등락률을 두 번째 원천과 맞춘다. 다르면 문제 목록에, 같으면 close_sources에 둘 다 적는다."""
     problems = []
@@ -786,9 +810,14 @@ def _verify_second_source(entries: dict[str, dict]) -> list[str]:
         series = second_series(ticker, day)
         other = series.get(day)
         two_source = _SOURCE.get(ticker) == TWO_SOURCE and ticker in _CNBC_USED
+        no_official_change = False
         if other is not None and not any(d < day for d in series) and entry.get("change_pct") is not None and not two_source:
-            # 공식 이력이 없으면 등락률을 맞출 수 없다 — 전에는 아무 말 없이 건너뛰었다(2026-11-20~ 러셀·S&P500·VIX·금리). 세어서 찍는다.
-            no_history.append(f"{entry.get('name', ticker)}({_SOURCE.get(ticker) or '원천 모름'})")
+            # 공식 이력이 없으면 CNBC 등락률로 맞춘다(2026-12-23 — 나스닥이 맥에서도 시간 초과라 종목 21개·나스닥종합의 등락률이
+            # 확인 없이 지나갔다). 그것도 없으면 맞출 수 없다 — 전에는 아무 말 없이 건너뛰었다(2026-11-20~). 세어서 찍는다.
+            if ticker in _CNBC_USED and ticker not in _YIELDS and _CNBC_CHANGE.get(ticker) is not None:
+                no_official_change = True
+            else:
+                no_history.append(f"{entry.get('name', ticker)}({_SOURCE.get(ticker) or '원천 모름'})")
         if other is None:
             # 공식 원천에 그날 값이 없으면 내보내지 않는다(2026-10-05) — 전에는 '야후 하나'로 조용히 통과했다(8/28·8/31 알파벳, 9/1 엔비디아가
             # 그렇게 틀린 채 나갔다). 재시도 예약(:27·:34)이 다시 묻는다.
@@ -805,7 +834,7 @@ def _verify_second_source(entries: dict[str, dict]) -> list[str]:
         if round(abs(other - float(entry["price"])), 9) > tolerance:
             problems.append(f"{entry.get('name', ticker)}({ticker}): 야후 {entry['price']} / 공식 {other}")
             continue
-        bad_change = _check_change(ticker, entry, series, day)
+        bad_change = _check_change_cnbc(ticker, entry, day) if no_official_change else _check_change(ticker, entry, series, day)
         if two_source and entry.get("change_pct") is not None:
             # 공식 원천이 없는 예외 항목(러셀)은 등락률도 CNBC와 맞춘다 — 종가만 같고 전일 종가가 다르면 등락률이 틀린 채 나간다.
             # 둘 다 소수 둘째 자리로 반올림한 값이라 같은 전일 종가에서 나왔으면 똑같다.
