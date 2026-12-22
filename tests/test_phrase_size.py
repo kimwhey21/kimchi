@@ -376,21 +376,35 @@ class TimingTest(unittest.TestCase):
         self.assertEqual(len({t["slug"] for t in topics}), len(topics))
         self.assertTrue(all(t["group"] and t["phrase"] for t in topics))
 
+    def test_guide_topics_marks_first_groups(self):
+        """머리줄 끝의 (먼저)는 그 갈래에만 걸리고 다음 갈래로 새지 않는다."""
+        import tempfile
+        with tempfile.TemporaryDirectory() as d:
+            doc = ps.Path(d) / "g.md"
+            doc.write_text("**K. 누구나** (먼저)\n- `k-one` — 돈 (돈 말)\n**A. 세금** — 갈래\n- `a-one` — 세금 (세금 말)\n", encoding="utf-8")
+            self.assertEqual([(t["slug"], t["first"]) for t in ps.guide_topics(doc)], [("k-one", True), ("a-one", False)])
+
+    def test_official_covers_social_insurance_sites(self):
+        for host in ("www.nhis.or.kr", "nps.or.kr", "www.comwel.or.kr", "www.nts.go.kr"):
+            self.assertTrue(ps.OFFICIAL.search(host), host)
+        self.assertFalse(ps.OFFICIAL.search("blog-nhis.or.kr"))
+
     def test_guide_orders_rising_then_in_season_then_the_rest(self):
         import tempfile
         with tempfile.TemporaryDirectory() as d:
             doc = ps.Path(d) / "g.md"
             doc.write_text("**A. 세금**\n- `written-one` — 이미 쓴 것 (쓴 말)\n- `plain-one` — 평범한 것 (평범한 말)\n"
-                           "**C. 거래 규칙**\n- `season-one` — 제철인 것 (제철 말)\n- `hot-one` — 뜨는 것 (뜨는 말)\n", encoding="utf-8")
+                           "**C. 거래 규칙**\n- `season-one` — 제철인 것 (제철 말)\n- `hot-one` — 뜨는 것 (뜨는 말)\n"
+                           "**K. 누구나 걸리는 돈** (먼저)\n- `first-one` — 먼저 쓸 것 (먼저 말)\n", encoding="utf-8")
             (ps.Path(d) / "ko_written-one.json").write_text("{}", encoding="utf-8")
             months = lambda peak: {f"{2025 + (m < 11)}-{m:02d}-01": (100.0 if m == peak else 5.0) for m in range(1, 13)}   # noqa: E731
             days = {(dt.date(2026, 11, 14) - dt.timedelta(days=i)).isoformat(): 1.0 for i in range(2, 16)}
             def trend_for(body_unit_month):
-                return ({"쓴 말": months(12), "평범한 말": months(6), "제철 말": months(12), "뜨는 말": months(6)} if body_unit_month
-                        else {"평범한 말": {**days, "2026-11-13": 1.0}, "제철 말": {**days, "2026-11-13": 1.0}, "뜨는 말": {**days, "2026-11-13": 4.0}})
+                return ({"쓴 말": months(12), "평범한 말": months(6), "제철 말": months(12), "뜨는 말": months(6), "먼저 말": months(6)} if body_unit_month
+                        else {"평범한 말": {**days, "2026-11-13": 1.0}, "제철 말": {**days, "2026-11-13": 1.0}, "뜨는 말": {**days, "2026-11-13": 4.0}, "먼저 말": {**days, "2026-11-13": 1.0}})
             daily, monthly = _fake(trend=trend_for(False)), _fake(trend=trend_for(True))
-            base = _fake(totals={"평범한 말": 2_000, "제철 말": 80_000, "뜨는 말": 90_000},
-                         tool=[("쓴말", 500, 500), ("평범한말", 900, 900), ("제철말", 700, 700), ("뜨는말", 800, 800)], news={})
+            base = _fake(totals={"평범한 말": 2_000, "제철 말": 80_000, "뜨는 말": 90_000, "먼저 말": 95_000},
+                         tool=[("쓴말", 500, 500), ("평범한말", 900, 900), ("제철말", 700, 700), ("뜨는말", 800, 800), ("먼저말", 100, 100)], news={})
             def opener(req, timeout=0):
                 if "/search-trend/" in req.full_url:
                     return (monthly if json.loads(req.data)["timeUnit"] == "month" else daily)(req, timeout)
@@ -403,10 +417,11 @@ class TimingTest(unittest.TestCase):
                 rc = ps.main(["--guide"])
         self.assertEqual((rc, err.getvalue()), (0, ""))
         lines = out.getvalue().splitlines()
-        self.assertIn("남은 주제 3개", lines[0])
-        self.assertEqual([line.rsplit("→ ", 1)[1] for line in lines[1:4]], ["hot-one", "season-one", "plain-one"])
-        self.assertIn("검색 뜨는 중", lines[1]); self.assertTrue(lines[2].startswith("C 제철"))
-        self.assertIn("이미 쓴 주제 가운데 지금이 제철인 것", lines[4]); self.assertIn("쓴 말(12월)", lines[4])
+        self.assertIn("남은 주제 4개", lines[0])
+        self.assertEqual([line.rsplit("→ ", 1)[1] for line in lines[1:5]], ["first-one", "hot-one", "season-one", "plain-one"])
+        self.assertTrue(lines[1].startswith("K 먼저"))
+        self.assertIn("검색 뜨는 중", lines[2]); self.assertTrue(lines[3].startswith("C 제철"))
+        self.assertIn("이미 쓴 주제 가운데 지금이 제철인 것", lines[5]); self.assertIn("쓴 말(12월)", lines[5])
 
 
 if __name__ == "__main__":

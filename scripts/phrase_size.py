@@ -6,7 +6,7 @@
     python -m scripts.phrase_size --json "후보1" "후보2"
     python -m scripts.phrase_size --news "말"                   # 그 말의 최신 기사 제목·매체(국내 매체가 실제로 쓰는 표기와 출처 찾기)
     python -m scripts.phrase_size --official "말"               # 그 말을 다룬 공식 기관 문서(국세청·금융감독원·거래소 …)
-    python -m scripts.phrase_size --guide                       # 한국어 가이드의 남은 주제를 지금 쓸 차례대로(뜨는 말 → 제철 → 나머지)
+    python -m scripts.phrase_size --guide                       # 한국어 가이드의 남은 주제를 지금 쓸 차례대로(먼저 갈래 → 뜨는 말 → 제철 → 나머지)
 
 쓰는 자리: 「실험」 절의 검색되는 말 고르기(`docs/routine_magazine.md`·`routine_column.md`).
 넓은 말(글이 십만 편 안팎부터)로는 새 글이 앞에 서지 못하고, 찾는 사람이 없는 말은 앞에 서도 아무도 오지 않는다 —
@@ -61,7 +61,7 @@ SURGE = 1.5             # 어제 검색이 그 앞 14일 평균의 이 배수를
 SURGE_MIN = 1_000       # 월 검색이 이보다 적은 말은 하루 몇 번꼴이라 배수가 우연히 튄다 — '뜨는 중'으로 치지 않는다(기사가 몰린 말은 예외)
 SEASON_SHARE = 0.7      # 이번 달이나 다음 달 검색이 한 해 꼭대기의 이만큼이면 '제철'
 SEASON_CONTRAST = 1.5   # …그리고 꼭대기가 보통 달(중앙값)의 이 배수는 돼야 한다 — 일 년 내내 비슷한 말은 제철이 없다
-OFFICIAL = re.compile(r"(\.go\.kr|(^|\.)(fss|kofia|ksd|bok|kinfa|fsec|kcmi)\.or\.kr|(^|\.)krx\.co\.kr|(^|\.)hometax\.go\.kr)$")
+OFFICIAL = re.compile(r"(\.go\.kr|(^|\.)(fss|kofia|ksd|bok|kinfa|fsec|kcmi|nhis|nps|hira|comwel|kdic|hf)\.or\.kr|(^|\.)krx\.co\.kr|(^|\.)hometax\.go\.kr)$")
 
 
 class NoKeys(RuntimeError):
@@ -463,20 +463,20 @@ def _line(r: dict) -> str:
 def guide_topics(doc: Path | None = None) -> list[dict]:
     """가이드 지시문의 주제 목록 줄(- `slug` — 설명 (검색어))을 읽는다. 이미 쓴 것은 written=True."""
     text = (doc or GUIDE_DOC).read_text(encoding="utf-8")
-    group, out = "", []
+    group, first, out = "", False, []
     for line in text.splitlines():
         g = re.match(r"\*\*([A-Z])\. ", line)
         if g:
-            group = g.group(1)
+            group, first = g.group(1), line.rstrip().endswith("(먼저)")   # 머리줄 끝의 (먼저) — 그 갈래를 위에 세운다. 끝내려면 그 표시만 지운다
         m = re.match(r"- `([a-z0-9-]+)` — (.+?) \(([^()]+)\)\s*$", line)
         if m:
-            out.append({"slug": m.group(1), "what": m.group(2), "phrase": m.group(3), "group": group,
+            out.append({"slug": m.group(1), "what": m.group(2), "phrase": m.group(3), "group": group, "first": first,
                         "written": (GUIDES / f"ko_{m.group(1)}.json").exists()})
     return out
 
 
 def guide_main(as_json: bool) -> int:
-    """남은 가이드 주제를 지금 쓸 차례대로. 차례: 기사 몰림·검색 뜨는 중 → 제철 → 나머지, 그 안에서는 띠가 좁고 검색이 많은 것부터."""
+    """남은 가이드 주제를 지금 쓸 차례대로. 차례: 머리줄에 (먼저)가 붙은 갈래 → 기사 몰림·검색 뜨는 중 → 제철 → 나머지, 그 안에서는 띠가 좁고 검색이 많은 것부터."""
     try:
         keys = load_keys()
     except NoKeys as e:
@@ -515,14 +515,14 @@ def guide_main(as_json: bool) -> int:
             t.update(total=0, band=BANDS[2])
         time.sleep(0.1)
     timing(left, keys, news_keys, failed)
-    left.sort(key=lambda t: (not (is_fresh(t) or is_rising(t)), not t["season"], *_order(t)))
+    left.sort(key=lambda t: (not t["first"], not (is_fresh(t) or is_rising(t)), not t["season"], *_order(t)))
     again = [t for t in topics if t["written"] and t["season"]]
     if as_json:
         print(json.dumps({"left": left, "written_in_season": again, "failed": [p for p, _ in failed]}, ensure_ascii=False, default=str))
     else:
         print(f"남은 주제 {len(left)}개 — 위에서부터 씁니다(어제와 같은 갈래는 건너뜁니다). 제철 = 이번 달·다음 달이 한 해 검색의 꼭대기")
         for t in left:
-            flags = ("제철 " if t["season"] else "     ") + (f"꼭대기 {t['peak']:>2}월" if t["peak"] else "          ")
+            flags = ("먼저 " if t["first"] else "") + ("제철 " if t["season"] else "     ") + (f"꼭대기 {t['peak']:>2}월" if t["peak"] else "          ")
             print(f"{t['group']} {flags}  {_line(t)}  → {t['slug']}")
         if again:
             print("이미 쓴 주제 가운데 지금이 제철인 것(주제가 떨어졌을 때 파생 질문의 첫 후보): "
