@@ -6186,10 +6186,14 @@
 "web": "www.taekyung.co.kr"
 },
 "0158J0": {
-"corp": null,
-"en": "",
-"name": "",
-"pref": false
+"corp": "01950720",
+"en": "GenON Inc.",
+"founded": "2017",
+"industry": "Software & game publishing",
+"ksic": "582",
+"name": "GenON",
+"pref": false,
+"web": "www.genon.ai/"
 },
 "0158S0": {
 "corp": "01754737",
