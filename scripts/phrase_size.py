@@ -19,6 +19,10 @@
 `--official`의 웹문서 검색도 이 열쇠)과 **검색 ×N**(검색어 트렌드 — 어제 검색이 그 앞 14일 평균의 몇 배인가, 블로그 검색과 같은 열쇠).
 월 검색 수는 지난 30일 값이라 **오늘 처음 뜬 말은 0으로 나온다** — 그런 말은 기사 24시간 건수로 고른다(`pick`).
 뉴스 열쇠가 없거나 이 둘을 못 받아도 고르기는 예전대로 된다(못 받았다고 알린다).
+
+**재는 법이 바뀐다(2026-12-24 — 네이버 공지: 2027-01-25 16시부터 한 번에 20건·start 181·전체 건수 200까지·최신순 없음).**
+전체 건수가 200에서 멈추면 모든 말이 '좁음'이 되므로 `SWITCH` 날부터 경쟁은 **제목 경쟁**(관련도순 앞 40편 가운데 제목에 그 말의 낱말을 모두 넣은 글 수),
+기사는 **관련도순 앞 100건 가운데 24시간 안의 기사 수**로 잰다. 그 전에는 옛 값으로 고르고 새 값은 `crowd`·`band_new`로 나란히 적는다.
 """
 from __future__ import annotations
 
@@ -48,15 +52,25 @@ KEY_FILE = Path.home() / ".market-brief-naver" / "naver_api.env"
 # 띠의 문턱(경쟁 글 수). 실측으로 정했다 — 내력은 비공개 기록. 바꿀 때는 그 뒤 올린 글의 순위를 다시 보고 바꾼다.
 NARROW, MIDDLE = 15_000, 60_000
 BANDS = ("좁음", "보통", "넓음")
-# 한 번에 받는 건수. **30을 넘기지 않는다** — 100건을 한 번에 받으면 맨 앞 30건이 31~60번째로 밀려 나와 순위가 30씩 틀린다
-# (2026-11-10 실측: 10건씩 세 쪽과 30건 한 쪽은 순서가 같고, 100건 한 번은 다르다).
-PAGE = 30
+# 새 방법으로 바꾸는 날(한국 시간). 네이버가 옛 값을 막는 날(2027-01-25)보다 한 주 앞 — 바꾼 뒤 탈이 나면 볼 시간을 둔다.
+SWITCH = dt.date(2027, 1, 18)
+# 제목 경쟁의 문턱. 2026-12-24 실측(올린 글 139편, 순위 중앙값): 15 이하는 43편 중 36편이 30위 안, 16~30은 38편 중 27편, 31 이상은 58편 중 12편.
+# 같은 글을 전체 글 수로 가르면 좁음 84편 중 50편·보통 46편 중 22편 — 전체 글 수는 앞에 설지를 거의 못 가렸다.
+CROWD_TOP, CROWD_NARROW, CROWD_MIDDLE = 40, 15, 30
+# 한 번에 받는 건수. **20을 넘기지 않는다**(네이버 상한, 2027-01-25부터 넘으면 오류). 10건씩과 20건씩은 순서가 같다(2026-12-24 실측).
+PAGE = 20
+MAX_START = 181         # 네이버 상한
+# 블로그 관련도순은 서로 다른 글을 70편쯤까지만 준다 — 그 뒤 쪽은 51~70번째를 되풀이한다(2026-12-24 실측). 겹친 글은 빼고 센다:
+# 전에는 되풀이된 글에 81~90위를 매겨 61~70위가 20씩 밀려 적혔다.
+BLOG_DEPTH = 70
 AD_API, AD_URI = "https://api.searchad.naver.com", "/keywordstool"
 MIN_SEARCHES = 100      # 월 검색이 이보다 적은 말은 앞에 서도 올 사람이 없다(잠정 — 순위 기록이 쌓이면 고친다)
 RELATED_TOP = 15        # --related가 경쟁까지 재는 연관어 수(연관어마다 호출 한 번)
 FRESH_NEWS = 10         # 월 검색이 아직 안 잡힌 말이라도 24시간 기사가 이만큼이면 '새로 뜬 말'로 고를 수 있다(잠정)
 FRESH_SHARE = 0.005     # …그리고 그 24시간 기사가 그 말의 전체 기사의 이 몫을 넘어야 한다 — 늘 기사가 많은 흔한 말(`주식 유상증자`)을 거른다
-NEWS_CAP = 100          # 뉴스 검색 한 번에 받는 기사 수 — 24시간 기사가 이보다 많으면 '100+'
+NEWS_CAP = 100          # 기사를 보는 건수 — 옛 방법(최신순)에서 24시간 기사가 이보다 많으면 '100+'
+FRESH_NEWS_SIM = 8      # 새 방법(관련도순 100건 가운데 24시간 안)의 '기사 몰림' 문턱 — 옛 몰림 19개 중 16개가 넘는다(2026-12-24, 말 295개)
+FLOOD_NEWS_SIM = 25     # 새 방법의 '기사 넘침' 문턱 — 옛 '100+'인 말 44개 중 37개를 잡고 잘못 붙는 것은 7개(같은 실측)
 SURGE = 1.5             # 어제 검색이 그 앞 14일 평균의 이 배수를 넘으면 '뜨는 중'
 SURGE_MIN = 1_000       # 월 검색이 이보다 적은 말은 하루 몇 번꼴이라 배수가 우연히 튄다 — '뜨는 중'으로 치지 않는다(기사가 몰린 말은 예외)
 SEASON_SHARE = 0.7      # 이번 달이나 다음 달 검색이 한 해 꼭대기의 이만큼이면 '제철'
@@ -210,12 +224,8 @@ def variant_candidates(seed: str, texts: list[str], top: int = VARIANT_TOP) -> l
 
 
 def variant_texts(seed: str, keys: tuple[str, str], news_keys: tuple[str, str] | None) -> list[str]:
-    """다른 표기를 찾을 문장: 그 말의 블로그 글 90편(제목+요약, 관련도순 세 쪽)과 최신 기사 제목 100건(뉴스 열쇠가 있으면)."""
-    texts = []
-    for start in (1, 1 + PAGE, 1 + 2 * PAGE):
-        page = search(seed, start=start, display=PAGE, keys=keys)
-        texts += [_plain(it.get("title", "")) + " " + _plain(it.get("description", "")) for it in page.get("items") or []]
-        time.sleep(0.15)
+    """다른 표기를 찾을 문장: 그 말의 블로그 글 70편(제목+요약, 관련도순 — 겹친 글은 뺀다)과 기사 제목 100건(뉴스 열쇠가 있으면)."""
+    texts = [_plain(it.get("title", "")) + " " + _plain(it.get("description", "")) for it in blog_posts(seed, BLOG_DEPTH, keys)[0]]
     if news_keys:
         texts += [a["title"] for a in news(seed, news_keys)[0]]
     return texts
@@ -250,41 +260,127 @@ def _host(link: str) -> str:
     return urllib.parse.urlparse(link).netloc.removeprefix("www.")
 
 
+def renewed() -> bool:
+    """새 방법으로 고르는 때인가(SWITCH 날부터)."""
+    return dt.datetime.now(KST).date() >= SWITCH
+
+
 def search(query: str, start: int = 1, display: int = PAGE, keys: tuple[str, str] | None = None) -> dict:
     """블로그 검색 한 쪽(관련도순). 실패는 예외로 올린다. display는 PAGE 이하로만 쓴다(위 PAGE 설명)."""
     return _hub(API, keys or load_keys(), {"query": query, "display": display, "start": start, "sort": "sim"})
 
 
-def news(query: str, news_keys: tuple[str, str]) -> tuple[list[dict], int]:
-    """그 말의 최신 기사 NEWS_CAP건(최신순)과 전체 기사 수. 기사는 [{title, press, link, at}] — at은 시간대가 붙은 datetime."""
-    out = []
+def blog_posts(query: str, depth: int, keys: tuple[str, str] | None = None) -> tuple[list[dict], int]:
+    """관련도순 앞 글 depth편(겹친 글은 뺀 것)과 네이버가 준 전체 건수(2027-01-25부터는 200에서 멈춘다 — 크기로 쓰지 않는다)."""
+    keys = keys or load_keys()
+    out, seen, total = [], set(), 0
+    for start in range(1, MAX_START + 1, PAGE):
+        page = search(query, start=start, display=PAGE, keys=keys)
+        total = int(page.get("total") or 0)
+        items = page.get("items") or []
+        new = []
+        for it in items:
+            key = str(it.get("link") or it.get("title"))
+            if key not in seen:
+                seen.add(key)
+                new.append(it)
+        out += new
+        if len(out) >= depth or len(items) < PAGE or len(new) * 2 <= len(items):   # 절반 넘게 겹치면 되풀이가 시작된 것
+            break
+        time.sleep(0.15)
+    return out[:depth], total
+
+
+def crowd(query: str, posts: list[dict]) -> int:
+    """제목 경쟁: 앞 CROWD_TOP편 가운데 제목에 그 말의 낱말을 모두 넣은 글 수(띄어쓰기·대소문자는 안 가린다)."""
+    words = [_norm(w) for w in query.split()]
+    return sum(all(w in _norm(_plain(p.get("title", ""))) for w in words) for p in posts[:CROWD_TOP])
+
+
+def crowd_band(n: int) -> str:
+    return BANDS[0] if n <= CROWD_NARROW else BANDS[1] if n <= CROWD_MIDDLE else BANDS[2]
+
+
+def _rivals(total: int, n: int) -> dict:
+    """경쟁 값 묶음. band가 고르기에 쓰는 띠다 — SWITCH 전에는 전체 글 수, 그날부터는 제목 경쟁."""
+    return {"total": total, "crowd": n, "band": crowd_band(n) if renewed() else band(total), "band_new": crowd_band(n)}
+
+
+def news_sim(query: str, news_keys: tuple[str, str]) -> list[dict]:
+    """관련도순 앞 NEWS_CAP건(겹친 것은 뺀 것)을 최신순으로 다시 세운 것."""
+    items = []
+    for start in range(1, NEWS_CAP + 1, PAGE):
+        got = _hub(NEWS_API, news_keys, {"query": query, "display": PAGE, "start": start, "sort": "sim"}).get("items") or []
+        items += got
+        if len(got) < PAGE:
+            break
+        time.sleep(0.1)
+    rows = {a["link"]: a for a in _articles(items)}
+    return sorted(rows.values(), key=lambda a: a["at"], reverse=True)
+
+
+def news(query: str, news_keys: tuple[str, str]) -> tuple[list[dict], int | None]:
+    """그 말의 기사 NEWS_CAP건(최신순)과 전체 기사 수. 기사는 [{title, press, link, at}] — at은 시간대가 붙은 datetime.
+    SWITCH 날부터는 관련도순 100건을 시간으로 세운 것이고 전체 기사 수는 None이다(네이버가 200에서 멈춘다)."""
+    if renewed():
+        return news_sim(query, news_keys), None
     page = _hub(NEWS_API, news_keys, {"query": query, "display": NEWS_CAP, "start": 1, "sort": "date"})
-    for it in page.get("items") or []:
+    return _articles(page.get("items") or []), int(page.get("total") or 0)
+
+
+def _articles(items: list[dict]) -> list[dict]:
+    out = []
+    for it in items:
         try:
             at = parsedate_to_datetime(str(it.get("pubDate", "")))
         except (TypeError, ValueError):
             continue
         link = str(it.get("originallink") or it.get("link") or "")
         out.append({"title": _plain(it.get("title", "")), "press": _host(link), "link": link, "at": at})
-    return out, int(page.get("total") or 0)
+    return out
 
 
-def news24(query: str, news_keys: tuple[str, str], now: dt.datetime | None = None) -> tuple[int, int]:
-    """(지난 24시간에 그 말로 나온 기사 수, 전체 기사 수). 앞의 값은 NEWS_CAP에서 멈춘다 — 그 값이면 '그 이상'."""
+def _within_day(items: list[dict], now: dt.datetime | None = None) -> int:
     now = now or dt.datetime.now(dt.timezone.utc)
+    return sum(1 for a in items if (now - a["at"]).total_seconds() <= 86400)
+
+
+def news24(query: str, news_keys: tuple[str, str], now: dt.datetime | None = None) -> tuple[int, int | None]:
+    """(지난 24시간에 그 말로 나온 기사 수, 전체 기사 수). 앞의 값은 NEWS_CAP에서 멈춘다 — 그 값이면 '그 이상'.
+    SWITCH 날부터는 (관련도순 100건 가운데 24시간 안의 기사 수, None)."""
     items, total = news(query, news_keys)
-    return sum(1 for a in items if (now - a["at"]).total_seconds() <= 86400), total
+    return _within_day(items, now), total
+
+
+def news24_sim(query: str, news_keys: tuple[str, str], now: dt.datetime | None = None) -> int:
+    """새 방법의 기사 수 — SWITCH 전에 순위 기록(naver_rank)이 옛 값과 나란히 적으려고 부른다."""
+    return _within_day(news_sim(query, news_keys), now)
+
+
+def is_flooded(row: dict) -> bool:
+    """'기사 넘침': 큰 매체와 글이 한꺼번에 쏟아져 새 글이 앞에 서기 어려운 말."""
+    return (row.get("news24") or 0) >= (FLOOD_NEWS_SIM if renewed() else NEWS_CAP)
 
 
 def is_fresh(row: dict) -> bool:
-    """새로 뜬 말인가: 24시간 기사가 FRESH_NEWS건을 넘고, 그것이 그 말의 전체 기사에서 FRESH_SHARE를 넘는다."""
+    """새로 뜬 말인가: 24시간 기사가 FRESH_NEWS건을 넘고, 그것이 그 말의 전체 기사에서 FRESH_SHARE를 넘는다.
+    SWITCH 날부터는 FRESH_NEWS_SIM건을 넘고 넓음 띠가 아닌 말(전체 기사 수가 없어, 늘 기사가 많은 흔한 말은 제목 경쟁이 거른다)."""
     n = row.get("news24") or 0
+    if renewed():
+        return n >= FRESH_NEWS_SIM and row.get("band") != BANDS[2]
     return n >= FRESH_NEWS and n >= FRESH_SHARE * (row.get("news_total") or 0)
 
 
 def official(query: str, news_keys: tuple[str, str]) -> list[dict]:
-    """그 말을 다룬 공식 기관 문서(웹문서 검색 30건 가운데 OFFICIAL 도메인만). [{title, host, link, text}]"""
-    items = _hub(DOCS_API, news_keys, {"query": query, "display": 30, "start": 1}).get("items") or []
+    """그 말을 다룬 공식 기관 문서(웹문서 검색 40건 가운데 OFFICIAL 도메인만). [{title, host, link, text}]"""
+    items = []
+    for start in (1, 1 + PAGE):
+        got = _hub(DOCS_API, news_keys, {"query": query, "display": PAGE, "start": start}).get("items") or []
+        items += got
+        if len(got) < PAGE:
+            break
+        time.sleep(0.1)
+    items = list({str(it.get("link", "")): it for it in items}.values())
     rows = [{"title": _plain(it.get("title", "")), "host": _host(str(it.get("link", ""))), "link": str(it.get("link", "")),
              "text": _plain(it.get("description", ""))} for it in items]
     return [r for r in rows if OFFICIAL.search(r["host"])]
@@ -376,27 +472,30 @@ def band(total: int) -> str:
 
 
 def size(query: str, keys: tuple[str, str] | None = None) -> dict:
-    """그 말의 경쟁 글 수와 띠."""
-    total = int(search(query, display=1, keys=keys).get("total") or 0)
-    return {"phrase": query, "total": total, "band": band(total)}
+    """그 말의 경쟁(전체 글 수·제목 경쟁)과 띠."""
+    posts, total = blog_posts(query, CROWD_TOP, keys)
+    return {"phrase": query, **_rivals(total, crowd(query, posts))}
 
 
-def rank(query: str, blog_pattern: str, depth: int = 300, keys: tuple[str, str] | None = None) -> dict:
-    """그 말로 검색했을 때 `blog_pattern`(정규식, 블로그 주소에 대조)에 맞는 첫 글의 순위. depth 안에 없으면 rank는 None."""
-    keys = keys or load_keys()
-    pat, total = re.compile(blog_pattern), 0
-    for start in range(1, depth + 1, PAGE):
-        page = search(query, start=start, display=PAGE, keys=keys)
-        total = int(page.get("total") or 0)
-        items = page.get("items") or []
-        for i, it in enumerate(items):
-            if pat.search(str(it.get("link", ""))) or pat.search(str(it.get("bloggerlink", ""))):
-                return {"phrase": query, "total": total, "band": band(total), "rank": start + i,
-                        "title": re.sub(r"<[^>]+>", "", str(it.get("title", ""))), "link": str(it.get("link", ""))}
-        if len(items) < PAGE:
-            break
-        time.sleep(0.15)
-    return {"phrase": query, "total": total, "band": band(total), "rank": None, "title": "", "link": ""}
+def rank(query: str, blog_pattern: str, depth: int = BLOG_DEPTH, keys: tuple[str, str] | None = None) -> dict:
+    """그 말로 검색했을 때 `blog_pattern`(정규식, 블로그 주소에 대조)에 맞는 첫 글의 순위. depth 안에 없으면 rank는 None.
+    제목 경쟁은 그 글을 빼고 센다(내 글이 경쟁자로 잡히지 않게)."""
+    pat = re.compile(blog_pattern)
+    posts, total = blog_posts(query, max(depth, CROWD_TOP), keys)
+    mine = [i for i, it in enumerate(posts) if pat.search(str(it.get("link", ""))) or pat.search(str(it.get("bloggerlink", "")))]
+    others = [it for i, it in enumerate(posts[:CROWD_TOP]) if i not in mine]
+    hit = posts[mine[0]] if mine and mine[0] < depth else {}
+    return {"phrase": query, **_rivals(total, crowd(query, others)), "rank": mine[0] + 1 if hit else None,
+            "title": re.sub(r"<[^>]+>", "", str(hit.get("title", ""))), "link": str(hit.get("link", ""))}
+
+
+def _weight(r: dict) -> int:
+    """경쟁의 크기 — 지금 고르기에 쓰는 값."""
+    return r.get("crowd") or 0 if renewed() else r["total"]
+
+
+def _rival_text(r: dict) -> str:
+    return f"제목 경쟁 {r['crowd']}/{CROWD_TOP}편" if renewed() else f"경쟁 글 {r['total']:,}편"
 
 
 def pick(rows: list[dict]) -> dict | None:
@@ -405,18 +504,18 @@ def pick(rows: list[dict]) -> dict | None:
     for b in BANDS[:2]:
         ok = [r for r in rows if r["band"] == b and r.get("searches") is not None and r["searches"] >= MIN_SEARCHES]
         if ok:
-            return max(ok, key=lambda r: (r["searches"], -r["total"]))
+            return max(ok, key=lambda r: (r["searches"], -_weight(r)))
     # 새로 뜬 말(2026-11-14): 월 검색은 지난 30일 값이라 오늘 처음 뜬 이름·사건은 0으로 나온다 — 재긴 했는데 문턱 아래인 말 가운데
     # 지난 24시간에 기사가 몰린 것(`is_fresh`)을 고른다(실측: 방문을 가장 많이 만든 말들이 그날 뉴스의 이름+사건이었다).
     for b in BANDS[:2]:
         fresh = [r for r in rows if r["band"] == b and r.get("searches") is not None and is_fresh(r)]
         if fresh:
-            return max(fresh, key=lambda r: (r["news24"], -r["total"]))
+            return max(fresh, key=lambda r: (r["news24"], -_weight(r)))
     return None
 
 
 def _order(r: dict) -> tuple:
-    return (BANDS.index(r["band"]), -(r.get("searches") or 0), r["total"])
+    return (BANDS.index(r["band"]), -(r.get("searches") or 0), _weight(r))
 
 
 NET_ERRORS = (urllib.error.URLError, ValueError, TimeoutError, KeyError)
@@ -453,11 +552,12 @@ def _report(failed: list[tuple[str, str]]) -> int:
 def _line(r: dict) -> str:
     s_txt = "      –" if r.get("searches") is None else f"{r['searches']:>7,}"
     n = r.get("news24")
-    n_txt = "   –" if n is None else f"{NEWS_CAP}+" if n >= NEWS_CAP else f"{n:>4}"
+    n_txt = "   –" if n is None else f"{n:>3}/{NEWS_CAP}" if renewed() else f"{NEWS_CAP}+" if n >= NEWS_CAP else f"{n:>4}"
     g = r.get("surge")
     g_txt = "     " if g is None else f"×{g:<4}"
-    mark = (" 기사 몰림" if is_fresh(r) else "") + (" 검색 뜨는 중" if is_rising(r) else "")
-    return f"{r['band']}  월 검색 {s_txt}회  경쟁 글 {r['total']:>9,}편  기사 24시간 {n_txt}건  검색 {g_txt}{mark}  {r['phrase']}"
+    mark = (" 기사 몰림" if is_fresh(r) else "") + (" 기사 넘침" if is_flooded(r) else "") + (" 검색 뜨는 중" if is_rising(r) else "")
+    rivals = _rival_text(r) if renewed() else f"경쟁 글 {r['total']:>9,}편"
+    return f"{r['band']}  월 검색 {s_txt}회  {rivals}  기사 24시간 {n_txt}건  검색 {g_txt}{mark}  {r['phrase']}"
 
 
 def guide_topics(doc: Path | None = None) -> list[dict]:
@@ -512,7 +612,7 @@ def guide_main(as_json: bool) -> int:
             t.update(size(t["phrase"], keys))
         except NET_ERRORS as e:
             failed.append((t["phrase"], f"{type(e).__name__}: {e}"))
-            t.update(total=0, band=BANDS[2])
+            t.update(total=0, crowd=0, band=BANDS[2])
         time.sleep(0.1)
     timing(left, keys, news_keys, failed)
     left.sort(key=lambda t: (not t["first"], not (is_fresh(t) or is_rising(t)), not t["season"], *_order(t)))
@@ -548,7 +648,8 @@ def news_main(query: str, as_official: bool) -> int:
         now = dt.datetime.now(dt.timezone.utc)
         items, total = news(query, news_keys)
         day = [a for a in items if (now - a["at"]).total_seconds() <= 86400]
-        print(f"{query}: 지난 24시간 기사 {len(day)}{'건 이상' if len(day) >= NEWS_CAP else '건'} (전체 {total:,}건) — 최신 15건")
+        scope = f"관련도순 {len(items)}건 가운데" if total is None else f"전체 {total:,}건"
+        print(f"{query}: 지난 24시간 기사 {len(day)}{'건 이상' if len(day) >= NEWS_CAP else '건'} ({scope}) — 최신 15건")
         for a in items[:15]:
             print(f"{int((now - a['at']).total_seconds() // 3600):>4}시간 전  {a['press']:<22} {a['title']}\n            {a['link']}")
         return 0
@@ -637,9 +738,9 @@ def main(argv: list[str]) -> int:
             print(f"→ 좁은 말: {', '.join(narrow)}" if narrow else
                   "→ 좁은 말이 없습니다. 같은 이야기의 더 좁힌 말(이름+사건, 이름+제도, 낯선 고유명사)을 두세 개 더 재 보십시오.")
         elif best and (best["searches"] or 0) >= MIN_SEARCHES:
-            print(f"→ 고를 말: {best['phrase']} (월 검색 {best['searches']:,}회 · 경쟁 글 {best['total']:,}편 · {best['band']})")
+            print(f"→ 고를 말: {best['phrase']} (월 검색 {best['searches']:,}회 · {_rival_text(best)} · {best['band']})")
         elif best:
-            print(f"→ 고를 말: {best['phrase']} (새로 뜬 말 — 월 검색은 아직 안 잡혔고 지난 24시간 기사 {best['news24']}건 · 경쟁 글 {best['total']:,}편 · {best['band']})")
+            print(f"→ 고를 말: {best['phrase']} (새로 뜬 말 — 월 검색은 아직 안 잡혔고 지난 24시간 기사 {best['news24']}건 · {_rival_text(best)} · {best['band']})")
         elif rows:
             print(f"→ 고를 말이 없습니다 — 앞에 설 수 있는 말(좁음·보통) 가운데 월 검색 {MIN_SEARCHES}회를 넘는 것도, 지난 24시간에 기사가 몰린 것도 없습니다. "
                   "다른 꼴(이름+사건, 이름+제도)을 더 재거나 `--related \"씨앗\"`으로 사람들이 실제로 치는 꼴을 찾으십시오.")

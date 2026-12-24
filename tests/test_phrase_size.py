@@ -10,6 +10,17 @@ from unittest import mock
 from scripts import phrase_size as ps
 
 
+def setUpModule():
+    """옛 방법 시험은 바꾸는 날(SWITCH)이 지난 뒤에도 옛 방법으로 돈다. 새 방법은 RenewedTest가 본다."""
+    p = mock.patch.object(ps, "SWITCH", dt.date.max)
+    p.start()
+    unittest.addModuleCleanup(p.stop)
+
+
+def _posts(n, start=0, title="남의 글", who="someone"):
+    return [{"title": title, "link": f"https://blog.naver.com/{who}/{start + i}", "bloggerlink": f"blog.naver.com/{who}"} for i in range(n)]
+
+
 class _Resp:
     def __init__(self, body): self._b = json.dumps(body).encode()
     def read(self): return self._b
@@ -186,9 +197,8 @@ class PhraseSizeTest(unittest.TestCase):
         self.assertIn("받지 못했습니다: 말", err.getvalue())
 
     def test_rank_finds_blog_on_second_page(self):
-        other = [{"title": "남의 글", "link": "https://blog.naver.com/someone/1", "bloggerlink": "blog.naver.com/someone"}] * ps.PAGE
         mine = [{"title": "<b>우리</b> 글", "link": "https://blog.naver.com/ourblog/22", "bloggerlink": "blog.naver.com/ourblog"}]
-        with mock.patch.object(ps.urllib.request, "urlopen", _fake(totals={"말": 500}, pages={("말", 1): other, ("말", ps.PAGE + 1): other[:6] + mine})), \
+        with mock.patch.object(ps.urllib.request, "urlopen", _fake(totals={"말": 500}, pages={("말", 1): _posts(ps.PAGE), ("말", ps.PAGE + 1): _posts(6, ps.PAGE) + mine})), \
                 mock.patch.object(ps.time, "sleep", lambda s: None):
             r = ps.rank("말", r"blog\.naver\.com/ourblog(/|$)", keys=("id", "sec"))
         self.assertEqual((r["rank"], r["title"], r["band"]), (ps.PAGE + 7, "우리 글", "좁음"))
@@ -202,12 +212,22 @@ class PhraseSizeTest(unittest.TestCase):
             return _Resp({"total": 5, "items": []})
         with mock.patch.object(ps.urllib.request, "urlopen", opener):
             ps.rank("말", "x", keys=("id", "sec")); ps.size("말", keys=("id", "sec"))
-        self.assertLessEqual(max(seen), 30)
-        self.assertEqual(ps.PAGE, 30)
+        self.assertLessEqual(max(seen), 20)
+        self.assertEqual(ps.PAGE, 20)
+
+    def test_rank_skips_the_posts_naver_repeats_after_seventy(self):
+        """네이버는 서로 다른 글을 70편쯤만 주고 그 뒤 쪽은 51~70번째를 되풀이한다 — 되풀이된 글을 빼야 61~70위가 맞게 적힌다."""
+        listing = _posts(64) + _posts(1, 900, "우리 글", "ourblog") + _posts(5, 64)
+        pages = {("말", 1): listing[:20], ("말", 21): listing[20:40], ("말", 41): listing[40:60], **{("말", st): listing[50:70] for st in range(61, 182, 20)}}
+        calls = []
+        fake = _fake(totals={"말": 500}, pages=pages)
+        with mock.patch.object(ps.urllib.request, "urlopen", lambda req, timeout=0: calls.append(1) or fake(req, timeout)), \
+                mock.patch.object(ps.time, "sleep", lambda s: None):
+            r = ps.rank("말", r"blog\.naver\.com/ourblog(/|$)", depth=120, keys=("id", "sec"))
+        self.assertEqual((r["rank"], len(calls)), (65, 4))
 
     def test_rank_none_when_not_within_depth(self):
-        other = [{"title": "남", "link": "https://blog.naver.com/someone/1", "bloggerlink": "blog.naver.com/someone"}] * ps.PAGE
-        with mock.patch.object(ps.urllib.request, "urlopen", _fake(totals={"말": 90_000}, pages={("말", s): other for s in range(1, 301, ps.PAGE)})), \
+        with mock.patch.object(ps.urllib.request, "urlopen", _fake(totals={"말": 90_000}, pages={("말", s): _posts(ps.PAGE, s) for s in range(1, 182, ps.PAGE)})), \
                 mock.patch.object(ps.time, "sleep", lambda s: None):
             r = ps.rank("말", r"blog\.naver\.com/ourblog(/|$)", keys=("id", "sec"))
         self.assertIsNone(r["rank"])
@@ -422,6 +442,78 @@ class TimingTest(unittest.TestCase):
         self.assertTrue(lines[1].startswith("K 먼저"))
         self.assertIn("검색 뜨는 중", lines[2]); self.assertTrue(lines[3].startswith("C 제철"))
         self.assertIn("이미 쓴 주제 가운데 지금이 제철인 것", lines[5]); self.assertIn("쓴 말(12월)", lines[5])
+
+
+class RenewedTest(unittest.TestCase):
+    """SWITCH 날부터의 방법. 가짜 네이버가 2027-01-25의 제한을 그대로 건다 — 넘는 요청이 하나라도 나가면 실패한다."""
+
+    def _run(self, argv, blog=None, news=None, tool=None, docs=None, days=0):
+        """blog = {말: [제목, …]}(관련도순), news = {말: [몇 시간 전, …]}(관련도순)."""
+        from email.utils import format_datetime
+        from urllib.parse import parse_qs, urlparse
+        base = _fake(tool=tool)
+        def opener(req, timeout=0):
+            u = urlparse(req.full_url)
+            if not u.path.startswith("/search/v1/"):
+                return base(req, timeout)
+            q = {k: v[0] for k, v in parse_qs(u.query).items()}
+            assert int(q["display"]) <= 20 and int(q["start"]) <= 181 and q.get("sort") != "date", q
+            a, b = int(q["start"]) - 1, int(q["start"]) - 1 + int(q["display"])
+            if u.path.endswith("blog"):
+                rows = [{"title": t, "link": f"https://blog.naver.com/x/{i}"} for i, t in enumerate((blog or {}).get(q["query"], []))]
+            elif u.path.endswith("news"):
+                rows = [{"title": f"기사 {i}", "originallink": f"https://www.press{i}.co.kr/a", "pubDate": format_datetime(NOW - dt.timedelta(hours=h))}
+                        for i, h in enumerate((news or {}).get(q["query"], []))]
+            else:
+                rows = [{"title": t, "link": link, "description": ""} for link, t in (docs or {}).get(q["query"], [])]
+            return _Resp({"total": min(len(rows) * 1000, 200), "items": rows[a:b]})
+        out, err = io.StringIO(), io.StringIO()
+        with mock.patch.dict(os.environ, TimingTest.ENV, clear=True), mock.patch.object(ps, "KEY_FILE", ps.Path("/nonexistent/x.env")), \
+                mock.patch.object(ps, "SWITCH", dt.date(2026, 11, 14) + dt.timedelta(days=days)), \
+                mock.patch.object(ps.urllib.request, "urlopen", opener), mock.patch.object(ps.time, "sleep", lambda s: None), \
+                mock.patch.object(ps.dt, "datetime", _Clock), redirect_stdout(out), redirect_stderr(err):
+            rc = ps.main(argv)
+        return rc, out.getvalue(), err.getvalue()
+
+    BLOG = {"큰 말": ["큰 말 풀이"] * 70, "중간 말": ["중간 말"] * 20 + ["딴 글"] * 50, "좁은 말": ["말이 좁은 이유"] * 5 + ["딴 글"] * 65}
+    TOOL = [("큰말", 9000, 30000), ("중간말", 2000, 9000), ("좁은말", 60, 220)]
+
+    def test_capped_total_does_not_make_every_phrase_narrow(self):
+        """전체 건수가 모두 200으로 와도 넓은 말은 넓음이다 — 이 공지에서 가장 조용히 틀릴 곳."""
+        rc, out, err = self._run(["큰 말", "중간 말", "좁은 말"], blog=self.BLOG, tool=self.TOOL)
+        self.assertEqual((rc, err), (0, ""))
+        self.assertEqual([line[:2] for line in out.splitlines()[:3]], ["좁음", "보통", "넓음"])
+        self.assertIn("→ 고를 말: 좁은 말 (월 검색 280회 · 제목 경쟁 5/40편 · 좁음)", out)
+        self.assertNotIn("200편", out)
+
+    def test_day_before_the_switch_still_uses_the_old_way(self):
+        with self.assertRaises(AssertionError):     # 옛 방법은 최신순 100건을 부른다 — 그래서 SWITCH가 1월 25일보다 앞이어야 한다
+            self._run(["좁은 말"], blog=self.BLOG, tool=self.TOOL, days=1)
+
+    def test_switch_is_before_naver_closes_the_old_values(self):
+        import re
+        real = re.search(r"^SWITCH = dt\.date\((\d+), (\d+), (\d+)\)", ps.Path(ps.__file__).read_text(encoding="utf-8"), re.M)
+        self.assertLess(dt.date(*map(int, real.groups())), dt.date(2027, 1, 25))
+
+    def test_news_marks_from_relevance_order(self):
+        blog = {k: ["딴 글"] * 70 for k in ("뜬 말", "넘친 말", "잠잠한 말")} | {"흔한 말": ["흔한 말"] * 70}
+        news = {"뜬 말": [1] * 9 + [50] * 91, "넘친 말": [1] * 30 + [50] * 70, "잠잠한 말": [1] * 3 + [900] * 97, "흔한 말": [1] * 12 + [50] * 88}
+        rc, out, _ = self._run(list(blog), blog=blog, news=news, tool=[("없는말", 1, 1)])
+        line = {k: next(x for x in out.splitlines() if x.endswith("  " + k)) for k in blog}
+        self.assertIn("기사 24시간   9/100건", line["뜬 말"]); self.assertIn("기사 몰림", line["뜬 말"]); self.assertNotIn("기사 넘침", line["뜬 말"])
+        self.assertIn("기사 넘침", line["넘친 말"])
+        self.assertNotIn("기사 몰림", line["잠잠한 말"]); self.assertNotIn("기사 몰림", line["흔한 말"])
+
+    def test_every_mode_stays_inside_the_limits(self):
+        rc, out, _ = self._run(["--news", "뜬 말"], news={"뜬 말": [30, 2, 5]})
+        self.assertEqual(rc, 0)
+        self.assertIn("지난 24시간 기사 2건 (관련도순 3건 가운데)", out)
+        self.assertLess(out.index("press1.co.kr"), out.index("press2.co.kr"))       # 시간순으로 다시 세운다
+        rc, out, _ = self._run(["--official", "말"], docs={"말": [(f"https://a{i}.com/", "x") for i in range(25)] + [("https://www.nts.go.kr/a", "국세청")]})
+        self.assertIn("nts.go.kr", out)                                              # 둘째 쪽에 있어도 찾는다
+        rc, out, _ = self._run(["--variants", "증안펀드"], blog={"증안펀드": ["증안기금 규모", "증안기금이 다시", "증안펀드 가동"]}, tool=[("증안펀드", 1, 1)])
+        self.assertIn("증안기금", out)
+        self.assertEqual(self._run(["--related", "큰 말"], blog=self.BLOG, tool=self.TOOL)[0], 0)
 
 
 if __name__ == "__main__":
