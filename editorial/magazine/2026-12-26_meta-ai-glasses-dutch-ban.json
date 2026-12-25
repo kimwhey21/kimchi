@@ -1,0 +1,134 @@
+{
+ "kind": "feature",
+ "series": "매거진",
+ "group": "기업과 기술",
+ "date": "2026-12-26",
+ "slug": "meta-ai-glasses-dutch-ban",
+ "radar_origin": "네덜란드 “메타 AI안경 판매 중단…사생활 침해 우려” - KBS 뉴스",
+ "featured_photo": {
+  "url": "https://images.unsplash.com/photo-1588768904397-cb062c91ba55?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDQzMzk2fDB8MXxzZWFyY2h8MXx8Y2FtZXJhJTIwZ2xhc3NlcyUyMGZhY2V8ZW58MHwwfHx8MTc5ODIzNjIzMXww&ixlib=rb-4.1.0&q=80&w=1080",
+  "unsplash_id": "0WYgQLYL3Co",
+  "credit": "Unsplash"
+ },
+ "sources": [
+  {
+   "name": "PBS",
+   "title": "Dutch court orders immediate ban on sale of Meta glasses in the Netherlands over privacy concerns (AP, 2026-12-24)",
+   "url": "https://www.pbs.org/newshour/world/dutch-court-orders-immediate-ban-on-sale-of-meta-glasses-in-the-netherlands-over-privacy-concerns"
+  },
+  {
+   "name": "테크크런치",
+   "title": "Dutch court bans sale of Meta 'pervert glasses,' citing public privacy risks (2026-12-24)",
+   "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/"
+  },
+  {
+   "name": "엔가젯",
+   "title": "Newsom vetoes smart glasses privacy bill",
+   "url": "https://www.engadget.com/2274526/newsom-vetoes-smart-glasses-privacy-bill"
+  },
+  {
+   "name": "지디넷코리아",
+   "title": "개보위 \"스마트 글래스 기술 막지 않겠다…정보 파기·투명성 강화할 것\" (2026-12-18)",
+   "url": "https://zdnet.co.kr/view/?no=20261218164033"
+  }
+ ],
+ "tags": [
+  "메타AI안경",
+  "스마트안경",
+  "개인정보보호",
+  "네덜란드",
+  "AI"
+ ],
+ "ko": {
+  "title": "메타 AI안경, 오늘 내 앞에서 켜져 있을까",
+  "title_candidates": [
+   "메타 AI안경, 오늘 내 앞에서 켜져 있을까",
+   "메타 AI안경, 써도 되는 사람과 안 되는 곳",
+   "메타 AI안경, 하얀 불 하나면 충분할까"
+  ],
+  "search_phrase": "메타 AI안경",
+  "narrative": [
+   {
+    "heading": "",
+    "body": "안경을 쓴 사람은 앞을 볼 뿐인데, 마주 선 사람은 찍히는지 알 길이 없습니다.\n네덜란드 법원이 바로 이 점을 들어 메타 AI안경의 판매를 당장 멈추라고 명령했습니다.\n휴대전화에도 카메라가 달려 있는데, 왜 하필 안경일까요?"
+   },
+   {
+    "heading": "법원이 문제 삼은 것은 모르게 찍힌다는 점",
+    "body": "암스테르담 법원의 판단은 12월 24일에 나왔습니다.\n네덜란드의 개인정보·소비자 단체가 낸 소송이었습니다. 미국 PBS가 실은 AP통신 기사에 따르면 법원은 이렇게 적었습니다.\n“안경이 남을 눈치채지 못하게 녹화하는 데도 쓰인다는 점은 충분히 그럴듯합니다.”\n법원은 안경을 쓰지 않은 사람 쪽을 봤습니다. 평범해 보이는 어떤 안경도 메타 안경일지 모른다고 늘 생각해야 한다는 것입니다.\n“사람들은 더 이상 거리낌 없이 자기 자신으로 있을 수 없습니다.”\n휴대전화는 들어 올리면 티가 나지만, 안경은 평소 모습 그대로입니다."
+   },
+   {
+    "heading": "멈춰야 하는 것은 판매만이 아닙니다",
+    "body": "법원은 네덜란드에 사는 사람이 찍힌 영상을 AI 학습에 쓰지 말라고도 명령했습니다.\n따르지 않으면 1월 18일부터 하루 10만 유로를 물어야 하고, 상한은 1,000만 유로입니다.\n기술 매체 테크크런치에 따르면 판결문은 여성 수백 명이 몰래 촬영된 증거도 들었습니다. 그 사진과 영상은 텔레그램 단체방에서 수천 명에게 퍼졌습니다.\n다만 이 금지는 네덜란드 안의 이야기입니다. 본안 전의 긴급 명령이고, 메타는 항소하겠다고 했습니다."
+   },
+   {
+    "heading": "하얀 불 하나를 두고 갈린 말",
+    "body": "메타는 녹화할 때 안경에 하얀 불이 켜진다고 설명해 왔습니다. 비판하는 쪽은 그 불로는 주변 사람이 알아채기 어렵다고 말합니다.\n메타는 법원의 판단이 제품을 잘못 이해한 데서 나왔다며, AP에 이렇게 답했습니다.\n“어떤 스마트폰이 제공하는 것도 훨씬 뛰어넘는 개인정보 보호 장치를 갖췄습니다.”\n법원은 상대가 알아챌 수 있느냐를 물었고, 메타는 장치를 갖췄느냐로 답한 셈입니다.\n독자께서는 건너편 사람의 안경에 켜진 작은 불을 알아보실 수 있을까요?"
+   },
+   {
+    "heading": "다른 나라의 답은 제각각입니다",
+    "body": "노르웨이 정부는 10월에 병원과 탈의실이 있는 운동 시설, 학교처럼 아이들이 모이는 곳에서 한시적으로 금지하자고 의회에 제안했습니다. 전면 금지는 아니라고 선을 그었습니다.\n미국 캘리포니아에서는 사업장 안의 사적인 공간에서 몰래 녹화하면 처벌하는 법안이 나왔지만, 개빈 뉴섬 주지사가 거부권을 썼습니다.\nIT 매체 엔가젯에 따르면 주지사는 법안이 말하는 '착용형 녹화 기기'의 정의가 너무 넓다고 봤습니다.\n“공공장소에서 널리 쓰이고 녹화가 가능한 일부 스마트워치나 다른 착용 기기까지 포함될 수 있습니다.”"
+   },
+   {
+    "heading": "한국은 안내서부터 내놨습니다",
+    "body": "개인정보보호위원회는 12월 18일 '스마트 글래스 개인정보 보호 안내서'를 처음 공개했습니다.\nIT 매체 지디넷코리아가 전한 안내서를 보면, 제조사에는 촬영·녹음 표시등을 달고 이를 무력화하지 못하게 하라고 권고했습니다.\n안경을 쓰는 개인에게는 화장실·탈의실 촬영 금지를 안내했습니다. 미리 알리고, 멈춰 달라면 멈추고, 표시등을 건드리지 말라고도 당부했습니다.\n송경희 위원장은 간담회에서 이렇게 말했습니다.\n“위험을 이유로 기술을 입구에서 막는 것도 바람직하지 않다.”\n네덜란드는 판매를 막았고 한국은 쓰는 법부터 정하는 쪽입니다. 안경을 써 볼 생각이라면, 앞에 앉은 사람에게 먼저 뭐라고 말하시겠습니까?"
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "claim": "12월 24일에 나왔습니다",
+   "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+   "original": "5:45 AM PST · December 24, 2026"
+  },
+  {
+   "claim": "충분히 그럴듯합니다",
+   "url": "https://www.pbs.org/newshour/world/dutch-court-orders-immediate-ban-on-sale-of-meta-glasses-in-the-netherlands-over-privacy-concerns",
+   "original": "sufficiently plausible that the glasses are also used to record others unnoticed"
+  },
+  {
+   "claim": "거리낌 없이 자기 자신으로",
+   "url": "https://www.pbs.org/newshour/world/dutch-court-orders-immediate-ban-on-sale-of-meta-glasses-in-the-netherlands-over-privacy-concerns",
+   "original": "people can no longer be themselves without inhibition"
+  },
+  {
+   "claim": "1월 18일부터 하루 10만 유로",
+   "url": "https://www.pbs.org/newshour/world/dutch-court-orders-immediate-ban-on-sale-of-meta-glasses-in-the-netherlands-over-privacy-concerns",
+   "original": "it faces fines of 100,000 euros ($107,000) per day, starting Jan. 18, up to a maximum of 10 million euros"
+  },
+  {
+   "claim": "여성 수백 명이 몰래 촬영된",
+   "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+   "original": "hundreds of women were secretly filmed with Meta’s smart glasses and that those images were shared to thousands of people on a Telegram group"
+  },
+  {
+   "claim": "개인정보 보호 장치를 갖췄습니다",
+   "url": "https://www.pbs.org/newshour/world/dutch-court-orders-immediate-ban-on-sale-of-meta-glasses-in-the-netherlands-over-privacy-concerns",
+   "original": "were built with privacy safeguards that go way beyond what any smartphone offers"
+  },
+  {
+   "claim": "10월에 병원과 탈의실",
+   "url": "https://www.pbs.org/newshour/world/dutch-court-orders-immediate-ban-on-sale-of-meta-glasses-in-the-netherlands-over-privacy-concerns",
+   "original": "In October, Norway's government proposed that the nation's parliament enact a temporary ban on Meta's glasses in places like healthcare facilities, or fitness centers with changing rooms and showers."
+  },
+  {
+   "claim": "일부 스마트워치나 다른 착용 기기까지",
+   "url": "https://www.engadget.com/2274526/newsom-vetoes-smart-glasses-privacy-bill",
+   "original": "could include certain smartwatches or other worn devices widely used in public spaces and capable of recording"
+  },
+  {
+   "claim": "'착용형 녹화 기기'의 정의가",
+   "url": "https://www.engadget.com/2274526/newsom-vetoes-smart-glasses-privacy-bill",
+   "original": "the bill's definition of 'wearable recording device'"
+  },
+  {
+   "claim": "12월 18일 '스마트 글래스",
+   "url": "https://zdnet.co.kr/view/?no=20261218164033",
+   "original": "개인정보보호위원회는 18일 서울 중구 더그랜드롯데 서울에서 '스마트 글래스 개인정보 보호 안내서'를 처음 공개하고"
+  },
+  {
+   "claim": "입구에서 막는 것도 바람직하지 않다",
+   "url": "https://zdnet.co.kr/view/?no=20261218164033",
+   "original": "위험을 이유로 기술을 입구에서 막는 것도 바람직하지 않다"
+  }
+ ]
+}
