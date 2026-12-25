@@ -1,155 +1,15 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "window": "3개월",
- "total_clicks": 2,
- "total_impressions": 276,
+ "total_clicks": 1,
+ "total_impressions": 71,
  "queries": [
-  {
-   "query": "kospi vs kosdaq",
-   "clicks": 0,
-   "impressions": 3,
-   "ctr": 0.0,
-   "position": 6.7
-  },
-  {
-   "query": "kospi elliott wave analysis 2026",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0.0,
-   "position": 45.0
-  },
-  {
-   "query": "difference between kospi and kosdaq",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0.0,
-   "position": 1.0
-  },
-  {
-   "query": "모두 정리해줘",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0.0,
-   "position": 2.0
-  },
-  {
-   "query": "can foreigners buy korean stocks",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0.0,
-   "position": 4.0
-  },
-  {
-   "query": "kospi 200 index methodology",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0.0,
-   "position": 5.0
-  },
-  {
-   "query": "kosdaq vs kospi",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0.0,
-   "position": 6.0
-  },
-  {
-   "query": "dart filings",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0.0,
-   "position": 7.0
-  },
-  {
-   "query": "englishdart",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0.0,
-   "position": 8.0
-  },
   {
    "query": "krx kospi pbr per 차이",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0.0,
    "position": 8.0
-  },
-  {
-   "query": "kospi holiday",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0.0,
-   "position": 37.0
-  },
-  {
-   "query": "how to buy korean stocks",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0.0,
-   "position": 42.0
-  },
-  {
-   "query": "kospi market hours",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0.0,
-   "position": 60.0
-  },
-  {
-   "query": "korea stock market holidays",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0.0,
-   "position": 61.0
-  },
-  {
-   "query": "korean stock market holidays",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0.0,
-   "position": 62.0
-  },
-  {
-   "query": "kospi trading hours",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0.0,
-   "position": 62.0
-  },
-  {
-   "query": "korean stock market open time",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0.0,
-   "position": 64.0
-  },
-  {
-   "query": "krx holidays",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0.0,
-   "position": 64.0
-  },
-  {
-   "query": "korea stock exchange holiday",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0.0,
-   "position": 65.0
-  },
-  {
-   "query": "korea inheritance tax",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0.0,
-   "position": 73.0
-  },
-  {
-   "query": "korea stock settlement cycle t+2 2025 2026 krx 결제일 t+2",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0.0,
-   "position": 87.0
   }
  ]
 }
