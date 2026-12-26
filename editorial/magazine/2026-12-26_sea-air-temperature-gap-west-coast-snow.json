@@ -1,0 +1,134 @@
+{
+ "kind": "feature",
+ "series": "매거진",
+ "group": "과학",
+ "date": "2026-12-26",
+ "slug": "sea-air-temperature-gap-west-coast-snow",
+ "radar_origin": "구글 트렌드 급상승 검색어: [검색 1000+] 강풍 — 강풍에 대설·한파까지…제주서 잇단 피해 신고(종합)",
+ "featured_photo": {
+  "url": "https://images.unsplash.com/photo-1544727854-8cc17ab68ba0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDQzMzk2fDB8MXxzZWFyY2h8Mnx8d2ludGVyJTIwc2VhJTIwc25vd3xlbnwwfDB8fHwxNzk4Mjc5NTk5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "unsplash_id": "5Y1iNj2JZbM",
+  "credit": "Unsplash / Jan Genge"
+ },
+ "sources": [
+  {
+   "name": "MBC",
+   "title": "[포커스] '화이트 크리스마스' 가능할까? (2026-12)",
+   "url": "https://imnews.imbc.com/replay/2026/nw1400/article/10002979_36974.html"
+  },
+  {
+   "name": "YTN",
+   "title": "'최강 한파 절정' 서해안 폭설…일요일 수도권 눈 (2026-12-26, 네이트뉴스)",
+   "url": "https://m.news.nate.com/view/20261226n04436"
+  },
+  {
+   "name": "YTN",
+   "title": "내일도 '최강 한파'…서울 아침 -12℃·수도권 최고 5cm 눈 (2026-12-26, 네이트뉴스)",
+   "url": "https://m.news.nate.com/view/20261226n06587"
+  },
+  {
+   "name": "미국 해양대기청(NOAA)",
+   "title": "What Is Lake Effect Snow?",
+   "url": "https://www.nesdis.noaa.gov/about/k-12-education/ice-snow/what-lake-effect-snow"
+  },
+  {
+   "name": "더페어",
+   "title": "함평·영광 대설경보…서해안 최대 20㎝ 이상 폭설 (2026-12-26)",
+   "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98925"
+  },
+  {
+   "name": "서울대",
+   "title": "수도권 기습 폭설 발생 원인 규명 (서울대 연구처)",
+   "url": "https://snurnd.snu.ac.kr/node/2211"
+  }
+ ],
+ "tags": [
+  "해기차",
+  "서해안폭설",
+  "대설특보",
+  "한파"
+ ],
+ "ko": {
+  "title": "해기차 벌어진 밤, 눈은 왜 서해안에 쏟아질까",
+  "title_candidates": [
+   "해기차 벌어진 밤, 눈은 왜 서해안에 쏟아질까",
+   "해기차: 서해안 폭설 전에 알아둘 것 세 가지",
+   "해기차를 알면 오늘 밤 내릴 눈이 보입니다"
+  ],
+  "search_phrase": "해기차",
+  "narrative": [
+   {
+    "heading": "",
+    "body": "서해안에 눈이 얼마나 쏟아질지는 하늘만 봐서는 알 수 없습니다.\n차가운 공기가 덜 식은 바다를 건너면 그 온도 차이를 먹고 눈구름이 자랍니다. 이 차이를 해기차(海氣差)라고 부릅니다.\n그렇다면 같은 한파에도 왜 어떤 곳은 맑고 어떤 곳은 눈에 파묻힐까요? 바다와 공기가 몇 도나 벌어져야 눈이 쏟아질까요?"
+   },
+   {
+    "heading": "바다가 없다면 춥고 맑기만 합니다",
+    "body": "찬 공기는 원래 수증기를 많이 품지 못합니다. 그런데 서해를 지나는 동안 바다에서 열과 수증기를 넘겨받습니다.\n아래쪽이 데워진 공기는 불안정해지고 구름이 솟아오릅니다. 김승배 한국자연재난협회 본부장은 YTN에서 바다를 지워 보라고 했습니다.\n“만약 서해 바다가 없다고 한다면 우리나라는 구름 한 점 없이 춥지만 맑은 날씨가 이어지죠.”\n같은 일은 미국 오대호에서도 벌어지고, ‘호수 효과 눈’이라는 이름이 붙어 있습니다. 미국 해양대기청(NOAA)의 설명은 이렇습니다.\n“호수 효과 눈은 영하의 찬 공기가 상대적으로 따뜻한 호수 위를 지날 때 만들어집니다.”"
+   },
+   {
+    "heading": "15도 넘게 벌어지면 조심합니다",
+    "body": "재는 곳은 땅 위가 아닙니다. 바닷물 온도와 1.5km쯤 위 공기의 온도를 견줍니다.\n윤태구 기상분석관은 성탄절을 앞두고 MBC에서 기준을 이렇게 말했습니다.\n“보통 해수면 온도와 1.5킬로미터 상공의 기온을 비교해서, 15도 이상 차이가 나면 눈구름이 만들어지기 좋은 조건으로 보거든요.”\n당시 예상은 서해 수온 10도 안팎, 상공 영하 15도 안팎이었습니다. 차이가 25도이니 기준을 10도나 넘긴 셈입니다.\n다만 기준선은 말하는 사람마다 조금 다릅니다. 김 본부장은 13도 이상이면 눈구름으로 발달한다고 설명했습니다."
+   },
+   {
+    "heading": "숫자만 크다고 다 쌓이지는 않습니다",
+    "body": "해기차는 눈구름이 자랄 힘을 알려 주는 숫자입니다. 윤 분석관도 바람의 세기와 지속 시간을 함께 따져야 한다고 덧붙였습니다.\n구름이 어느 땅에 닿느냐는 바람 방향이 정합니다. 북서풍이 불면 바다를 건넌 구름이 충남과 호남 서해안으로 밀려듭니다.\n실제로 26일 정오에는 광주 광산의 적설량이 26.3cm까지 올라갔습니다. 함평과 영광에는 대설경보가 발효됐습니다."
+   },
+   {
+    "heading": "내일은 수도권 차례입니다",
+    "body": "27일 오후부터는 바람이 서풍으로 바뀝니다. YTN 예보로는 서울을 비롯한 수도권에 1~5cm의 눈이 쌓이겠습니다.\n수도권 눈에는 바다 말고 땅 모양도 끼어듭니다. 서울대 연구진은 옹진반도와 황해도 쪽 산줄기가 서해에서 온 눈구름을 더 키울 수 있다는 것을 컴퓨터 모형 실험에서 확인했습니다.\n특보와 예상 적설량은 밤사이 바뀔 수 있으니 나서기 전에 기상청 발표를 다시 보세요.\n다음 한파 때 일기예보에 ‘해기차’가 나오면, 우리 동네는 바다를 건너온 바람이 닿는 쪽일까요?"
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "claim": "만약 서해 바다가 없다고",
+   "url": "https://m.news.nate.com/view/20261226n04436",
+   "original": "만약 서해 바다가 없다고 한다면 우리나라는 구름 한 점 없이 춥지만 맑은 날씨가 이어지죠"
+  },
+  {
+   "claim": "호수 효과 눈은 영하의 찬 공기가",
+   "url": "https://www.nesdis.noaa.gov/about/k-12-education/ice-snow/what-lake-effect-snow",
+   "original": "Lake effect snow forms when cold, below-freezing air passes over a lake"
+  },
+  {
+   "claim": "1.5km쯤 위 공기",
+   "url": "https://imnews.imbc.com/replay/2026/nw1400/article/10002979_36974.html",
+   "original": "보통 해수면 온도와 1.5킬로미터 상공의 기온을 비교해서, 15도 이상 차이가 나면 눈구름이 만들어지기 좋은 조건으로 보거든요"
+  },
+  {
+   "claim": "15도 이상 차이가 나면",
+   "url": "https://imnews.imbc.com/replay/2026/nw1400/article/10002979_36974.html",
+   "original": "보통 해수면 온도와 1.5킬로미터 상공의 기온을 비교해서, 15도 이상 차이가 나면 눈구름이 만들어지기 좋은 조건으로 보거든요"
+  },
+  {
+   "claim": "상공 영하 15도 안팎",
+   "url": "https://imnews.imbc.com/replay/2026/nw1400/article/10002979_36974.html",
+   "original": "지금 서해 수온이 10도 안팎이고, 상공에는 영하 15도 안팎의 찬 공기가 내려올 것으로 보여 이 차이가 무려 25도나 되는 거죠"
+  },
+  {
+   "claim": "차이가 25도이니",
+   "url": "https://imnews.imbc.com/replay/2026/nw1400/article/10002979_36974.html",
+   "original": "이 차이가 무려 25도나 되는 거죠. 바람의 세기나 지속 시간도 따져봐야 하지만"
+  },
+  {
+   "claim": "13도 이상이면",
+   "url": "https://m.news.nate.com/view/20261226n04436",
+   "original": "약 1.5km 상층과 해수면과 13도 이상 차이가 나면 그게 눈구름으로 발달하거든요"
+  },
+  {
+   "claim": "26.3cm",
+   "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98925",
+   "original": "26일 정오 기준 주요 지점 적설량은 광주 광산 26.3㎝"
+  },
+  {
+   "claim": "1~5cm의 눈",
+   "url": "https://m.news.nate.com/view/20261226n06587",
+   "original": "서울을 비롯한 수도권에는 1에서 5cm의 눈이 내려 쌓이겠습니다"
+  },
+  {
+   "claim": "27일 오후부터는",
+   "url": "https://m.news.nate.com/view/20261226n06587",
+   "original": "내일 오후부터는 바람의 방향이 서풍으로 바뀌면서 서울 등 수도권에도 눈 소식이 있는데요"
+  }
+ ]
+}
