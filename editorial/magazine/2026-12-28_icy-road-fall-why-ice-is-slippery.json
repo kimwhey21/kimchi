@@ -1,0 +1,152 @@
+{
+ "kind": "feature",
+ "series": "매거진",
+ "group": "과학",
+ "date": "2026-12-28",
+ "slug": "icy-road-fall-why-ice-is-slippery",
+ "radar_origin": "[MBC 뉴스데스크 주요뉴스] 한파 특보 해제됐지만 수도권 곳곳 '대설주의보'‥새벽까지 시간당 1~3cm 눈, 월요일 출근길 '빙판' 주의 - MBC 뉴스",
+ "featured_photo": {
+  "url": "https://images.unsplash.com/photo-1769438934439-4bb334d10744?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDQzMzk2fDB8MXxzZWFyY2h8MXx8aWN5JTIwc2lkZXdhbGslMjB3YWxraW5nfGVufDB8MHx8fDE3OTg0MDkxOTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+  "unsplash_id": "_tUM18IprNc",
+  "credit": "Unsplash"
+ },
+ "sources": [
+  {
+   "name": "퀀타매거진",
+   "title": "Why Is Ice Slippery? A New Hypothesis Slides Into the Chat",
+   "url": "https://www.quantamagazine.org/why-is-ice-slippery-a-new-hypothesis-slides-into-the-chat-20251208/"
+  },
+  {
+   "name": "자를란트대학",
+   "title": "Why we slip on ice: physicists challenge centuries-old assumptions",
+   "url": "https://www.uni-saarland.de/en/news/why-we-slip-on-ice-physicists-challenge-centuries-old-assumptions-39295.html"
+  },
+  {
+   "name": "퍼듀대",
+   "title": "'I'd rather walk like a penguin than fall'",
+   "url": "https://www.purdue.edu/newsroom/archive/releases/2018/Q1/id-rather-walk-like-a-penguin,-than-fall--purdue-expert-offers-tips-on-winter-walking.html"
+  },
+  {
+   "name": "질병관리청",
+   "title": "'2025 손상 유형 및 원인 통계' (아시아경제 보도)",
+   "url": "https://view.asiae.co.kr/article/2026082606583618460"
+  },
+  {
+   "name": "메디파나뉴스",
+   "title": "춥고 눈 오면 생기는 빙판길…넘어져도 문제지만 이후도 문제",
+   "url": "https://www.medipana.com/news/articleView.html?idxno=307623"
+  },
+  {
+   "name": "뉴시스",
+   "title": "빙판길선 '살금살금'…겨울철 고령층 낙상 주의보 (2026-12-22, 네이트)",
+   "url": "https://m.news.nate.com/view/20261222n05584"
+  }
+ ],
+ "tags": [
+  "빙판길낙상",
+  "얼음",
+  "겨울안전"
+ ],
+ "ko": {
+  "title": "빙판길 낙상, 오늘 출근길엔 왜 펭귄처럼 걸을까",
+  "search_phrase": "빙판길 낙상",
+  "title_candidates": [
+   "빙판길 낙상, 오늘 출근길엔 왜 펭귄처럼 걸을까",
+   "빙판길 낙상, 얼음이 미끄러운 이유는 아직 논쟁 중",
+   "빙판길 낙상 전에 알아둘 펭귄 걸음"
+  ],
+  "narrative": [
+   {
+    "heading": "",
+    "body": "빙판길 낙상은 겨울마다 되풀이되는데, 정작 얼음이 왜 미끄러운지는 과학자들도 아직 한목소리를 내지 못합니다.\n눈이 온 뒤의 월요일 출근길이라면 더 궁금해지는 대목입니다.\n바닥이 미끄러운 까닭도 다 못 풀었는데, 우리는 어떻게 걸어야 덜 넘어질까요?"
+   },
+   {
+    "heading": "체중이 눌러서 녹인다는 설명",
+    "body": "학교에서 흔히 듣는 답은 압력입니다. 발로 누르면 얼음의 녹는점이 내려가 물막이 생긴다는 설명으로, 1800년대 중반 영국 공학자 제임스 톰슨이 내놓았습니다.\n과학 매체 퀀타매거진을 보면 1930년대에 케임브리지의 연구자들이 이를 의심했습니다. 스키 타는 사람이 누르는 힘으로는 녹는점이 거의 달라지지 않는다는 계산이었습니다.\n그 자리를 마찰열이 채웠습니다. 문지르면 열이 나서 얼음이 녹는다는 것입니다.\n암스테르담대 물리학자 대니얼 본은 여기에 이렇게 반박합니다.\n“그 설명의 문제는, 녹는 것이 지나온 뒤쪽 얼음뿐이라는 점입니다. 지금 타고 있는 얼음이 아니고요.”\n실제로 얼음은 미끄러지기 전, 발을 딛는 순간에도 미끄러울 수 있습니다."
+   },
+   {
+    "heading": "2025년에 나온 네 번째 가설",
+    "body": "1842년 마이클 패러데이는 얼음 표면에 이미 얇은 젖은 층이 있다고 보았습니다. 녹는점 가까이에서는 이 층이 있다는 데 대체로 의견이 모입니다.\n2025년에는 독일 자를란트대학 연구팀이 다른 답을 냈습니다. 컴퓨터 모의실험에서 얼음 속 분자의 전하 쏠림(쌍극자)이 신발 바닥의 분자와 끌어당기며 결정 구조를 흐트러뜨렸다는 것입니다.\n연구를 이끈 마르틴 뮈저 교수의 말은 단호합니다.\n“얼음 위의 얇은 액체층이 생기는 데는 압력도 마찰도 특별히 큰 역할을 하지 않는 것으로 드러났습니다.”\n다만 모의실험에서 나온 결과이고, 퀀타매거진은 “의견이 모이는 분위기는 있지만 아직 결론에 이르지는 못했다”고 정리합니다. 신발이 미끄러지는 이유는 여전히 열린 문제입니다."
+   },
+   {
+    "heading": "펭귄 걸음이 권해지는 까닭",
+    "body": "원리가 열려 있어도 걷는 법은 정할 수 있습니다. 미국 퍼듀대의 보행 연구자 셜리 리트다이크는 펭귄처럼 걷기를 권합니다.\n“보폭을 줄이고 체중을 앞발 위에 두세요. 무게중심이 발이 받치는 범위 안에 있게 말입니다.”\n이유는 넘어지는 방향에 있습니다. 그는 미끄러질 때는 대개 뒤로 넘어지므로, 몸이 앞에 있으면 바로잡을 시간이 조금 더 생긴다고 설명합니다.\n퍼듀대 안내는 여기에 굽이 높거나 밑창이 매끈한 신발을 피하고, 걸으며 다른 데 정신을 팔지 말라는 당부를 덧붙입니다."
+   },
+   {
+    "heading": "넘어진 사람은 누구였나",
+    "body": "질병관리청의 2025년 손상 통계를 보면 응급실에 온 손상 원인 가운데 추락·낙상이 40.0%로 가장 많았습니다. 병원 29곳을 찾은 환자를 센 것이고, 사계절을 모두 합친 값입니다.\n이 가운데 낙상 환자는 절반 이상이 60세 이상이었고, 80세 이상은 낙상 사망 환자의 42.5%를 차지했습니다.\n겨울이라는 계절도 빼놓기 어렵습니다. 의학 매체 메디파나뉴스가 전한 질병관리청 자료를 보면 65세 이상의 추락·낙상 사고 가운데 31%가 12~2월에 몰렸습니다.\n겨울 한 철에 사고가 유독 몰리는 것입니다."
+   },
+   {
+    "heading": "집을 나서기 전 확인할 것",
+    "body": "올겨울 질병관리청이 낸 당부는 소박합니다. 나가기 전에 길 상태를 보고, 눈이나 얼음이 남은 곳은 되도록 피하는 것입니다.\n빙판길과 경사진 길에서는 보폭을 줄여 천천히 걷고, 계단에서는 손잡이를 잡으라고 합니다.\n손을 자유롭게 쓸 수 있게 장갑을 끼고, 밑창이 미끄럽지 않은 신발을 신으라는 것도 있습니다.\n오늘 아침 여러분의 손은 주머니 안에 있습니까, 밖에 있습니까?"
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "claim": "1800년대 중반 영국 공학자 제임스 톰슨",
+   "url": "https://www.quantamagazine.org/why-is-ice-slippery-a-new-hypothesis-slides-into-the-chat-20251208/",
+   "original": "In the mid-1800s, an English engineer named James Thomson suggested that when we step on ice, the pressure we exert melts its surface, making it slippery."
+  },
+  {
+   "claim": "1930년대에 케임브리지의 연구자들",
+   "url": "https://www.quantamagazine.org/why-is-ice-slippery-a-new-hypothesis-slides-into-the-chat-20251208/",
+   "original": "They calculated that an average skier exerts way too little pressure to significantly alter ice’s melting point."
+  },
+  {
+   "claim": "녹는 것이 지나온 뒤쪽 얼음뿐",
+   "url": "https://www.quantamagazine.org/why-is-ice-slippery-a-new-hypothesis-slides-into-the-chat-20251208/",
+   "original": "“The problem with that is you only melt the ice behind you, not the ice you are actually skating on,” said Daniel Bonn"
+  },
+  {
+   "claim": "1842년 마이클 패러데이",
+   "url": "https://www.quantamagazine.org/why-is-ice-slippery-a-new-hypothesis-slides-into-the-chat-20251208/",
+   "original": "In 1842, the English scientist Michael Faraday observed that two touching ice cubes will freeze to each other"
+  },
+  {
+   "claim": "2025년에는 독일 자를란트대학",
+   "url": "https://www.uni-saarland.de/en/news/why-we-slip-on-ice-physicists-challenge-centuries-old-assumptions-39295.html",
+   "original": "Instead, computer simulations by the team reveal that molecular dipoles are the key drivers behind the formation of this slippery layer"
+  },
+  {
+   "claim": "압력도 마찰도 특별히 큰 역할",
+   "url": "https://www.uni-saarland.de/en/news/why-we-slip-on-ice-physicists-challenge-centuries-old-assumptions-39295.html",
+   "original": "It turns out that neither pressure nor friction plays a particularly significant part in forming the thin liquid layer on ice"
+  },
+  {
+   "claim": "의견이 모이는 분위기는 있지만",
+   "url": "https://www.quantamagazine.org/why-is-ice-slippery-a-new-hypothesis-slides-into-the-chat-20251208/",
+   "original": "A consensus feels nearer but has yet to be reached."
+  },
+  {
+   "claim": "보폭을 줄이고 체중을 앞발 위에",
+   "url": "https://www.purdue.edu/newsroom/archive/releases/2018/Q1/id-rather-walk-like-a-penguin,-than-fall--purdue-expert-offers-tips-on-winter-walking.html",
+   "original": "Take smaller step lengths, keep your weight forward over your front leg to keep the center of mass inside your base of support"
+  },
+  {
+   "claim": "추락·낙상이 40.0%로 가장",
+   "url": "https://view.asiae.co.kr/article/2026082606583618460",
+   "original": "손상 원인은 추락·낙상이 40.0%로 가장 많았다."
+  },
+  {
+   "claim": "병원 29곳",
+   "url": "https://view.asiae.co.kr/article/2026082606583618460",
+   "original": "이번 통계는 전국 29개 병원에서 실시한 응급실손상환자심층조사를 토대로 작성됐다."
+  },
+  {
+   "claim": "80세 이상은 낙상 사망 환자의 42.5%",
+   "url": "https://view.asiae.co.kr/article/2026082606583618460",
+   "original": "특히 80세 이상은 낙상 입원환자의 33.1%, 사망환자의 42.5%를 차지했다."
+  },
+  {
+   "claim": "절반 이상이 60세 이상",
+   "url": "https://view.asiae.co.kr/article/2026082606583618460",
+   "original": "낙상 환자 2만9065명 가운데 절반 이상인 50.4%가 60세 이상이었다."
+  },
+  {
+   "claim": "31%가 12~2월에 몰렸습니다",
+   "url": "https://www.medipana.com/news/articleView.html?idxno=307623",
+   "original": "만 65세 이상 노인의 추락 및 낙상사고 중 31%가 겨울(12~2월)에 집중하는 것으로 나타났다."
+  }
+ ]
+}
