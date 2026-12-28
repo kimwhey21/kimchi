@@ -1,0 +1,203 @@
+{
+ "kind": "feature",
+ "series": "매거진",
+ "group": "돈의 상식",
+ "date": "2026-12-28",
+ "slug": "ktx-delay-compensation-20-minutes",
+ "radar_origin": "숙박 일방 취소하면 200% 배상‥고속열차 2시간 늦으면 전액 배상 - MBC 뉴스",
+ "featured_photo": {
+  "url": "https://images.unsplash.com/photo-1788572276239-7eb82f6ae47c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDQzMzk2fDB8MXxzZWFyY2h8Mnx8S1RYJTIwdHJhaW4lMjBLb3JlYXxlbnwwfDB8fHwxNzk4NDI3MzA0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "unsplash_id": "kpKQNOFHjSk",
+  "credit": "Unsplash / arcticworks"
+ },
+ "sources": [
+  {
+   "name": "헤럴드경제",
+   "title": "‘축제 숙소’ 일방취소 땐 2배 배상 기차 2시간 늦으면 푯값 전액 환급",
+   "url": "https://biz.heraldcorp.com/article/10981604"
+  },
+  {
+   "name": "시대",
+   "title": "[단독]6대 중 1대 늦는 KTX, 배상 문턱 '20분'에 승객 분통",
+   "url": "https://www.sidae.com/article/2026120609320064162"
+  },
+  {
+   "name": "컨슈머치",
+   "title": "KTX 2시간 지연…'안내방송-시스템' 간 기준 달라",
+   "url": "https://www.consumuch.com/news/articleView.html?idxno=79065"
+  },
+  {
+   "name": "코레일",
+   "title": "열차지연/운행중지 안내",
+   "url": "https://www.korail.com/ticket/reserve/guide/delay-stop"
+  },
+  {
+   "name": "코레일",
+   "title": "자주 묻는 질문 — 열차 지연 배상",
+   "url": "https://info.korail.com/info/selectBbsNttList.do?key=817&bbsNo=205&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=11"
+  },
+  {
+   "name": "JR도카이",
+   "title": "In case of Accident",
+   "url": "https://global.jr-central.co.jp/en/tickets/accident/"
+  },
+  {
+   "name": "독일 유럽소비자센터(EVZ)",
+   "title": "Rail passenger rights: compensation for delayed or cancelled trains",
+   "url": "https://www.evz.de/en/topics/transport/train/passenger-rights/"
+  },
+  {
+   "name": "유럽연합 철도여객 권리 규정",
+   "title": "Regulation (EU) 2021/782",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021R0782"
+  }
+ ],
+ "tags": [
+  "KTX지연배상",
+  "열차지연배상금",
+  "소비자분쟁해결기준",
+  "코레일"
+ ],
+ "ko": {
+  "title": "KTX 지연 배상, 19분 늦으면 왜 한 푼도 없을까",
+  "title_candidates": [
+   "KTX 지연 배상, 19분 늦으면 왜 한 푼도 없을까",
+   "KTX 지연 배상, 2시간이면 일본보다 많이 줄까",
+   "KTX 지연 배상을 받기 전에 확인할 것"
+  ],
+  "search_phrase": "KTX 지연 배상",
+  "narrative": [
+   {
+    "heading": "",
+    "body": "KTX가 19분 늦게 도착하면 돌려받는 돈은 없습니다. 1분만 더 늦어 20분이 되면 운임의 12.5%를 받습니다.\nKTX 지연 배상은 이렇게 분 단위의 계단으로 짜여 있습니다.\n그리고 이번 주에 그 계단 맨 위쪽이 바뀝니다. 공정거래위원회의 소비자분쟁해결기준 개정안이 31일부터 시행됩니다.\n2시간을 기다린 승객은 얼마를 받게 될까요, 그리고 왜 누군가는 한 푼도 못 받을까요?"
+   },
+   {
+    "heading": "31일부터 90분과 120분이 생깁니다",
+    "body": "헤럴드경제가 정리한 개정 내용을 보면, 지금까지 분쟁해결기준은 60분을 넘기면 얼마나 늦었든 운임의 50%였습니다.\n새 기준은 90분 이상 120분 미만이면 75%, 120분 이상이면 운임 전액입니다.\n코레일 약관은 9월 고속철도 통합 때 먼저 바뀌었고, 이번에 분쟁 기준이 그 내용을 따라옵니다.\n아래 계단은 그대로입니다. 20분 이상 40분 미만은 12.5%, 40분 이상 60분 미만은 25%, 60분 이상 90분 미만은 50%입니다."
+   },
+   {
+    "heading": "방송은 120분, 앱은 119분이었습니다",
+    "body": "계단이 생기면 경계에서 다툼이 납니다. 컨슈머치가 전한 진주 방면 KTX 승객의 사례가 그렇습니다.\n열차 안 방송은 120분 지연이라고 했는데, 코레일 앱에는 119분으로 찍혔습니다. 이 승객은 이렇게 말했습니다.\n“몇 초 차이로 1만 원 넘게 배상금액이 차이가 났다”\n코레일은 시스템에 기록된 실제 도착 시각이 기준이라고 설명했습니다.\n다만 이번 사례로 보이는 열차에는 120분 기준으로 배상금을 주겠다고 했습니다. 늘 그렇게 해 준다는 약속은 아닙니다."
+   },
+   {
+    "heading": "지연 열차 대부분은 20분이 안 됩니다",
+    "body": "더 큰 문제는 계단의 첫 칸입니다. 시대가 국회의원이 코레일에서 받은 자료를 보도했습니다.\n올해 10월 말까지 고속열차 지연은 1만8522건이었고, 그 가운데 98%는 20분에 못 미쳐 배상 대상에서 빠졌습니다.\n19분 늦은 열차에 탔던 승객은 2024년 9만5000명에서 지난해 37만1000명으로 늘었습니다.\n왜 하필 20분일까요? 코레일은 2005년에 그렇게 정했는데, 결정 자료는 보존기간이 지나 남아 있지 않다고 답했습니다.\n코레일은 기준을 더 낮추는 데 부정적입니다. 프랑스와 독일보다 지금 기준이 높은 수준이라는 주장입니다."
+   },
+   {
+    "heading": "일본과 유럽은 2시간에 얼마를 줄까",
+    "body": "JR도카이 안내문은 특급·급행열차가 2시간 넘게 늦으면 특급·급행 요금을 전액 돌려준다고 적었습니다. 돌려주는 항목이 표값 전부라고는 쓰여 있지 않습니다.\n유럽은 독일 유럽소비자센터(EVZ) 설명으로 60분에서 119분이면 표값의 25%, 120분 이상이면 50%입니다.\n2시간만 놓고 보면 운임 전액을 주는 한국의 새 기준이 후합니다.\n대신 유럽 규정은 예외를 좁게 적어 둡니다. 유럽연합 철도여객 권리 규정은 극심한 날씨면 배상하지 않아도 된다면서, 가을 폭풍 같은 평범한 계절 날씨는 여기서 뺍니다."
+   },
+   {
+    "heading": "눈 때문에 늦으면 받을 수 있을까",
+    "body": "한국에서는 먼저 누구 탓인지를 봅니다. 코레일 답변을 보면 코레일 책임으로 20분 이상 늦었을 때가 배상 대상입니다.\n코레일 이용 안내는 천재지변으로 늦은 경우를 여기서 뺍니다.\n늦는다는 안내를 듣고도 표를 산 이른바 지연승낙 승차권도 빠집니다. 폭설 날 지연이라면 원인부터 확인해야 하는 이유입니다.\n대상이 되면 카드로 산 표는 다음 날 자동으로 처리되고, 카드사에 따라 3~5일쯤 걸립니다.\n현금으로 샀다면 직접 챙겨야 합니다. 지연된 날부터 1년 안에 코레일톡이나 홈페이지에서 계좌를 신청하거나 역 창구에 표를 내면 됩니다.\n현금으로 산 표로 늦은 열차를 탄 적이 있다면, 그 표를 아직 갖고 계신가요?"
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "claim": "KTX가 19분 늦게 도착하면",
+   "url": "https://www.sidae.com/article/2026120609320064162",
+   "original": "배상 기준에 아슬아슬하게 못 미친 19분 지연 승객은 2024년 9만5000명에서"
+  },
+  {
+   "claim": "20분이 되면 운임의 12.5%",
+   "url": "https://www.consumuch.com/news/articleView.html?idxno=79065",
+   "original": "지연배상 비율은 ▲20분 이상 40분 미만 12.5% ▲40분 이상 60분 미만 25% ▲60분 이상 90분 미만 50% ▲90분 이상 120분 미만 75% ▲120분 이상 100%다."
+  },
+  {
+   "claim": "31일부터 시행",
+   "url": "https://biz.heraldcorp.com/article/10981604",
+   "original": "개정안을 확정해 오는 31일부터 시행한다고 28일 밝혔다."
+  },
+  {
+   "claim": "2시간을 기다린 승객",
+   "url": "https://biz.heraldcorp.com/article/10981604",
+   "original": "열차가 2시간 이상 지연될 경우 운임 전액을 배상하도록 소비자분쟁해결기준도 개정된다."
+  },
+  {
+   "claim": "60분을 넘기면",
+   "url": "https://biz.heraldcorp.com/article/10981604",
+   "original": "기존 소비자분쟁해결기준은 열차가 60분 이상 지연되면 지연 시간과 관계없이 운임의 50%를 배상하도록 규정했다."
+  },
+  {
+   "claim": "90분 이상 120분 미만이면 75%",
+   "url": "https://biz.heraldcorp.com/article/10981604",
+   "original": "개정 기준은 90분 이상 120분 미만 지연 시 운임의 75%, 120분 이상 지연 시에는 운임 전액을 배상하도록 세분화했다."
+  },
+  {
+   "claim": "9월 고속철도 통합",
+   "url": "https://biz.heraldcorp.com/article/10981604",
+   "original": "지난 9월 고속철도 통합에 따라 개정된 여객운송약관 등의 내용을 소비자분쟁해결기준에 반영한 것이다."
+  },
+  {
+   "claim": "20분 이상 40분 미만은 12.5%",
+   "url": "https://www.consumuch.com/news/articleView.html?idxno=79065",
+   "original": "지연배상 비율은 ▲20분 이상 40분 미만 12.5% ▲40분 이상 60분 미만 25% ▲60분 이상 90분 미만 50% ▲90분 이상 120분 미만 75% ▲120분 이상 100%다."
+  },
+  {
+   "claim": "120분 지연이라고 했는데",
+   "url": "https://www.consumuch.com/news/articleView.html?idxno=79065",
+   "original": "당시 열차 내 방송에서 '120분 지연'이라고 안내가 됐지만, 코레일 앱에서는 지연 시간이 119분으로 기록됐다."
+  },
+  {
+   "claim": "몇 초 차이로 1만 원 넘게",
+   "url": "https://www.consumuch.com/news/articleView.html?idxno=79065",
+   "original": "몇 초 차이로 1만 원 넘게 배상금액이 차이가 났다"
+  },
+  {
+   "claim": "120분 기준으로 배상금",
+   "url": "https://www.consumuch.com/news/articleView.html?idxno=79065",
+   "original": "다만 이번 사례로 추정되는 KTX-산천 제227열차는 시스템상 119분 지연으로 기록됐지만 120분 지연 기준으로 배상금을 지급할 예정이다."
+  },
+  {
+   "claim": "1만8522건",
+   "url": "https://www.sidae.com/article/2026120609320064162",
+   "original": "올해 고속열차 지연 발생은 1만8522건으로, 이 중 1만8152건(98%)는 지연 시간이 20분에 못 미쳐 배상 대상에서 빠졌다."
+  },
+  {
+   "claim": "9만5000명에서",
+   "url": "https://www.sidae.com/article/2026120609320064162",
+   "original": "19분 지연 승객은 2024년 9만5000명에서 지난해 37만1000명으로 1년 새 약 4배로 늘었다."
+  },
+  {
+   "claim": "2005년에 그렇게 정했는데",
+   "url": "https://www.sidae.com/article/2026120609320064162",
+   "original": "코레일은 2005년 1월 공사로 전환하면서 KTX 지연 배상 기준을 20분으로 정했다."
+  },
+  {
+   "claim": "왜 하필 20분",
+   "url": "https://www.sidae.com/article/2026120609320064162",
+   "original": "코레일은 2005년 1월 공사로 전환하면서 KTX 지연 배상 기준을 20분으로 정했다."
+  },
+  {
+   "claim": "2시간 넘게 늦으면",
+   "url": "https://global.jr-central.co.jp/en/tickets/accident/",
+   "original": "The full price of limited express and express charges is refunded if a limited express or express train is more than two hours late of the scheduled arrival time."
+  },
+  {
+   "claim": "60분에서 119분이면",
+   "url": "https://www.evz.de/en/topics/transport/train/passenger-rights/",
+   "original": "If the train arrives at its destination with a delay of between 60 and 119 minutes for a one-way journey, you can claim a refund of 25% of the ticket price."
+  },
+  {
+   "claim": "2시간만 놓고 보면",
+   "url": "https://www.evz.de/en/topics/transport/train/passenger-rights/",
+   "original": "If the delay is 120 minutes or more, you can claim 50% of the ticket price."
+  },
+  {
+   "claim": "20분 이상 늦었을 때가 배상 대상",
+   "url": "https://info.korail.com/info/selectBbsNttList.do?key=817&bbsNo=205&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=11",
+   "original": "한국철도공사의 책임사유로 인해 열차가 20분 이상 지연되는 경우에는 소비자피해분쟁해결기준에 따라 지연배상을 받으실 수 있습니다."
+  },
+  {
+   "claim": "3~5일쯤",
+   "url": "https://info.korail.com/info/selectBbsNttList.do?key=817&bbsNo=205&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=11",
+   "original": "(카드사 영업일 기준 3~5일 가량 환불기간 소요될 수 있음)"
+  },
+  {
+   "claim": "지연된 날부터 1년 안에",
+   "url": "https://info.korail.com/info/selectBbsNttList.do?key=817&bbsNo=205&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&pageIndex=11",
+   "original": "현금으로 결제한 승차권은 지연된 날로부터 1년 이내에 레츠코레일 홈페이지와 코레일톡에서 계좌이체 신청을 진행하시거나"
+  }
+ ]
+}
