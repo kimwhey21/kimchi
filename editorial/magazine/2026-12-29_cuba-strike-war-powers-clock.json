@@ -1,0 +1,173 @@
+{
+ "kind": "feature",
+ "series": "매거진",
+ "group": "화제",
+ "date": "2026-12-29",
+ "slug": "cuba-strike-war-powers-clock",
+ "radar_origin": "미 쿠바 공습에 국제사회 규탄·지지 속 자제 촉구 - VOA 한국어 홈페이지",
+ "featured_photo": {
+  "url": "https://images.unsplash.com/photo-1636648522439-a4a00de2561f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDQzMzk2fDB8MXxzZWFyY2h8Mnx8VVMlMjBDYXBpdG9sJTIwZG9tZXxlbnwwfDB8fHwxNzk4NDk1NTIzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "unsplash_id": "SVtBYkvai1M",
+  "credit": "Unsplash"
+ },
+ "sources": [
+  {
+   "name": "CBS",
+   "title": "Cuba live updates: U.S. military strikes Havana",
+   "url": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/"
+  },
+  {
+   "name": "코넬대 법률정보연구소",
+   "title": "50 U.S. Code § 1543 — Reporting requirement",
+   "url": "https://www.law.cornell.edu/uscode/text/50/1543"
+  },
+  {
+   "name": "코넬대 법률정보연구소",
+   "title": "50 U.S. Code § 1544 — Congressional action",
+   "url": "https://www.law.cornell.edu/uscode/text/50/1544"
+  },
+  {
+   "name": "CNN",
+   "title": "The law sets a 60-day limit on unauthorized wars. The US is blowing past it in Iran (2026-04-25)",
+   "url": "https://www.cnn.com/2026/04/25/politics/war-powers-act-trump-iran-war-congress-analysis"
+  },
+  {
+   "name": "브루킹스연구소",
+   "title": "The Iran war and the War Powers Resolution",
+   "url": "https://www.brookings.edu/articles/the-iran-war-and-the-war-powers-resolution/"
+  },
+  {
+   "name": "경향신문",
+   "title": "또 의회 승인 없이 때렸다…‘전쟁 권한 남용’ 공화당도 비판 (2026-12-28)",
+   "url": "https://www.khan.co.kr/article/202612282232005/"
+  },
+  {
+   "name": "미국 헌법",
+   "title": "The Constitution of the United States: A Transcription (National Archives)",
+   "url": "https://www.archives.gov/founding-docs/constitution-transcript"
+  }
+ ],
+ "tags": [
+  "쿠바폭격",
+  "전쟁권한법",
+  "미국의회"
+ ],
+ "ko": {
+  "title": "쿠바 폭격, 의회 허락 없이 해도 되는 걸까",
+  "search_phrase": "쿠바 폭격",
+  "title_candidates": [
+   "쿠바 폭격, 의회 허락 없이 해도 되는 걸까",
+   "쿠바 폭격 뒤 48시간, 대통령이 보내야 할 문서",
+   "쿠바 폭격에 걸린 60일 시계는 왜 잘 멈출까"
+  ],
+  "narrative": [
+   {
+    "heading": "",
+    "body": "전쟁을 선포할 권한은 의회에 있다고 미국 헌법에 적혀 있습니다.\n그런데 이번 쿠바 폭격은 의회의 표결 없이 시작됐습니다.\n의원들이 받은 것은 승인 요청이 아니라 전화와 문자였습니다.\n대통령은 어디까지 혼자 결정할 수 있을까요?"
+   },
+   {
+    "heading": "전화를 걸었다는 말과 상의는 없었다는 말",
+    "body": "CBS에 따르면 루비오 국무장관은 공습 전에 상하원 의원 10여 명에게 전화나 문자로 연락했습니다.\n새벽 시간이라 일부 의원은 연락이 닿지 않았다는 것이 국무부의 설명입니다.\n트럼프 대통령의 말은 짧았습니다.\n“우리는 의회에 알렸다.”\n상원 민주당 원내대표 척 슈머의 말은 정반대였습니다.\n“나도 의회도 상의를 받지 못했다.”\n알렸다는 것과 상의했다는 것 사이에 이번 논쟁이 있습니다."
+   },
+   {
+    "heading": "48시간 안에 보내야 하는 문서",
+    "body": "미국에는 1973년에 만든 전쟁권한법이 있습니다.\n코넬대 법률정보연구소가 공개한 조문을 보면, 선전포고 없이 미군을 교전에 투입한 대통령은 48시간 안에 의회에 서면 보고를 보내야 합니다.\n보고서에는 왜 군대를 보냈는지, 어떤 법적 권한에 기대는지, 얼마나 크게 얼마나 오래 할지를 적어야 합니다.\n이번 공습에 대입하면 그 시한은 이번 주 안에 돌아옵니다.\n전화 한 통이 이 문서를 대신하지는 못합니다."
+   },
+   {
+    "heading": "60일이 지나면 정말 멈춰야 할까",
+    "body": "같은 법은 보고서를 낸 날부터 60일 안에 의회의 승인이 없으면 군사 행동을 끝내라고 정합니다.\n병력을 안전하게 빼는 데 꼭 필요하다고 대통령이 문서로 확인하면 30일을 더 쓸 수 있습니다.\n단순하게 계산하면 쿠바의 시계는 새 의회가 열리고 두 달이 채 안 되어 다 돌아갑니다.\n그런데 올해 이란 전쟁은 이 시계가 생각만큼 단단하지 않다는 것을 보여줬습니다.\nCNN에 따르면 60일이 다가오자 헤그세스 국방장관은 상원에서 이렇게 말했습니다.\n“지금은 휴전 중이고, 우리 이해로는 60일 시계가 멈춘다는 뜻이다.”\n공화당 수전 콜린스 상원의원은 동의하지 않았습니다.\n“60일 시한은 권고가 아니라 의무다.”\n브루킹스연구소의 정리를 보면 행정부는 4월 7일 휴전으로 교전이 끝났다고 주장했습니다.\n하지만 해상 봉쇄 같은 일부 작전은 그 뒤에도 이어졌습니다."
+   },
+   {
+    "heading": "여당 의원도 설명을 요구했습니다",
+    "body": "법에는 의회가 결의로 병력 철수를 지시할 수 있다는 조항도 있습니다.\n경향신문에 따르면 공화당 마이크 리 상원의원도 설명을 요구했습니다.\n“이번 공습이 왜 필요했는지, 얼마나 오래 지속될 것으로 보이는지, 왜 의회에 무력사용승인(AUMF)이나 선전포고를 요청하지 않았는지 조만간 설명을 듣기를 기대한다”\n민주당이 상·하원 다수당이 되는 새 의회는 1월 3일 문을 엽니다.\n전쟁 권한 결의안을 밀거나, 추가 군사행동에 돈이 쓰이지 못하게 예산권을 쓸 수 있습니다.\n그래서 지켜볼 날은 두 개입니다. 서면 보고가 오는 날과 새 의회가 열리는 날입니다.\n보고서에 적힐 법적 근거를 보고도 의회가 가만히 있으면, 다음 대통령도 같은 길을 가게 될까요?"
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "claim": "전쟁을 선포할 권한은 의회에 있다",
+   "url": "https://www.archives.gov/founding-docs/constitution-transcript",
+   "original": "To declare War, grant Letters of Marque and Reprisal, and make Rules concerning Captures on Land and Water;"
+  },
+  {
+   "claim": "상하원 의원 10여 명에게 전화나 문자로",
+   "url": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/",
+   "original": "Rubio reached out to more than a dozen members of Congress from both chambers by phone or written message"
+  },
+  {
+   "claim": "새벽 시간이라 일부 의원은",
+   "url": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/",
+   "original": "Because of the early hour, some members were unavailable, a State Department spokesperson said."
+  },
+  {
+   "claim": "우리는 의회에 알렸다",
+   "url": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/",
+   "original": "\"We told Congress, and Congress has been seeing it, and nobody's told us different,\" Mr. Trump said."
+  },
+  {
+   "claim": "나도 의회도 상의를 받지 못했다",
+   "url": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/",
+   "original": "Neither I nor Congress was consulted, and the president offered no explanation to the American people before launching these strikes."
+  },
+  {
+   "claim": "1973년에 만든 전쟁권한법",
+   "url": "https://www.law.cornell.edu/uscode/text/50/1543",
+   "original": "Pub. L. 93–148, § 4 , Nov. 7, 1973 , 87 Stat. 555"
+  },
+  {
+   "claim": "48시간 안에 의회에 서면 보고",
+   "url": "https://www.law.cornell.edu/uscode/text/50/1543",
+   "original": "the President shall submit within 48 hours to the Speaker of the House of Representatives and to the President pro tempore of the Senate a report, in writing, setting forth"
+  },
+  {
+   "claim": "시한은 이번 주 안에",
+   "url": "https://www.law.cornell.edu/uscode/text/50/1543",
+   "original": "the President shall submit within 48 hours to the Speaker of the House of Representatives and to the President pro tempore of the Senate a report, in writing, setting forth"
+  },
+  {
+   "claim": "60일 안에 의회의 승인이 없으면",
+   "url": "https://www.law.cornell.edu/uscode/text/50/1544",
+   "original": "Within sixty calendar days after a report is submitted or is required to be submitted pursuant to section 1543(a)(1) of this title"
+  },
+  {
+   "claim": "30일을 더 쓸 수 있습니다",
+   "url": "https://www.law.cornell.edu/uscode/text/50/1544",
+   "original": "Such sixty-day period shall be extended for not more than an additional thirty days if the President determines and certifies to the Congress in writing"
+  },
+  {
+   "claim": "쿠바의 시계는",
+   "url": "https://www.law.cornell.edu/uscode/text/50/1544",
+   "original": "Within sixty calendar days after a report is submitted or is required to be submitted pursuant to section 1543(a)(1) of this title"
+  },
+  {
+   "claim": "60일이 다가오자",
+   "url": "https://www.cnn.com/2026/04/25/politics/war-powers-act-trump-iran-war-congress-analysis",
+   "original": "The war in Iran — which the Trump administration launched without seeking congressional approval — reaches the 60-day mark on May 1 under the War Powers Resolution."
+  },
+  {
+   "claim": "60일 시계가 멈춘다는 뜻이다",
+   "url": "https://www.cnn.com/2026/04/25/politics/war-powers-act-trump-iran-war-congress-analysis",
+   "original": "We are in a ceasefire right now, which our understanding means the 60-day clock pauses or stops"
+  },
+  {
+   "claim": "60일 시한은 권고가 아니라 의무다",
+   "url": "https://www.cnn.com/2026/04/25/politics/war-powers-act-trump-iran-war-congress-analysis",
+   "original": "is not a suggestion; it is a requirement."
+  },
+  {
+   "claim": "4월 7일 휴전으로 교전이 끝났다",
+   "url": "https://www.brookings.edu/articles/the-iran-war-and-the-war-powers-resolution/",
+   "original": "contending that the hostilities ended with a ceasefire declared on April 7."
+  },
+  {
+   "claim": "왜 의회에 무력사용승인(AUMF)이나 선전포고를 요청하지 않았는지",
+   "url": "https://www.khan.co.kr/article/202612282232005/",
+   "original": "공화당 마이크 리 상원의원은 엑스에 “이번 공습이 왜 필요했는지, 얼마나 오래 지속될 것으로 보이는지, 왜 의회에 무력사용승인(AUMF)이나 선전포고를 요청하지 않았는지 조만간 설명을 듣기를 기대한다”고 썼다."
+  },
+  {
+   "claim": "1월 3일 문을 엽니다",
+   "url": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/",
+   "original": "beginning on Jan. 3, when the new Congress convenes"
+  }
+ ]
+}
