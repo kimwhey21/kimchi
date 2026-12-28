@@ -430,7 +430,8 @@ def build_doc(doc: dict, path: Path, graphics_dir: Path | None = None) -> dict:
         # 칼럼은 마무리 절 이름을 원고에서 받는다(기본 「Fermata의 시선」, 2026-10-13).
         blocks.append(("h", str((ko.get("closing") or {}).get("heading") or "Fermata의 시선") if column else "Fermata's Take"))
         blocks += [("p", x) for x in _chunks(take)]
-    check = check_what(ko)
+    # 가이드에는 「다음 확인 지점」을 싣지 않는다(2026-12-28) — 시황처럼 다음 글이 판정하는 자리가 아니다. 관문도 원고의 `check`를 막는다.
+    check = "" if doc.get("series") == "가이드" else check_what(ko)
     if check:
         blocks.append(("h", "다음 확인 지점"))
         blocks.append(("p", check))

@@ -206,6 +206,12 @@ def collect_issues(doc: dict, graphics: int | None = None,
             if GUIDE_FRAME_HEADING.search(heading):
                 issues.append(f"소제목 '{heading}' — '한 문장으로 답하면'·'직접 확인' 같은 틀 절을 두지 않습니다. "
                               "첫 문단에서 바로 답하고, 확인한 것은 필요한 절 본문에 녹이십시오(docs/routine_guide_ko.md).")
+            if "확인 지점" in heading:
+                issues.append(f"소제목 '{heading}' — 가이드에는 「다음 확인 지점」 절을 두지 않습니다(docs/routine_guide_ko.md).")
+        closing = ko.get("closing")
+        if isinstance(closing, dict) and closing.get("check"):
+            issues.append("`ko.closing.check`가 있습니다 — 가이드에는 「다음 확인 지점」을 싣지 않습니다. `check`를 지우십시오. "
+                          "앞으로 바뀔 수 있는 날짜·숫자는 그 이야기가 나오는 절 본문에 씁니다(docs/routine_guide_ko.md).")
 
     # 표지 사진은 `url`로 적는다. 루틴이 샌드박스에 받은 `output/…` 경로를 `local_path`로 적으면 관문은 통과하고
     # 발행 러너에서 "표지 사진이 없습니다"로 죽는다(2026-09-20 wall_street_sign, 2026-09-26 samsung_semiconductor —

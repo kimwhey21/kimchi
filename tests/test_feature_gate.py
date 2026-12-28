@@ -137,11 +137,26 @@ class NaverBuildTest(unittest.TestCase):
 
     def test_sentence_check_is_carried_not_crashed(self) -> None:
         from scripts import naver_post
-        doc = self._doc({"body": "우리는 이렇게 봅니다.", "check": "12월에 세율을 확인하겠습니다."})
+        doc = {**self._doc({"body": "우리는 이렇게 봅니다.", "check": "12월에 세율을 확인하겠습니다."}), "series": "이벤트"}
         self.assertEqual(feature_gate.naver_build_issues(doc), [])
         blocks = [tuple(b) for b in naver_post.build_doc(doc, Path("ko_x.json"))["blocks"]]
         self.assertIn(("h", "다음 확인 지점"), blocks)
         self.assertIn(("p", "12월에 세율을 확인하겠습니다."), blocks)
+
+    def test_guide_never_carries_the_next_check(self) -> None:
+        """가이드 끝에 「다음 확인 지점」을 싣지 않는다(2026-12-28) — 변환이 빼고 관문이 막는다."""
+        from scripts import naver_post
+        from src import feature_checks
+        doc = self._doc({"body": "우리는 이렇게 봅니다.", "check": {"due": "2027-03-31", "what": "사유가 바뀌었는지 확인하겠습니다."}})
+        blocks = [tuple(b) for b in naver_post.build_doc(doc, Path("ko_x.json"))["blocks"]]
+        self.assertIn(("h", "Fermata's Take"), blocks)
+        self.assertNotIn(("h", "다음 확인 지점"), blocks)
+        self.assertFalse(any("사유가 바뀌었는지" in text for _, text in blocks))
+        self.assertTrue(any("closing.check" in i for i in feature_checks.collect_issues(doc)))
+        del doc["ko"]["closing"]["check"]
+        self.assertFalse(any("확인 지점" in i for i in feature_checks.collect_issues(doc)))
+        doc["ko"]["narrative"][0]["heading"] = "다음 확인 지점"
+        self.assertTrue(any("확인 지점" in i for i in feature_checks.collect_issues(doc)))
 
     def test_dict_check_still_uses_what(self) -> None:
         from scripts import naver_post
