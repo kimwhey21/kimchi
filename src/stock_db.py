@@ -471,41 +471,29 @@ KRX_DATA = "https://data.krx.co.kr"
 
 class KrxOfficial:
     """다섯째 원천(2026-10-07): 거래소 정보데이터시스템의 전 종목 시세(MDCSTAT01501) — 거래소가 직접 주는 정규장 종가.
-    로그인이 필요하다(`.env`·깃허브 비밀값 KRX_ID·KRX_PW). 한 계정은 한 곳에서만 로그인되므로 다른 곳의 로그인을 끊고 들어간다 —
-    그래서 다음·사진이 맞는 평소에는 묻지 않고, 확인이 필요한 종목이 있을 때만 하루 한 번 받는다. 못 받으면 [경고]로 알리고
-    야후·네이버로 넘어간다(거래소가 막아도 갱신은 멈추지 않는다)."""
+    로그인하지 않는다(2026-12-29) — 거래소가 로그인을 상품 구매 고객용으로 바꾸고 구매 이력이 없는 회원 정보를 2026-12-25에 파기했다
+    (로그인 화면 안내: "통계 화면은 로그인 없이 이용하실 수 있습니다"). 그날부터 로그인이 'CD005 아이디 미존재'로 거절돼 이 원천이 나흘 빠졌다.
+    로그인 없이 받은 12/24 표가 로그인으로 잠근 표와 2,883종목 모두 같았다. 못 받으면 [경고]로 알리고 야후·네이버로 넘어간다."""
 
-    def __init__(self, user: str | None = None, pw: str | None = None, allow_today: bool = False):
-        self.user, self.pw = user or os.environ.get("KRX_ID"), pw or os.environ.get("KRX_PW")
+    def __init__(self, allow_today: bool = False):
         self.allow_today = allow_today   # 종가 잠그기(15:53, scripts.krx_close_snapshot)만 그날 값을 받는다
         self.days: dict[str, dict[str, tuple[float, float]]] = {}
         self.session: requests.Session | None = None
         self.error = ""
 
-    def _login(self) -> requests.Session:
-        if not (self.user and self.pw):
-            raise StockDBError("KRX_ID·KRX_PW가 없습니다")
-        s = requests.Session()
-        s.headers.update(UA)
-        s.get(f"{KRX_DATA}/contents/MDC/COMS/client/MDCCOMS001.cmd", timeout=30)
-        form = {"mbrNm": "", "telNo": "", "di": "", "certType": "", "mbrId": self.user, "pw": self.pw}
-        head = {"Referer": f"{KRX_DATA}/contents/MDC/COMS/client/view/login.jsp?site=mdc", "X-Requested-With": "XMLHttpRequest"}
-        body = s.post(f"{KRX_DATA}/contents/MDC/COMS/client/MDCCOMS001D1.cmd", data=form, headers=head, timeout=30).json()
-        if body.get("_error_code") == "CD011":   # 다른 곳에서 로그인 중 — 화면의 '기존 계정을 로그아웃하고 새로 로그인'과 같다
-            body = s.post(f"{KRX_DATA}/contents/MDC/COMS/client/MDCCOMS001D1.cmd", data={**form, "skipDup": "Y"}, headers=head, timeout=30).json()
-        if body.get("_error_code") != "CD001":
-            raise StockDBError(f"KRX 로그인 실패: {body.get('_error_code')} {body.get('_error_message')}")
-        return s
-
     def _fetch(self, day: str) -> dict[str, tuple[float, float]]:
+        page = f"{KRX_DATA}/contents/MDC/MDI/mdiLoader/index.cmd?menuId=MDC0201020101"
         if self.session is None:
-            self.session = self._login()
+            s = requests.Session()
+            s.headers.update(UA)
+            s.get(page, timeout=30)      # 통계 화면을 먼저 연다 — 화면이 하는 순서 그대로
+            self.session = s
         r = self.session.post(f"{KRX_DATA}/comm/bldAttendant/getJsonData.cmd", timeout=60,
                               data={"bld": "dbms/MDC/STAT/standard/MDCSTAT01501", "locale": "ko_KR", "mktId": "ALL",
                                     "trdDd": day.replace("-", ""), "share": "1", "money": "1", "csvxls_isNo": "false"},
-                              headers={"Referer": f"{KRX_DATA}/contents/MDC/MDI/mdiLoader/index.cmd?menuId=MDC0201020101"})
+                              headers={"Referer": page})
         if r.text.strip() == "LOGOUT":
-            raise StockDBError("KRX가 로그인을 받아 주지 않았습니다(LOGOUT)")
+            raise StockDBError("KRX 통계 화면이 다시 로그인을 요구합니다(LOGOUT) — data.krx.co.kr 로그인 화면의 안내를 보십시오")
         out = {}
         for row in r.json().get("OutBlock_1") or []:
             close, chg = _num(row.get("TDD_CLSPRC")), _num(row.get("CMPPREVDD_PRC"))

@@ -48,10 +48,6 @@ jobs:
 
       - name: 정규장 종가 사진
         run: python -m scripts.krx_close_snapshot
-        env:
-          # 15:53 종가 잠그기의 거래소 정보데이터시스템 로그인(2026-10-07)
-          KRX_ID: ${{ secrets.KRX_ID }}
-          KRX_PW: ${{ secrets.KRX_PW }}
 
       - name: 사진 커밋
         run: |

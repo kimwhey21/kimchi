@@ -685,7 +685,7 @@ class KrxPricesTest(unittest.TestCase):
 
     def test_krx_official_reads_signed_change_and_untraded_rows(self):
         from unittest import mock
-        k = sdb.KrxOfficial("id", "pw")
+        k = sdb.KrxOfficial()
         self.assertIsNone(k.close("207940", dt.datetime.now(sdb.KST).date().isoformat()))   # 그날 값은 묻지 않는다
         self.assertEqual(k.error, "")
         body = {"OutBlock_1": [
@@ -695,11 +695,12 @@ class KrxPricesTest(unittest.TestCase):
         self.assertEqual(k.close("207940", "2026-10-06"), 1310000.0)
         self.assertEqual(k.days["2026-10-06"]["207940"], (1310000.0, 1354000.0))
         self.assertEqual(k.close("001470", "2026-10-06"), 5820.0)           # 거래가 없던 종목(삼부토건) — 기준가 그대로·대비 0
-        k2 = sdb.KrxOfficial("", "")
-        k2.user = k2.pw = None
+        self.assertTrue(all("COMS" not in str(c) for c in k.session.post.call_args_list))   # 로그인 주소를 부르지 않는다(2026-12-29)
+        k2 = sdb.KrxOfficial()
+        k2.session = mock.Mock(post=mock.Mock(return_value=mock.Mock(text="LOGOUT")))
         with mock.patch("builtins.print"):
             self.assertIsNone(k2.close("207940", "2026-10-06"))
-        self.assertIn("KRX_ID", k2.error)                                    # 조용히 넘어가지 않는다
+        self.assertIn("다시 로그인을 요구", k2.error)                          # 조용히 넘어가지 않는다
 
     def test_resolved_notes_are_marked_quiet(self):
         """2026-10-08: 가려 내고 넘어간 것은 알리지 않는다 — 표시(RESOLVED)가 붙어 run()이 기록에만 남긴다."""
