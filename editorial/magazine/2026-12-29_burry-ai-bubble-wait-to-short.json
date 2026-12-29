@@ -1,0 +1,158 @@
+{
+ "kind": "feature",
+ "series": "매거진",
+ "group": "시장 읽기",
+ "date": "2026-12-29",
+ "slug": "burry-ai-bubble-wait-to-short",
+ "radar_origin": "\"AI 거품 이미 터졌다, 하지만…\" 마이클 버리의 경고",
+ "featured_photo": {
+  "url": "https://images.unsplash.com/photo-1554566490-b43da2d4c8fe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDQzMzk2fDB8MXxzZWFyY2h8Mnx8c29hcCUyMGJ1YmJsZXxlbnwwfDB8fHwxNzk4NTM4NjE4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  "unsplash_id": "l1vfj2y13tk",
+  "credit": "Unsplash"
+ },
+ "sources": [
+  {
+   "name": "야후파이낸스",
+   "title": "'Big Short' Michael Burry Warns A 2027 AI Spending Peak Could Bring Years Of Pain (2026-12-28)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/big-short-michael-burry-warns-021356862.html"
+  },
+  {
+   "name": "한국경제",
+   "title": "마이클 버리 \"AI 거품 이미 터졌다\"…그래도 공매도 안하는 이유 (2026-12-29)",
+   "url": "https://www.hankyung.com/article/202612298487i"
+  },
+  {
+   "name": "엔비디아",
+   "title": "NVIDIA Announces Financial Results for Third Quarter Fiscal 2027",
+   "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx"
+  },
+  {
+   "name": "테크레이더",
+   "title": "Nvidia is letting Amazon take up to a year to pay for its AI chips",
+   "url": "https://www.techradar.com/pro/nvidia-is-letting-amazon-take-up-to-a-year-to-pay-for-its-ai-chips-so-why-is-it-being-so-flexible-when-other-companies-like-meta-only-get-90-days"
+  }
+ ],
+ "tags": [
+  "마이클버리",
+  "AI거품",
+  "엔비디아",
+  "매출채권"
+ ],
+ "ko": {
+  "title": "마이클 버리의 AI 거품론, 어디까지 맞을까",
+  "title_candidates": [
+   "마이클 버리, 거품이 터졌다면서 왜 기다릴까",
+   "마이클 버리가 짚은 30%, 지금은 얼마일까",
+   "마이클 버리의 AI 거품론, 어디까지 맞을까"
+  ],
+  "search_phrase": "마이클 버리",
+  "narrative": [
+   {
+    "heading": "",
+    "body": "AI 거품이 이미 터졌다고 말한 사람이, 정작 지금은 내릴 쪽에 돈을 더 걸지 않겠다고 합니다.\n영화 ‘빅쇼트’의 실제 인물 마이클 버리(Michael Burry)입니다. 미국 시사주간지 뉴요커에 실린 그의 말을 야후파이낸스가 옮겼습니다.\n터졌다고 확신한다면 왜 기다릴까요, 그 확신은 어떤 숫자에서 나왔을까요?"
+   },
+   {
+    "heading": "반등은 와도 거품은 터졌다는 말",
+    "body": "버리의 진단은 한 문장에 담겨 있습니다.\n“크게 튀어 오르는 반등은 여전히 올 수 있지만, 거품은 이미 터졌다고 생각합니다.”\n걱정의 중심은 돈줄입니다. 데이터센터를 짓는 데 들어갈 자금이 막힐 수 있다는 겁니다.\n“엔비디아가 곤란해진 일이 데이터센터 증설 자금 조달을 정말로 위협했다고 봅니다.”\n그가 말을 꺼낸 날, 엔비디아가 투자한 데이터센터 회사 엔스케일(Nscale)은 웨스트버지니아 공사를 멈추겠다고 밝혔습니다.\n그는 AI 설비투자(서버와 데이터센터에 쓰는 돈)가 앞으로 1년 안에 꼭대기를 찍을 수 있고, 그 뒤 줄어드는 시기가 몇 해 이어질 수 있다고도 봤습니다."
+   },
+   {
+    "heading": "버리가 든 30%라는 숫자",
+    "body": "근거 가운데 눈에 띄는 것은 엔비디아의 외상값, 회계 용어로 매출채권입니다. 물건을 넘기고 아직 못 받은 돈입니다.\n한국경제에 따르면 버리가 든 값은 올 1분기 매출채권에서 고객사 한 곳이 차지한 30%입니다.\n닷컴 시절의 시스코(Cisco)에는 비중이 10%인 고객사가 한 곳도 없었다는 것이 그의 비교입니다. 큰 손님 하나가 주문을 늦추면 타격이 크다는 뜻입니다."
+   },
+   {
+    "heading": "최근 분기에는 18%로 내려왔습니다",
+    "body": "그런데 10월 말 기준으로는 그림이 조금 다릅니다. 테크레이더가 정리한 엔비디아 공시를 보면 가장 큰 두 고객이 각각 18%, 17%였습니다.\n그렇다고 안심하기는 이릅니다. 엔비디아가 발표한 재무제표에서 매출채권은 1월 말 385억 달러에서 10월 말 810억 달러로 늘었습니다.\n테크레이더에 따르면 대금을 받기까지 걸리는 평균 기간도 51일에서 64일로 길어졌습니다. 비중은 낮아졌는데 받을 돈은 두 배가 넘은 셈입니다."
+   },
+   {
+    "heading": "매출을 보는 쪽의 말",
+    "body": "반론의 첫째 근거는 장사 자체입니다. 10월 말에 끝난 분기 엔비디아 매출은 1,158억 달러로 1년 전보다 103% 늘었습니다.\n엔비디아 주식을 가진 투자회사를 이끄는 개빈 베이커(Gavin Baker)는 시스코와의 비교를 거꾸로 씁니다. 지난 11월 뉴요커에 한 말입니다.\n“어떤 지표를 봐도 이 주식들은 쌉니다. 엔비디아를 시스코처럼 값을 매긴다면 25조~30조 달러가 될 겁니다.”"
+   },
+   {
+    "heading": "그래서 언제 다시 걸겠다는 걸까",
+    "body": "버리는 주가가 다시 고점 근처까지, 어쩌면 새 고점까지 갈 수 있다고 봅니다. 그래서 때를 고른다는 것입니다.\n“그러니 제 생각은 공매도를 하는 것이지만, 아직은 아닙니다.”\n실제로 그는 12월 15일 남은 엔비디아 풋옵션(내리면 버는 계약)을 정리하고, 다음 날 반등에 대비해 콜옵션을 샀다가 21일까지 팔았습니다.\n방향이 맞아도 때가 틀리면 돈을 잃는 것이 공매도입니다. 버리의 말에서 가져갈 것은 매도 신호보다 점검 목록에 가깝습니다.\n다음 실적에서 매출채권과 큰 고객의 비중이 어디로 움직이는지, 여러분은 어느 쪽에 더 무게를 두시겠습니까?"
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "claim": "크게 튀어 오르는 반등은 여전히 올 수 있지만",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/big-short-michael-burry-warns-021356862.html",
+   "original": "we could still have rip-roaring rallies, but i think the bubble has been busted."
+  },
+  {
+   "claim": "엔비디아가 곤란해진 일이",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/big-short-michael-burry-warns-021356862.html",
+   "original": "i think nvidia getting in trouble really threatened the financing of the build-out"
+  },
+  {
+   "claim": "꼭대기를 찍을 수 있고",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/big-short-michael-burry-warns-021356862.html",
+   "original": "but the way the financing is changing, capital spending might peak over the next year. and, if so, there is going to be a drawdown for years."
+  },
+  {
+   "claim": "고객사 한 곳이 차지한 30%",
+   "url": "https://www.hankyung.com/article/202612298487i",
+   "original": "지난 5월 분석한 엔비디아의 올 1분기 매출채권 가운데 고객사 한 곳이 차지하는 비중은 30%에 달했다"
+  },
+  {
+   "claim": "비중이 10%인 고객사",
+   "url": "https://www.hankyung.com/article/202612298487i",
+   "original": "시스코에는 비중이 10%에 달하는 고객사가 단 한 곳도 없었다"
+  },
+  {
+   "claim": "각각 18%, 17%였습니다",
+   "url": "https://www.techradar.com/pro/nvidia-is-letting-amazon-take-up-to-a-year-to-pay-for-its-ai-chips-so-why-is-it-being-so-flexible-when-other-companies-like-meta-only-get-90-days",
+   "original": "two unnamed direct customers accounted for 18% and 17% of receivables"
+  },
+  {
+   "claim": "10월 말 기준으로는",
+   "url": "https://www.techradar.com/pro/nvidia-is-letting-amazon-take-up-to-a-year-to-pay-for-its-ai-chips-so-why-is-it-being-so-flexible-when-other-companies-like-meta-only-get-90-days",
+   "original": "accounts receivable more than doubled from $38.5 billion at the end of january 2026 to $81.0 billion in late october"
+  },
+  {
+   "claim": "385억 달러에서 10월 말 810억 달러로",
+   "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx",
+   "original": "accounts receivable, net 81,033 38,466"
+  },
+  {
+   "claim": "51일에서 64일로",
+   "url": "https://www.techradar.com/pro/nvidia-is-letting-amazon-take-up-to-a-year-to-pay-for-its-ai-chips-so-why-is-it-being-so-flexible-when-other-companies-like-meta-only-get-90-days",
+   "original": "the average time nvidia waits to collect after a sale, rose from 51 to 64."
+  },
+  {
+   "claim": "1,158억 달러로",
+   "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx",
+   "original": "today reported revenue for the third quarter ended october 25, 2026, of $115.8 billion, up 20% from the previous quarter and up 103% from a year ago."
+  },
+  {
+   "claim": "지난 11월 뉴요커에 한 말",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/big-short-michael-burry-warns-021356862.html",
+   "original": "you can look at any metric—these stocks are cheap,\" baker said in november."
+  },
+  {
+   "claim": "어떤 지표를 봐도 이 주식들은 쌉니다",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/big-short-michael-burry-warns-021356862.html",
+   "original": "you can look at any metric—these stocks are cheap"
+  },
+  {
+   "claim": "25조~30조 달러",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/big-short-michael-burry-warns-021356862.html",
+   "original": "if nvidia were valued like cisco, it would be worth twenty-five or thirty trillion."
+  },
+  {
+   "claim": "아직은 아닙니다",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/big-short-michael-burry-warns-021356862.html",
+   "original": "so my intent is to go short, but not just yet."
+  },
+  {
+   "claim": "12월 15일 남은 엔비디아 풋옵션",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/big-short-michael-burry-warns-021356862.html",
+   "original": "burry told subscribers he closed his remaining nvidia puts on dec.15 and bought long-dated calls a day later to protect against a rebound."
+  },
+  {
+   "claim": "21일까지 팔았습니다",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/big-short-michael-burry-warns-021356862.html",
+   "original": "by dec 21, burry had sold the nvidia calls"
+  }
+ ]
+}
