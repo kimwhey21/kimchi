@@ -1,15 +1,7 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-29",
  "window": "3개월",
  "total_clicks": 1,
- "total_impressions": 71,
- "queries": [
-  {
-   "query": "krx kospi pbr per 차이",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0.0,
-   "position": 8.0
-  }
- ]
+ "total_impressions": 24,
+ "queries": []
 }
