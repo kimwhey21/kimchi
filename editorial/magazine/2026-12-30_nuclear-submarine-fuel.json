@@ -1,0 +1,163 @@
+{
+ "kind": "feature",
+ "series": "매거진",
+ "group": "과학",
+ "date": "2026-12-30",
+ "slug": "nuclear-submarine-fuel",
+ "radar_origin": "원자력 잠수함 — 李 “원잠 건조” 발언 이틀만에… 정부, ‘우라늄 덩어리’ 도입 추진",
+ "featured_photo": {
+  "url": "https://images.unsplash.com/photo-1642689431614-099b1fc8dd05?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDQzMzk2fDB8MXxzZWFyY2h8Mnx8c3VibWFyaW5lJTIwYXQlMjBzZWF8ZW58MHwwfHx8MTc5ODU4MTg3OXww&ixlib=rb-4.1.0&q=80&w=1080",
+  "unsplash_id": "fV8BQ4VOODI",
+  "credit": "Unsplash / Daniil Zameshaev"
+ },
+ "sources": [
+  {
+   "name": "세계원자력협회",
+   "title": "Nuclear-Powered Ships (2026-12-22)",
+   "url": "https://world-nuclear.org/information-library/non-power-nuclear-applications/transport/nuclear-powered-ships"
+  },
+  {
+   "name": "세계원자력협회",
+   "title": "Uranium Enrichment",
+   "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/uranium-enrichment"
+  },
+  {
+   "name": "하우스터프웍스",
+   "title": "How Submarines Work",
+   "url": "https://science.howstuffworks.com/transport/engines-equipment/submarine2.htm"
+  },
+  {
+   "name": "인터레스팅 엔지니어링",
+   "title": "How nuclear submarines stay underwater for months without surfacing (2026-09-09)",
+   "url": "https://interestingengineering.com/military/how-nuclear-submarines-stay-underwater-for-months"
+  },
+  {
+   "name": "헤럴드경제",
+   "title": "핵잠 연료봉 국내 제조 추진…정부 “美와 별도 협정 신속히” (2026-12-29)",
+   "url": "https://biz.heraldcorp.com/article/10982862"
+  },
+  {
+   "name": "시대",
+   "title": "핵잠 연료봉 국내 제조…미국과 별도협정 추진 (2026-12-29)",
+   "url": "https://www.sidae.com/article/2026122914142051089"
+  },
+  {
+   "name": "경향신문",
+   "title": "정부, 미에 핵잠 연료로 ‘저농축 고체 우라늄’ 요청 (2026-12-29)",
+   "url": "https://www.khan.co.kr/article/202612292100005"
+  }
+ ],
+ "tags": [
+  "원잠",
+  "원자력잠수함",
+  "우라늄",
+  "한미원자력협정"
+ ],
+ "ko": {
+  "title": "원잠은 왜 몇 달씩 물 위로 올라오지 않을까",
+  "search_phrase": "원잠",
+  "title_candidates": [
+   "원잠은 왜 몇 달씩 물 위로 올라오지 않을까",
+   "원잠 연료, 하필 덩어리로 들여오려는 이유",
+   "원잠이 몇 달을 잠수해도 결국 올라오는 이유"
+  ],
+  "narrative": [
+   {
+    "heading": "",
+    "body": "원잠은 연료보다 밥이 먼저 떨어지는 배입니다.\n원잠은 원자력 추진 잠수함을 줄인 말입니다. 원자로의 힘으로 움직인다는 뜻이지, 핵무기를 실었다는 뜻은 아닙니다.\n그런데 지금 정부가 가장 공을 들이는 것은 선체가 아니라 그 안에 넣을 우라늄입니다.\n몇 년을 쓰는 연료 하나를 두고 왜 나라끼리 별도의 약속까지 해야 할까요?"
+   },
+   {
+    "heading": "공기가 필요 없는 엔진",
+    "body": "원자력 잠수함은 몇 주, 길게는 몇 달을 떠오르지 않고 지낼 수 있습니다.\n디젤 잠수함은 엔진을 돌릴 때 공기가 필요합니다. 그 힘으로 배터리를 채워야 하니 때때로 수면 가까이 올라와야 합니다.\n원자로는 우라늄 원자핵이 쪼개지며 나오는 열로 물을 데우고, 그 증기가 터빈을 돌립니다. 산소를 태우지 않습니다.\n세계원자력협회(World Nuclear Association)에 따르면 최초의 원자력 잠수함 노틸러스호(USS Nautilus)는 1955년 바다에 나섰습니다.\n디젤 엔진용 공기에 기대지 않고 물속에서 오랫동안 20~25노트를 낼 수 있게 됐다는 것이 이 협회의 설명입니다."
+   },
+   {
+    "heading": "숨 쉬고 마시는 것도 배 안에서",
+    "body": "엔진만 버틴다고 사람이 버티는 것은 아닙니다. 산소와 물이 있어야 합니다.\n설명 매체 하우스터프웍스(HowStuffWorks)를 보면 산소는 압축 탱크나 물을 전기로 쪼개는 산소 발생기에서 얻고, 이산화탄소는 화학 물질로 걸러 냅니다.\n마실 물은 바닷물을 끓여 증기로 만든 뒤 식혀서 얻습니다.\n남는 문제는 식량입니다. 기술 매체 인터레스팅 엔지니어링은 미 해군이 잠항 기간을 가장 크게 제한하는 것으로 식량을 꼽는다고 전합니다."
+   },
+   {
+    "heading": "20%라는 선",
+    "body": "연료가 까다로운 까닭은 우라늄의 종류에 있습니다. 천연 우라늄에서 핵분열을 일으키는 우라늄-235는 0.7%뿐입니다.\n그 비율을 높이는 일이 농축입니다. 보통 원자력발전소 연료는 3~5%까지 올립니다.\n잠수함 원자로는 작은 공간에서 큰 힘을 내야 해서 대부분 20%가 넘는 고농축 우라늄을 씁니다. 미국 최신 잠수함은 93% 수준으로 알려져 있습니다.\n농축도가 높으면 연료를 오래 씁니다. 10년이 넘어야 갈아 끼우는 원자로도 있습니다.\n예외도 있습니다. 프랑스의 새 해군 원자로는 저농축 연료를 쓰는데, 대신 10년 안팎마다 연료를 바꿔야 합니다."
+   },
+   {
+    "heading": "덩어리로 받겠다는 이유",
+    "body": "우리 정부가 구상하는 연료는 농축도 20% 미만의 저농축 우라늄입니다. 완성된 연료봉이 아니라 ‘잉곳’이라 부르는 고체 덩어리로 들여와 국내에서 가공하겠다는 그림입니다.\n29일 국방부 관계자는 이렇게 말했습니다.\n“원하는 농축도의 원료를 확보하면 우리가 원하는 형태의 연료봉을 국내에서 제작할 수 있다”\n덩어리 형태는 다시 농축하기 어려워 핵무기로 돌려쓸 걱정이 상대적으로 작다는 것이 헤럴드경제가 전한 설명입니다."
+   },
+   {
+    "heading": "협정이 첫 관문입니다",
+    "body": "지금의 한미 원자력협정은 민간용 협력에 관한 것입니다. 잠수함에 쓰려면 군사 목적을 허용하는 별도의 틀이 필요합니다.\n경향신문을 보면 호주도 미국·영국과의 안보 협력체 오커스(AUKUS)를 위해 2024년 따로 핵연료 이전 협정을 맺었습니다.\n외교부 관계자는 길이 쉽지 않다고 인정했습니다.\n“미국이 군사적 목적의 핵잠 활용에 대해 외국과 협정을 맺은 사례가 많지 않다”\n정부 목표는 2030년대 중반 진수입니다. 배를 다 만들어도 연료가 없으면 움직일 수 없는 만큼, 앞으로는 선체 소식보다 협정 소식을 먼저 살펴볼 만합니다."
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "claim": "1955년 바다에 나섰습니다",
+   "url": "https://world-nuclear.org/information-library/non-power-nuclear-applications/transport/nuclear-powered-ships",
+   "original": "The first nuclear-powered submarine, USS Nautilus , put to sea in 1955."
+  },
+  {
+   "claim": "20~25노트를 낼 수 있게 됐다",
+   "url": "https://world-nuclear.org/information-library/non-power-nuclear-applications/transport/nuclear-powered-ships",
+   "original": "capable of sustaining 20-25 knots submerged for long periods, independent of needing air for diesel engines to charge batteries"
+  },
+  {
+   "claim": "우라늄-235는 0.7%뿐",
+   "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/uranium-enrichment",
+   "original": "Natural uranium contains 0.7% of the U-235 isotope."
+  },
+  {
+   "claim": "3~5%까지 올립니다",
+   "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/uranium-enrichment",
+   "original": "require uranium to be enriched from 0.7% to 3-5% U-235 in their fuel"
+  },
+  {
+   "claim": "20%가 넘는 고농축",
+   "url": "https://world-nuclear.org/information-library/non-power-nuclear-applications/transport/nuclear-powered-ships",
+   "original": "most run on highly-enriched uranium (>20% U-235"
+  },
+  {
+   "claim": "93% 수준",
+   "url": "https://world-nuclear.org/information-library/non-power-nuclear-applications/transport/nuclear-powered-ships",
+   "original": "originally c 97% but apparently now 93% in latest US submarines"
+  },
+  {
+   "claim": "10년이 넘어야",
+   "url": "https://world-nuclear.org/information-library/non-power-nuclear-applications/transport/nuclear-powered-ships",
+   "original": "refuelling is needed only after 10 or more years"
+  },
+  {
+   "claim": "10년 안팎마다",
+   "url": "https://world-nuclear.org/information-library/non-power-nuclear-applications/transport/nuclear-powered-ships",
+   "original": "It needs to be changed every ten years or so"
+  },
+  {
+   "claim": "20% 미만의 저농축",
+   "url": "https://www.sidae.com/article/2026122914142051089",
+   "original": "정부가 구상하는 연료는 농축도 20% 미만의 저농축우라늄이다"
+  },
+  {
+   "claim": "원하는 농축도의 원료를 확보하면",
+   "url": "https://www.sidae.com/article/2026122914142051089",
+   "original": "원하는 농축도의 원료를 확보하면 우리가 원하는 형태의 연료봉을 국내에서 제작할 수 있다"
+  },
+  {
+   "claim": "29일 국방부 관계자",
+   "url": "https://www.sidae.com/article/2026122914142051089",
+   "original": "국방부 관계자는 29일 서울 용산구 국방부 청사에서 기자들과 만나"
+  },
+  {
+   "claim": "2024년 따로",
+   "url": "https://www.khan.co.kr/article/202612292100005",
+   "original": "2024년 별도의 핵연료 이전 협정을 맺었다"
+  },
+  {
+   "claim": "협정을 맺은 사례가 많지 않다",
+   "url": "https://www.sidae.com/article/2026122914142051089",
+   "original": "미국이 군사적 목적의 핵잠 활용에 대해 외국과 협정을 맺은 사례가 많지 않다"
+  },
+  {
+   "claim": "2030년대 중반 진수",
+   "url": "https://www.sidae.com/article/2026122914142051089",
+   "original": "정부가 2030년대 중반 진수를 목표로 추진하는 핵추진잠수함"
+  }
+ ]
+}
