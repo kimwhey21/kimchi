@@ -552,7 +552,10 @@
         "krx",
         "naver_snapshot"
       ],
-      "data_source": "KRX regular-session close (krx + naver_snapshot)"
+      "data_source": "KRX regular-session close (krx + naver_snapshot)",
+      "foreign_net": -2039941,
+      "institution_net": 141619,
+      "foreign_ratio": 45.5
     },
     "000660": {
       "ticker": "000660",
@@ -726,7 +729,10 @@
         "krx",
         "naver_snapshot"
       ],
-      "data_source": "KRX regular-session close (krx + naver_snapshot)"
+      "data_source": "KRX regular-session close (krx + naver_snapshot)",
+      "foreign_net": -293250,
+      "institution_net": -157210,
+      "foreign_ratio": 49.05
     },
     "009150": {
       "ticker": "009150",
@@ -900,7 +906,10 @@
         "krx",
         "naver_snapshot"
       ],
-      "data_source": "KRX regular-session close (krx + naver_snapshot)"
+      "data_source": "KRX regular-session close (krx + naver_snapshot)",
+      "foreign_net": 59124,
+      "institution_net": -177970,
+      "foreign_ratio": 34.7
     },
     "042700": {
       "ticker": "042700",
@@ -1074,7 +1083,10 @@
         "krx",
         "naver_snapshot"
       ],
-      "data_source": "KRX regular-session close (krx + naver_snapshot)"
+      "data_source": "KRX regular-session close (krx + naver_snapshot)",
+      "foreign_net": 49355,
+      "institution_net": 16038,
+      "foreign_ratio": 7.19
     },
     "105560": {
       "ticker": "105560",
@@ -1248,7 +1260,10 @@
         "krx",
         "naver_snapshot"
       ],
-      "data_source": "KRX regular-session close (krx + naver_snapshot)"
+      "data_source": "KRX regular-session close (krx + naver_snapshot)",
+      "foreign_net": -3809,
+      "institution_net": 28438,
+      "foreign_ratio": 78.24
     },
     "055550": {
       "ticker": "055550",
@@ -1422,7 +1437,10 @@
         "krx",
         "naver_snapshot"
       ],
-      "data_source": "KRX regular-session close (krx + naver_snapshot)"
+      "data_source": "KRX regular-session close (krx + naver_snapshot)",
+      "foreign_net": -57749,
+      "institution_net": 30759,
+      "foreign_ratio": 61.28
     },
     "032830": {
       "ticker": "032830",
@@ -1596,7 +1614,10 @@
         "krx",
         "naver_snapshot"
       ],
-      "data_source": "KRX regular-session close (krx + naver_snapshot)"
+      "data_source": "KRX regular-session close (krx + naver_snapshot)",
+      "foreign_net": -16683,
+      "institution_net": 14597,
+      "foreign_ratio": 22.18
     },
     "005380": {
       "ticker": "005380",
@@ -1770,7 +1791,10 @@
         "krx",
         "naver_snapshot"
       ],
-      "data_source": "KRX regular-session close (krx + naver_snapshot)"
+      "data_source": "KRX regular-session close (krx + naver_snapshot)",
+      "foreign_net": -75663,
+      "institution_net": 50458,
+      "foreign_ratio": 23.7
     },
     "000270": {
       "ticker": "000270",
@@ -1944,7 +1968,10 @@
         "krx",
         "naver_snapshot"
       ],
-      "data_source": "KRX regular-session close (krx + naver_snapshot)"
+      "data_source": "KRX regular-session close (krx + naver_snapshot)",
+      "foreign_net": -68188,
+      "institution_net": 35596,
+      "foreign_ratio": 38.47
     },
     "329180": {
       "ticker": "329180",
@@ -2118,7 +2145,10 @@
         "krx",
         "naver_snapshot"
       ],
-      "data_source": "KRX regular-session close (krx + naver_snapshot)"
+      "data_source": "KRX regular-session close (krx + naver_snapshot)",
+      "foreign_net": -12525,
+      "institution_net": 31023,
+      "foreign_ratio": 13.27
     },
     "012450": {
       "ticker": "012450",
@@ -2292,7 +2322,10 @@
         "krx",
         "naver_snapshot"
       ],
-      "data_source": "KRX regular-session close (krx + naver_snapshot)"
+      "data_source": "KRX regular-session close (krx + naver_snapshot)",
+      "foreign_net": 13547,
+      "institution_net": 8228,
+      "foreign_ratio": 45.11
     },
     "034020": {
       "ticker": "034020",
@@ -2466,7 +2499,10 @@
         "krx",
         "naver_snapshot"
       ],
-      "data_source": "KRX regular-session close (krx + naver_snapshot)"
+      "data_source": "KRX regular-session close (krx + naver_snapshot)",
+      "foreign_net": 171791,
+      "institution_net": 252991,
+      "foreign_ratio": 21.56
     },
     "373220": {
       "ticker": "373220",
@@ -2640,7 +2676,10 @@
         "krx",
         "naver_snapshot"
       ],
-      "data_source": "KRX regular-session close (krx + naver_snapshot)"
+      "data_source": "KRX regular-session close (krx + naver_snapshot)",
+      "foreign_net": -14186,
+      "institution_net": 26936,
+      "foreign_ratio": 5.47
     },
     "247540": {
       "ticker": "247540",
@@ -2814,7 +2853,10 @@
         "krx",
         "naver_snapshot"
       ],
-      "data_source": "KRX regular-session close (krx + naver_snapshot)"
+      "data_source": "KRX regular-session close (krx + naver_snapshot)",
+      "foreign_net": 42073,
+      "institution_net": 116492,
+      "foreign_ratio": 14.5
     },
     "207940": {
       "ticker": "207940",
@@ -2988,7 +3030,10 @@
         "krx",
         "naver_snapshot"
       ],
-      "data_source": "KRX regular-session close (krx + naver_snapshot)"
+      "data_source": "KRX regular-session close (krx + naver_snapshot)",
+      "foreign_net": -3486,
+      "institution_net": 3294,
+      "foreign_ratio": 12.5
     },
     "196170": {
       "ticker": "196170",
@@ -3162,7 +3207,10 @@
         "krx",
         "naver_snapshot"
       ],
-      "data_source": "KRX regular-session close (krx + naver_snapshot)"
+      "data_source": "KRX regular-session close (krx + naver_snapshot)",
+      "foreign_net": 73887,
+      "institution_net": 94538,
+      "foreign_ratio": 17.4
     },
     "068270": {
       "ticker": "068270",
@@ -3336,7 +3384,10 @@
         "krx",
         "naver_snapshot"
       ],
-      "data_source": "KRX regular-session close (krx + naver_snapshot)"
+      "data_source": "KRX regular-session close (krx + naver_snapshot)",
+      "foreign_net": -14525,
+      "institution_net": 41237,
+      "foreign_ratio": 26.37
     },
     "035420": {
       "ticker": "035420",
@@ -3510,7 +3561,10 @@
         "krx",
         "naver_snapshot"
       ],
-      "data_source": "KRX regular-session close (krx + naver_snapshot)"
+      "data_source": "KRX regular-session close (krx + naver_snapshot)",
+      "foreign_net": -44602,
+      "institution_net": 43521,
+      "foreign_ratio": 34.81
     },
     "035720": {
       "ticker": "035720",
@@ -3684,7 +3738,10 @@
         "krx",
         "naver_snapshot"
       ],
-      "data_source": "KRX regular-session close (krx + naver_snapshot)"
+      "data_source": "KRX regular-session close (krx + naver_snapshot)",
+      "foreign_net": 233545,
+      "institution_net": -128912,
+      "foreign_ratio": 28.91
     },
     "278470": {
       "ticker": "278470",
@@ -3858,7 +3915,10 @@
         "krx",
         "naver_snapshot"
       ],
-      "data_source": "KRX regular-session close (krx + naver_snapshot)"
+      "data_source": "KRX regular-session close (krx + naver_snapshot)",
+      "foreign_net": -14111,
+      "institution_net": 18746,
+      "foreign_ratio": 38.15
     },
     "277810": {
       "ticker": "277810",
@@ -4032,7 +4092,10 @@
         "krx",
         "naver_snapshot"
       ],
-      "data_source": "KRX regular-session close (krx + naver_snapshot)"
+      "data_source": "KRX regular-session close (krx + naver_snapshot)",
+      "foreign_net": -1603,
+      "institution_net": -24425,
+      "foreign_ratio": 5.76
     },
     "0091L0": {
       "ticker": "0091L0",
@@ -4090,7 +4153,10 @@
         "krx",
         "naver_snapshot"
       ],
-      "data_source": "KRX regular-session close (krx + naver_snapshot)"
+      "data_source": "KRX regular-session close (krx + naver_snapshot)",
+      "foreign_net": -41265,
+      "institution_net": -206180,
+      "foreign_ratio": 1.0
     },
     "053800": {
       "ticker": "053800",
@@ -4264,7 +4330,10 @@
         "krx",
         "naver_snapshot"
       ],
-      "data_source": "KRX regular-session close (krx + naver_snapshot)"
+      "data_source": "KRX regular-session close (krx + naver_snapshot)",
+      "foreign_net": -170836,
+      "institution_net": -109974,
+      "foreign_ratio": 28.03
     },
     "006400": {
       "ticker": "006400",
@@ -4438,7 +4507,10 @@
         "krx",
         "naver_snapshot"
       ],
-      "data_source": "KRX regular-session close (krx + naver_snapshot)"
+      "data_source": "KRX regular-session close (krx + naver_snapshot)",
+      "foreign_net": 305982,
+      "institution_net": 125122,
+      "foreign_ratio": 26.28
     },
     "009830": {
       "ticker": "009830",
@@ -4612,7 +4684,10 @@
         "krx",
         "naver_snapshot"
       ],
-      "data_source": "KRX regular-session close (krx + naver_snapshot)"
+      "data_source": "KRX regular-session close (krx + naver_snapshot)",
+      "foreign_net": 63414,
+      "institution_net": 1503265,
+      "foreign_ratio": 10.86
     },
     "178320": {
       "ticker": "178320",
@@ -4786,7 +4861,10 @@
         "krx",
         "naver_snapshot"
       ],
-      "data_source": "KRX regular-session close (krx + naver_snapshot)"
+      "data_source": "KRX regular-session close (krx + naver_snapshot)",
+      "foreign_net": 894123,
+      "institution_net": 70658,
+      "foreign_ratio": 12.96
     },
     "064400": {
       "ticker": "064400",
@@ -4960,7 +5038,10 @@
         "krx",
         "naver_snapshot"
       ],
-      "data_source": "KRX regular-session close (krx + naver_snapshot)"
+      "data_source": "KRX regular-session close (krx + naver_snapshot)",
+      "foreign_net": 12271,
+      "institution_net": -55763,
+      "foreign_ratio": 7.01
     }
   },
   "trading_date": "2026-12-29",
