@@ -135,6 +135,7 @@ def _us_number(value: str | None) -> float:
 
 _US_NAME_SUFFIXES = (
     " Common Stock",
+    " Ordinary Shares",
     " American Depositary Shares",
     " Incorporated",
     " Corporation",
@@ -142,7 +143,10 @@ _US_NAME_SUFFIXES = (
     " Company",
     " Corp.",
     " Inc.",
+    " Inc",
+    " plc.",
     " plc",
+    " PLC",
     " Ltd.",
     " N.V.",
     " S.A.",
@@ -163,6 +167,10 @@ def clean_us_name(name: str) -> str:
     때만 잘라냅니다.
     """
     cleaned = re.split(r" (?:Class|Series) [A-Z]\b", name)[0].strip()   # 'Series A'도 뗀다(감사 F-120: Liberty … Series A)
+    # 설립지 표기 "(DE)"·"(Ireland)"가 끝에 붙으면 접미사가 하나도 떨어지지 않아 'Cisco Systems Inc. Common Stock (DE)'가 한국어 글에
+    # 그대로 나갔다(2026-11-18 유나이티드헬스, 12-23·12-29 시스코). 앞의 'The'는 'The Boeing'이 표의 '보잉'과 어긋나게 했다(10-27).
+    cleaned = re.sub(r"\s*\([^()]*\)$", "", cleaned) or cleaned
+    cleaned = re.sub(r"^The (?=\S)", "", cleaned)
     changed = True
     while changed:
         changed = False
