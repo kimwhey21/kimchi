@@ -1,0 +1,227 @@
+{
+ "kind": "feature",
+ "series": "매거진",
+ "group": "시장 읽기",
+ "date": "2026-12-31",
+ "slug": "bitcoin-four-year-cycle-two-red-years",
+ "radar_origin": "비트코인 사상 첫 2년 연속 하락 '코앞'…'암호 방어' 관건 - 연합인포맥스",
+ "featured_photo": {
+  "url": "https://images.unsplash.com/photo-1518546305927-5a555bb7020d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDQzMzk2fDB8MXxzZWFyY2h8Mnx8Yml0Y29pbiUyMGNvaW58ZW58MHwwfHx8MTc5ODU5OTgzOHww&ixlib=rb-4.1.0&q=80&w=1080",
+  "unsplash_id": "iGYiBhdNTpE",
+  "credit": "Unsplash"
+ },
+ "sources": [
+  {
+   "name": "아캄",
+   "title": "Bitcoin's Four-Year Cycle: Why It Happens and Is It Dead? (2026-12-17)",
+   "url": "https://arkm.com/research/bitcoins-four-year-cycles-why-they-happen-and-are-they-dead"
+  },
+  {
+   "name": "비트와이즈",
+   "title": "The Year Ahead: 10 Crypto Predictions for 2026 (2025-12-15)",
+   "url": "https://bitwiseinvestments.com/crypto-market-insights/the-year-ahead-10-crypto-predictions-for-2026"
+  },
+  {
+   "name": "코인텔레그래프",
+   "title": "Is the four-year crypto cycle dead? Believers are growing louder (2025-08-11)",
+   "url": "https://cointelegraph.com/news/crypto-experts-analysts-split-on-4-year-market-cycles"
+  },
+  {
+   "name": "비즈니스포스트",
+   "title": "비트코인 2026년 성적표는 '43%' 하락 (2026-12-31)",
+   "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455698"
+  },
+  {
+   "name": "코인터크",
+   "title": "Bitcoin faces first consecutive annual losses as four-year cycle weakens",
+   "url": "https://en.coin-turk.com/bitcoin-faces-first-consecutive-annual-losses-as-four-year-cycle-weakens/"
+  }
+ ],
+ "tags": [
+  "비트코인",
+  "비트코인반감기",
+  "4년주기",
+  "가상자산"
+ ],
+ "ko": {
+  "title": "비트코인 4년 주기, 깨진 걸까 지켜진 걸까",
+  "title_candidates": [
+   "비트코인 4년 주기, 깨진 걸까 지켜진 걸까",
+   "새해를 앞둔 비트코인, 4년 주기는 끝났을까",
+   "비트코인 4년 주기를 두고 답이 갈리는 이유"
+  ],
+  "search_phrase": "",
+  "narrative": [
+   {
+    "heading": "",
+    "body": "비트코인은 오랜 공식을 깼다는 말과 공식대로 움직였다는 말을 한꺼번에 듣고 있습니다.\n처음으로 두 해 연속 하락을 눈앞에 뒀는데, 고점과 급락의 시간표는 예전과 닮았기 때문입니다.\n그렇다면 비트코인의 ‘4년 주기’는 깨진 걸까요, 지켜진 걸까요?"
+   },
+   {
+    "heading": "4년 주기는 반감기에서 나온 말입니다",
+    "body": "비트코인에는 채굴 보상이 절반으로 줄어드는 반감기(halving)가 있습니다. 새 블록 21만 개마다 돌아오는데, 대략 4년에 한 번입니다.\n가장 최근의 반감기에서는 보상이 6.25개에서 3.125개로 줄었습니다.\n가상자산 분석업체 아캄(Arkham)의 정리를 보면, 반감기를 앞두고 서서히 회복하고 그 뒤 급등했다가 크게 무너지는 흐름이 되풀이됐습니다.\n이것을 사람들은 4년 주기라고 부릅니다."
+   },
+   {
+    "heading": "작년 이맘때는 ‘이번엔 다르다’였습니다",
+    "body": "미국 자산운용사 비트와이즈(Bitwise)는 2025년 12월에 올해 전망 열 가지를 냈습니다. 첫 번째가 이 문장이었습니다.\n“비트코인은 4년 주기를 깨고 새 사상 최고가를 쓸 것이다.”\n이 회사의 최고투자책임자 매트 호건은 그보다 앞서 가상자산 매체 코인텔레그래프가 옮긴 발언에서 조건 하나를 달았습니다.\n“2026년에 플러스 수익률이 나오기 전까지는 공식적으로 끝난 게 아닙니다. 하지만 나올 거라고 보기 때문에, 4년 주기는 끝났다고 생각합니다.”\n상장지수펀드(ETF), 곧 주식처럼 사고파는 펀드를 통해 기관 돈이 들어오면 예전 같은 폭락은 줄 것이라는 기대가 깔려 있었습니다."
+   },
+   {
+    "heading": "결과는 마이너스 40%대였습니다",
+    "body": "비즈니스포스트 집계를 보면 12월 31일 오전 8시 비트코인은 4만9779달러였습니다. 지난해 말보다 43.1% 낮습니다.\n지난해에도 6.34% 하락했습니다. 아직 올해 마감 전이지만, 이대로면 처음 겪는 2년 연속 하락입니다.\n이전에 연간으로 하락한 해는 2014년, 2018년, 2022년 세 번이었고 모두 이듬해에는 올랐습니다. 그 반등 공식이 깨진 것입니다.\n새 최고가도 나오지 않았고, 호건이 건 조건인 플러스 수익률도 멀어졌습니다.\n돈의 흐름도 돌아섰습니다. 미국 비트코인 현물 ETF는 지난해 209억 달러가 들어왔는데, 올해는 73억3천만 달러가 빠져나갔습니다."
+   },
+   {
+    "heading": "그런데 반감기 시계는 맞았습니다",
+    "body": "달력의 해가 아니라 반감기부터 세면 그림이 달라집니다.\n비트코인은 2025년 10월 6일 약 12만6천 달러로 고점을 찍었습니다. 반감기에서 약 17개월 반 뒤로, 2017년과 2021년의 고점 시점과 거의 같습니다.\n저점도 있습니다. 올해 12월 4일 4만1666달러까지 밀렸는데, 고점보다 약 67% 낮고 고점에서 14개월 뒤였습니다.\n직전 두 번의 하락 폭이 84%와 77%였으니 이번이 더 얕았습니다.\n아캄의 결론은 이렇습니다.\n“각 주기가 이전보다 덜 극단적이어서 앞으로는 더 평평해 보일 수 있지만, 지금으로서는 반감기 시계가 여전히 중요합니다.”"
+   },
+   {
+    "heading": "반감기 하나로는 다 설명되지 않습니다",
+    "body": "반론도 있습니다. 반감기가 줄이는 새 공급의 크기는 갈수록 작아지고, 금리 같은 거시 환경은 4년 달력대로 움직이지 않습니다.\n학술지 파이낸스 리서치 레터스에 2026년 11월 실린 연구는, 가상자산 매체 코인터크의 요약을 보면 2023년 5월 뒤로 전통적인 주기 패턴이 뚜렷하게 약해졌다고 봤습니다.\n주기가 몇 번 되지 않았다는 점도 걸립니다. 몇 번 맞은 시간표를 법칙이라 부르기에는 이릅니다.\n숫자는 어느 쪽에 가까울까요? 고점의 때는 주기 편이고, 새 최고가와 반등 공식은 반대로 갔습니다."
+   },
+   {
+    "heading": "새해에 달력보다 먼저 볼 것",
+    "body": "내년 전망도 갈립니다. 거래소 비트파이넥스는 2027년 말 가격을 6만~8만5천 달러로 내놨습니다.\n“2028년 이전 사상 최고가를 경신할 가능성은 낮다”\n반면 스탠다드차타드는 내년 말 10만 달러를 제시했습니다. 원래 전망 20만 달러를 절반으로 낮춘 값입니다.\n그러니 ‘4년 주기니까 곧 오른다’도, ‘주기는 죽었다’도 한 문장만 믿기에는 근거가 반쪽입니다.\n여러분이 믿어 온 것은 반감기의 시계였나요, 해마다 넘기는 달력이었나요?"
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "claim": "‘4년 주기’는 깨진 걸까요",
+   "url": "https://arkm.com/research/bitcoins-four-year-cycles-why-they-happen-and-are-they-dead",
+   "original": "Bitcoin has followed a four-year cycle since its early days: a slow recovery into the halving, a sharp rally after it and a deep crash once leverage unwinds."
+  },
+  {
+   "claim": "비트코인의 ‘4년 주기’",
+   "url": "https://arkm.com/research/bitcoins-four-year-cycles-why-they-happen-and-are-they-dead",
+   "original": "Bitcoin has followed a four-year cycle since its early days: a slow recovery into the halving, a sharp rally after it and a deep crash once leverage unwinds."
+  },
+  {
+   "claim": "새 블록 21만 개마다",
+   "url": "https://arkm.com/research/bitcoins-four-year-cycles-why-they-happen-and-are-they-dead",
+   "original": "This occurs every 210,000 blocks, which occurs roughly once every four years"
+  },
+  {
+   "claim": "6.25개에서 3.125개로",
+   "url": "https://arkm.com/research/bitcoins-four-year-cycles-why-they-happen-and-are-they-dead",
+   "original": "the last halving had a much smaller impact going from 6.25 BTC to 3.125 BTC."
+  },
+  {
+   "claim": "4년 주기라고 부릅니다",
+   "url": "https://arkm.com/research/bitcoins-four-year-cycles-why-they-happen-and-are-they-dead",
+   "original": "Bitcoin has followed a four-year cycle since its early days: a slow recovery into the halving, a sharp rally after it and a deep crash once leverage unwinds."
+  },
+  {
+   "claim": "2025년 12월에 올해 전망",
+   "url": "https://bitwiseinvestments.com/crypto-market-insights/the-year-ahead-10-crypto-predictions-for-2026",
+   "original": "Bitcoin will break the four-year cycle and set new all-time highs."
+  },
+  {
+   "claim": "4년 주기를 깨고 새 사상 최고가",
+   "url": "https://bitwiseinvestments.com/crypto-market-insights/the-year-ahead-10-crypto-predictions-for-2026",
+   "original": "Bitcoin will break the four-year cycle and set new all-time highs."
+  },
+  {
+   "claim": "2026년에 플러스 수익률",
+   "url": "https://cointelegraph.com/news/crypto-experts-analysts-split-on-4-year-market-cycles",
+   "original": "It’s not officially over until we see positive returns in 2026. But I think we will, so let’s say this: I think the 4-year cycle is over"
+  },
+  {
+   "claim": "4만9779달러",
+   "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455698",
+   "original": "31일 오전 8시 코인마켓캡 기준 비트코인은 4만9779달러에 거래되고 있다. 지난해 말(8만7509달러)보다 43.1% 낮은 수준이다."
+  },
+  {
+   "claim": "지난해에도 6.34%",
+   "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455698",
+   "original": "지난해 6.34% 하락한 비트코인 가격이 올해는 오히려 낙폭을 40%대로 키우면서"
+  },
+  {
+   "claim": "2년 연속 하락",
+   "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455698",
+   "original": "지난해 6.34% 하락한 비트코인 가격이 올해는 오히려 낙폭을 40%대로 키우면서"
+  },
+  {
+   "claim": "2014년, 2018년, 2022년",
+   "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455698",
+   "original": "연간 기준으로 비트코인 가격이 하락한 해는 2014년과 2018년, 2022년 등 세 차례에 그쳤다. 그마저도 이듬해에는 어김없이 상승세로 돌아섰다."
+  },
+  {
+   "claim": "209억 달러가 들어왔는데",
+   "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455698",
+   "original": "연간으로 봐도 지난해 209억 달러 순유입에서 올해 73억3천만 달러 순유출로 돌아섰다."
+  },
+  {
+   "claim": "약 12만6천 달러",
+   "url": "https://arkm.com/research/bitcoins-four-year-cycles-why-they-happen-and-are-they-dead",
+   "original": "Bitcoin went on to peak at about $126,000 on October 6, 2025, roughly 17.5 months after the halving and almost exactly in line with the 2017 and 2021 tops."
+  },
+  {
+   "claim": "2017년과 2021년의 고점",
+   "url": "https://arkm.com/research/bitcoins-four-year-cycles-why-they-happen-and-are-they-dead",
+   "original": "Bitcoin went on to peak at about $126,000 on October 6, 2025, roughly 17.5 months after the halving and almost exactly in line with the 2017 and 2021 tops."
+  },
+  {
+   "claim": "고점보다 약 67% 낮고",
+   "url": "https://arkm.com/research/bitcoins-four-year-cycles-why-they-happen-and-are-they-dead",
+   "original": "BTC fell to $41,666 on December 4, 2026, about 67% below its peak and 14 months after it, though that is a smaller drop than the 84% and 77% falls of the last two cycles."
+  },
+  {
+   "claim": "84%와 77%",
+   "url": "https://arkm.com/research/bitcoins-four-year-cycles-why-they-happen-and-are-they-dead",
+   "original": "BTC fell to $41,666 on December 4, 2026, about 67% below its peak and 14 months after it, though that is a smaller drop than the 84% and 77% falls of the last two cycles."
+  },
+  {
+   "claim": "반감기 시계가 여전히 중요",
+   "url": "https://arkm.com/research/bitcoins-four-year-cycles-why-they-happen-and-are-they-dead",
+   "original": "Each cycle has been less extreme than the last, so future cycles may look flatter, but for now the halving clock still matters."
+  },
+  {
+   "claim": "4년 달력대로",
+   "url": "https://arkm.com/research/bitcoins-four-year-cycles-why-they-happen-and-are-they-dead",
+   "original": "Whereas the halving occurs every four years, Federal Reserve policy is not on a similar fixed schedule."
+  },
+  {
+   "claim": "2023년 5월 뒤로",
+   "url": "https://en.coin-turk.com/bitcoin-faces-first-consecutive-annual-losses-as-four-year-cycle-weakens/",
+   "original": "The researchers reported a noticeable change in the cryptocurrency’s return dynamics after May 2023, noting a clear weakening of its traditional cyclical patterns."
+  },
+  {
+   "claim": "2026년 11월 실린 연구",
+   "url": "https://en.coin-turk.com/bitcoin-faces-first-consecutive-annual-losses-as-four-year-cycle-weakens/",
+   "original": "A November 2026 publication titled “On Bitcoin Cycles” in Finance Research Letters"
+  },
+  {
+   "claim": "6만~8만5천 달러",
+   "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455698",
+   "original": "이에 내년 말 비트코인 가격으로 6만~8만5천 달러를 제시했다."
+  },
+  {
+   "claim": "2028년 이전 사상 최고가",
+   "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455698",
+   "original": "2028년 이전 사상 최고가(12만6080 달러)를 경신할 가능성은 낮다"
+  },
+  {
+   "claim": "10만 달러를 제시",
+   "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455698",
+   "original": "내년 말 비트코인 가격으로 10만 달러를 제시했다."
+  },
+  {
+   "claim": "20만 달러를 절반",
+   "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455698",
+   "original": "AI와 양자컴퓨팅 관련 보안 우려를 반영해 기존 전망치(20만 달러)를 절반으로 낮췄지만"
+  },
+  {
+   "claim": "‘4년 주기니까 곧 오른다’",
+   "url": "https://arkm.com/research/bitcoins-four-year-cycles-why-they-happen-and-are-they-dead",
+   "original": "Bitcoin has followed a four-year cycle since its early days: a slow recovery into the halving, a sharp rally after it and a deep crash once leverage unwinds."
+  },
+  {
+   "claim": "4년 주기는 끝났다고 생각합니다",
+   "url": "https://cointelegraph.com/news/crypto-experts-analysts-split-on-4-year-market-cycles",
+   "original": "It’s not officially over until we see positive returns in 2026. But I think we will, so let’s say this: I think the 4-year cycle is over"
+  },
+  {
+   "claim": "지난해 말보다 43.1%",
+   "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455698",
+   "original": "31일 오전 8시 코인마켓캡 기준 비트코인은 4만9779달러에 거래되고 있다. 지난해 말(8만7509달러)보다 43.1% 낮은 수준이다."
+  }
+ ]
+}
