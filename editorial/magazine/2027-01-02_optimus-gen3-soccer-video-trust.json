@@ -1,0 +1,157 @@
+{
+ "kind": "feature",
+ "series": "매거진",
+ "group": "기업과 기술",
+ "date": "2027-01-02",
+ "slug": "optimus-gen3-soccer-video-trust",
+ "radar_origin": "테슬라, 휴머노이드 로봇 '옵티머스' 3세대 공개 - 전자신문",
+ "featured_photo": {
+  "url": "https://images.unsplash.com/photo-1597007519573-0575fd4cc96b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDQzMzk2fDB8MXxzZWFyY2h8MXx8cm9ib3QlMjBzb2NjZXJ8ZW58MHwwfHx8MTc5ODg0MTEwN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+  "unsplash_id": "iVfOFaEghqU",
+  "credit": "Unsplash"
+ },
+ "sources": [
+  {
+   "name": "휴머노이즈 데일리",
+   "title": "Tesla Reveals Optimus Gen 3 With Robots Playing Soccer and Carrying a Sofa (2026-12-31)",
+   "url": "https://www.humanoidsdaily.com/news/tesla-reveals-optimus-gen-3-video-soccer"
+  },
+  {
+   "name": "동아일보",
+   "title": "스스로 축구공 빼앗아 드리블… 진화한 테슬라봇 (2027-01-02)",
+   "url": "https://www.donga.com/news/Economy/article/all/20270101/135304305/2"
+  },
+  {
+   "name": "로드니 브룩스",
+   "title": "Predictions Scorecard, 2027 January 01",
+   "url": "https://rodneybrooks.com/predictions-scorecard-2027-january-01/"
+  },
+  {
+   "name": "로드니 브룩스",
+   "title": "Why Today’s Humanoids Won’t Learn Dexterity (2025-09-26)",
+   "url": "https://rodneybrooks.com/why-todays-humanoids-wont-learn-dexterity/"
+  }
+ ],
+ "tags": [
+  "옵티머스3세대",
+  "테슬라",
+  "휴머노이드로봇"
+ ],
+ "ko": {
+  "title": "옵티머스 3세대 축구 영상, 얼마나 믿어야 할까",
+  "title_candidates": [
+   "옵티머스 3세대 축구 영상, 얼마나 믿어야 할까",
+   "옵티머스 3세대, 로봇 석학은 왜 배를 쳐보라 했나",
+   "옵티머스 3세대 축구 영상, 믿기 전에 볼 것 세 가지"
+  ],
+  "search_phrase": "옵티머스 3세대",
+  "narrative": [
+   {
+    "heading": "",
+    "body": "옵티머스 3세대 영상에서 로봇 두 대는 어깨를 맞부딪치며 공을 다툽니다. 그런데 이 영상을 본 로봇 석학은 박수 대신 ‘배를 쳐 보게 해 달라’는 농담을 적었습니다.\n테슬라(Tesla)는 2026년 12월 31일 사람 모양 로봇의 세 번째 모델, 옵티머스 3세대(Optimus Gen 3)를 영상으로 처음 보여줬습니다.\n축구를 할 만큼 움직이는 로봇이면 공장 일도 곧 맡길 수 있을까요?"
+   },
+   {
+    "heading": "축구만 한 게 아닙니다",
+    "body": "휴머노이드 전문 매체 휴머노이즈 데일리(Humanoids Daily)를 보면, 로봇은 야외에서 일대일 축구를 하고 소파를 나르고 바닥의 사과를 줍고 선반의 식료품을 쟁반에 옮깁니다.\n동아일보는 로봇이 상대 다리 사이로 공을 빼내는 잔기술을 보였고, 떨어진 공을 놓치자 발 위치를 바꿔 다시 집었다고 적었습니다.\n테슬라가 영상과 함께 올린 설명은 이렇습니다.\n“보이는 모든 것은 자율 동작이고 원격조종은 없으며, 로봇 자체의 카메라와 AI 연산장치만으로 움직입니다.”\n원격조종(teleoperation)은 사람이 멀리서 로봇을 조작하는 방식입니다. 이번 영상에는 그런 조작이 없었다는 것이 테슬라의 주장입니다."
+   },
+   {
+    "heading": "영상만으로는 알 수 없는 대목",
+    "body": "휴머노이즈 데일리는 이 주장이 아직 외부에서 확인되지 않았다고 선을 긋습니다. 영상은 편집본이고, 장면마다 몇 번 시도했는지도 밝히지 않았습니다.\n키와 무게, 속도, 구동장치 수, 가격, 인도 날짜도 영상에 없습니다. 화면 안내문에는 지금 팔지 않는 제품이라고 적혀 있습니다.\n영상 약 15초부터 24초까지는 이전 세대인 금색과 흰색 옵티머스가 나옵니다. 새 로봇의 장면과 섞어 보면 헷갈릴 수 있습니다."
+   },
+   {
+    "heading": "석학은 왜 배를 치라 했나",
+    "body": "로드니 브룩스(Rodney Brooks)는 MIT에서 1992년 미국 최초의 이름난 실험실 휴머노이드를 만들었고, 로봇 회사 리싱크 로보틱스(Rethink Robotics)를 세운 사람입니다.\n그는 1월 1일 블로그에 올린 예측 점검 글 끝머리에 농담 섞인 한 줄을 덧붙였습니다.\n“옵티머스로 보이는 로봇이 축구하는 걸 보게 되거든, 배를 한 대 쳐 보게 해 달라고 버티세요.”\n직접 손대 보기 전에는 믿지 말라는 뜻으로 읽힙니다. 같은 글에서 그는 자율로 일한다는 휴머노이드 영상 대부분이 실은 사람이 끼어 있다고도 썼습니다.\n브룩스가 권하는 검증은 간단합니다. 시연장에 들어간 기자라면 가구와 물건의 배치를 직접 바꿔 보게 해 달라고 요청하라는 것입니다.\n“아마 아무것도 만지지 못하게 할 겁니다. 그 사실만으로도 로봇이 실제 배치에 얼마나 가까운지 많이 알 수 있습니다.”"
+   },
+   {
+    "heading": "축구보다 어려운 건 손끝입니다",
+    "body": "공장이나 집에서 필요한 일은 달리기보다 잡고 돌리고 끼우는 손일에 가깝습니다. 브룩스는 2025년 9월 글에서 이 대목을 오래 파고들었습니다.\n그가 인용한 연구에 따르면 사람 손의 털 없는 피부에는 약 1만 7,000개의 촉각 수용기가 있습니다.\n그는 눈으로 본 데이터만 모으는 방식을 두고 이렇게 적었습니다.\n“시각 데이터만 모으는 것은 올바른 데이터를 모으는 일이 아닙니다.”\n영상 속 로봇은 볼트에서 너트를 돌려 풀기도 합니다. 다만 그 장면 하나가 다른 물건, 다른 작업에서도 통하는지는 영상이 답하지 않습니다."
+   },
+   {
+    "heading": "테슬라는 언제 판다고 했나",
+    "body": "휴머노이즈 데일리에 따르면 일론 머스크(Elon Musk) 최고경영자는 2026년 12월 3일 주주들에게 쓸모 있는 로봇의 대량 생산 시점을 대략 2027년 마지막 분기로 말했습니다.\n그 앞에 테슬라는 3세대 공개를 2026년 1분기로 잡았다가 놓쳤습니다.\n동아일보는 테슬라가 이르면 올해 말부터 외부 기업에 옵티머스를 공급할 계획이라고 전했습니다.\n지켜볼 것은 영상의 화려함이 아닙니다. 외부 사람이 배치를 바꾼 작업장에서, 편집 없이, 몇 번 만에 해내는지입니다. 여러분이라면 무엇을 시켜 보겠습니까?"
+   }
+  ]
+ },
+ "evidence": [
+  {
+   "claim": "어깨를 맞부딪치며",
+   "url": "https://www.donga.com/news/Economy/article/all/20270101/135304305/2",
+   "original": "한 로봇이 드리블하며 상대를 제치려 하자 다른 로봇이 어깨를 들이밀며 진로를 막는다."
+  },
+  {
+   "claim": "2026년 12월 31일",
+   "url": "https://www.humanoidsdaily.com/news/tesla-reveals-optimus-gen-3-video-soccer",
+   "original": "Tesla posted the first official Optimus Gen 3 footage on December 31, nine months after missing its own first-quarter target for the reveal."
+  },
+  {
+   "claim": "옵티머스 3세대(Optimus Gen 3)를",
+   "url": "https://www.humanoidsdaily.com/news/tesla-reveals-optimus-gen-3-video-soccer",
+   "original": "Tesla has shown Optimus Gen 3 for the first time."
+  },
+  {
+   "claim": "보이는 모든 것은 자율 동작",
+   "url": "https://www.humanoidsdaily.com/news/tesla-reveals-optimus-gen-3-video-soccer",
+   "original": "Everything you see is autonomous & no teleop, running fully based on the cameras & the AI compute on the bot itself"
+  },
+  {
+   "claim": "몇 번 시도했는지도",
+   "url": "https://www.humanoidsdaily.com/news/tesla-reveals-optimus-gen-3-video-soccer",
+   "original": "The new video is edited, and Tesla does not say how many attempts each scene took."
+  },
+  {
+   "claim": "약 15초부터 24초까지",
+   "url": "https://www.humanoidsdaily.com/news/tesla-reveals-optimus-gen-3-video-soccer",
+   "original": "Part of the video, from about 0:15 to 0:24, shows earlier gold and white Optimus robots."
+  },
+  {
+   "claim": "1992년",
+   "url": "https://rodneybrooks.com/predictions-scorecard-2027-january-01/",
+   "original": "building the first well known lab humanoid in the US in 1992"
+  },
+  {
+   "claim": "1월 1일 블로그",
+   "url": "https://rodneybrooks.com/predictions-scorecard-2027-january-01/",
+   "original": "Predictions Scorecard, 2027, January 01"
+  },
+  {
+   "claim": "배를 한 대 쳐 보게 해 달라고",
+   "url": "https://rodneybrooks.com/predictions-scorecard-2027-january-01/",
+   "original": "If you are shown purported Optimus robots playing soccer, insist on being allowed to punch them in the belly."
+  },
+  {
+   "claim": "아마 아무것도 만지지 못하게",
+   "url": "https://rodneybrooks.com/predictions-scorecard-2027-january-01/",
+   "original": "Most likely your handlers hosts will not allow you to touch anything. And that very fact will tell you a lot about how close to deployable reality the robots are"
+  },
+  {
+   "claim": "2025년 9월 글",
+   "url": "https://rodneybrooks.com/predictions-scorecard-2027-january-01/",
+   "original": "On September 26th, 2025 I posted"
+  },
+  {
+   "claim": "1만 7,000개",
+   "url": "https://rodneybrooks.com/why-todays-humanoids-wont-learn-dexterity/",
+   "original": "a human hand has about 17,000 low-threshold mechanoreceptors in the glabrous skin"
+  },
+  {
+   "claim": "시각 데이터만 모으는 것",
+   "url": "https://rodneybrooks.com/why-todays-humanoids-wont-learn-dexterity/",
+   "original": "Collecting just visual data is not collecting the right data."
+  },
+  {
+   "claim": "2027년 마지막 분기",
+   "url": "https://www.humanoidsdaily.com/news/tesla-reveals-optimus-gen-3-video-soccer",
+   "original": "Musk told shareholders on December 3 that he expects a useful robot made at scale in roughly the fourth quarter of 2027."
+  },
+  {
+   "claim": "2026년 1분기로",
+   "url": "https://www.humanoidsdaily.com/news/tesla-reveals-optimus-gen-3-video-soccer",
+   "original": "Tesla originally planned to show Gen 3 in the first quarter of 2026 and missed that date"
+  },
+  {
+   "claim": "올해 말부터",
+   "url": "https://www.donga.com/news/Economy/article/all/20270101/135304305/2",
+   "original": "이르면 올해 말부터 외부 기업에 옵티머스를 공급할 계획이다."
+  }
+ ]
+}
